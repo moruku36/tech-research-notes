@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-06
+
+- [OpenAI・Anthropicの暗号上の発見と耐量子暗号への移行前倒し](../surveys/security-governance/2026-openai-anthropic-cryptography-disclosure-pqc.ja.md)
+
 ## 2026-12-05
 
 - [Bill Gates氏が米議会に提案したAI政策の100日計画](../surveys/security-governance/2026-bill-gates-congress-ai-100-day-agenda.ja.md)
@@ -35,7 +39,7 @@
 - [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md)
 - [AWS re:Invent 2026のエージェント向けデータ基盤](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.ja.md)
 - [UltraSimによるAIクラスタのGPU上のパケット単位シミュレーション](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.ja.md)
-- [8社の共同声明と耐量子暗号への移行](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.ja.md)
+- [12月2日の耐量子暗号移行に関する業界共同声明](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.ja.md)
 
 ## 2026-12-02
 

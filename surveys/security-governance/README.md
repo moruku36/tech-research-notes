@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-06
+
+- [OpenAI and Anthropic on cryptographic findings and faster PQC migration](2026-openai-anthropic-cryptography-disclosure-pqc.md) — December 5 joint statement. Scope of disclosure, advance notice to the U.S. government, and a revised migration target.
+
 ## Added 2026-12-05
 
 - [Bill Gates’s proposed 100-day AI agenda for the U.S. Congress](2026-bill-gates-congress-ai-100-day-agenda.md) — Open letter. Public-service pilots, support for workers, frontier-model oversight, and protections for minors.
@@ -17,7 +21,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-03
 
-- [The eight-company joint statement on post-quantum migration](2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.
+- [The December 2 industry statement on post-quantum migration](2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.
 
 ## Added 2026-12-02
 

@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-06追加
+
+- [OpenAI・Anthropicの暗号上の発見と耐量子暗号への移行前倒し](../surveys/security-governance/2026-openai-anthropic-cryptography-disclosure-pqc.ja.md) — 12月5日の共同声明。公表された影響範囲、米政府への報告、移行目標の前倒し。
+
 ## 2026-12-05追加
 
 - [Bill Gates氏が米議会に提案したAI政策の100日計画](../surveys/security-governance/2026-bill-gates-congress-ai-100-day-agenda.ja.md) — 公開書簡。行政サービスの実証、雇用への備え、先端モデルの監督、未成年者保護。
@@ -37,7 +41,7 @@
 - [Freehandで比較するエージェントハーネスとモデル能力](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.ja.md) — arXiv v1。11の評価設定、定価換算の費用、モデル能力で変わる結果。
 - [AWS re:Invent 2026のエージェント向けデータ基盤](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.ja.md) — AWS公式の発表まとめ。AuroraとS3 Tables、DuckDB版Athena、AWS Contextの提供条件。
 - [UltraSimによるAIクラスタのGPU上のパケット単位シミュレーション](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.ja.md) — arXiv v1。学習・推論の通信トレース、実行時間、シミュレータ間と実機の比較。
-- [8社の共同声明と耐量子暗号への移行](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.ja.md) — 共同声明と公的機関の一次資料。NIST標準への移行、脅威評価、実装計画。
+- [12月2日の耐量子暗号移行に関する業界共同声明](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.ja.md) — 共同声明と公的機関の一次資料。NIST標準への移行、脅威評価、実装計画。
 
 ## 2026-12-02追加
 
