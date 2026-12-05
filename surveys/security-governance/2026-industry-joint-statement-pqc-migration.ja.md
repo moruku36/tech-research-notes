@@ -1,10 +1,10 @@
 **日本語** | [English](2026-industry-joint-statement-pqc-migration.md)
 
-# 8社の共同声明と耐量子暗号への移行
+# 12月2日の耐量子暗号移行に関する業界共同声明
 
 ## 概要
 
-- Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleは、NISTの耐量子暗号標準への移行を急ぐよう促す米政府の指針を支持した。
+- 業界共同声明は、NISTの耐量子暗号標準への移行を急ぐよう促す米政府の指針を支持した。
 - 声明は、各社が組織や政府の導入を支援していると説明する。個別製品の対応時期や移行の完了状況は記載していない。
 - 米ONCD・NSA・CISAは別の声明で、最近のAIによる進歩が暗号に直ちに広範な脅威をもたらすとは現時点で評価していないとした。
 
@@ -19,8 +19,10 @@
 
 ## 書誌・確認範囲
 
-- 8社の共同声明、OpenAI掲載、2026-12-02。2026-12-03 JSTに共同声明、米政府の別声明、英国NCSCの研究評価、NISTの移行指針・標準の告知を確認。実装検証は未実施。
-- [8社の共同声明（OpenAI掲載）](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+- 業界共同声明、2026-12-02。2026-12-03 JSTに共同声明、米政府の別声明、英国NCSCの研究評価、NISTの移行指針・標準の告知を確認。実装検証は未実施。
+- [業界共同声明（OpenAI掲載）](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+- [12月2日の業界共同声明（Anthropic掲載）](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+- 2026-12-06 JSTに確認したOpenAI版とAnthropic版は、Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社を列挙している。
 - [米ONCD・NSA・CISAの共同声明（NSA掲載）](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)
 - [英国NCSCによる研究の評価](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research?adhoc_referrer=4180900817587)
 - [NIST IR 8547の移行指針](https://www.nist.gov/publications/transition-post-quantum-cryptography-standards)

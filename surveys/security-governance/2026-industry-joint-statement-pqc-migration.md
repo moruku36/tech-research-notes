@@ -1,10 +1,10 @@
 **English** | [日本語](2026-industry-joint-statement-pqc-migration.ja.md)
 
-# The eight-company joint statement on post-quantum migration
+# The December 2 industry statement on post-quantum migration
 
 ## Overview
 
-- Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle support US government guidance to accelerate migration to NIST post-quantum cryptography standards.
+- The industry statement backs U.S. government guidance to accelerate migration to NIST post-quantum cryptography standards.
 - The signatories say they are helping organizations and governments implement the transition. The statement gives no product-specific rollout dates or completion metrics.
 - In a separate statement, the US ONCD, NSA, and CISA say recent advances in AI do not present an immediate and widespread threat to that cryptography in their current assessment.
 
@@ -19,8 +19,10 @@
 
 ## Source and review scope
 
-- Joint statement from eight companies, published by OpenAI on 2026-12-02. Reviewed the statement, the separate US agency statement, the UK NCSC research assessment, and NIST guidance and standards notices on 2026-12-03 JST. No implementation was tested.
-- [Joint statement from eight companies, published by OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+- Industry joint statement, published on 2026-12-02. Reviewed the statement, the separate US agency statement, the UK NCSC research assessment, and NIST guidance and standards notices on 2026-12-03 JST. No implementation was tested.
+- [Industry joint statement published by OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+- [December 2 statement, as published by Anthropic](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+- The OpenAI and Anthropic copies checked on 2026-12-06 JST list nine companies: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle.
 - [Joint statement from the US ONCD, NSA, and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)
 - [UK NCSC assessment of the recent research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research?adhoc_referrer=4180900817587)
 - [NIST IR 8547 transition guidance](https://www.nist.gov/publications/transition-post-quantum-cryptography-standards)

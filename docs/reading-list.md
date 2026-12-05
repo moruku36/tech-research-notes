@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-06
+
+- [OpenAI and Anthropic on cryptographic findings and faster PQC migration](../surveys/security-governance/2026-openai-anthropic-cryptography-disclosure-pqc.md) — December 5 joint statement. Scope of disclosure, advance notice to the U.S. government, and a revised migration target.
+
 ## Added 2026-12-05
 
 - [Bill Gates’s proposed 100-day AI agenda for the U.S. Congress](../surveys/security-governance/2026-bill-gates-congress-ai-100-day-agenda.md) — Open letter. Public-service pilots, support for workers, frontier-model oversight, and protections for minors.
@@ -37,7 +41,7 @@
 - [Freehand and model capability in agent harness comparisons](../surveys/coding-agents/2026-freehand-agent-harness-model-capability.md) — arXiv v1. Eleven evaluation settings, list-price costs, and model-by-harness effects.
 - [AWS re:Invent 2026 on data foundations for agents](../surveys/llm-infrastructure/2026-aws-reinvent-agent-data-foundation.md) — AWS launch roundup. Aurora and S3 Tables, Athena powered by DuckDB, and AWS Context availability.
 - [UltraSim for GPU-based packet-level AI cluster simulation](../surveys/llm-infrastructure/2026-ultrasim-gpu-packet-level-cluster-simulation.md) — arXiv v1. Training and inference traces, simulation runtime, and comparisons with simulators and deployments.
-- [The eight-company joint statement on post-quantum migration](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.
+- [The December 2 industry statement on post-quantum migration](../surveys/security-governance/2026-industry-joint-statement-pqc-migration.md) — Industry statement and public-agency sources. NIST standards, threat assessments, and migration planning.
 
 ## Added 2026-12-02
 

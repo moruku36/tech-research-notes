@@ -30,4 +30,4 @@ The dates come from the FAQ’s description of CNSSP 15 for NSS. The FAQ also de
 
 ## Related notes
 
-[The eight-company joint statement on post-quantum migration](2026-industry-joint-statement-pqc-migration.md)
+[The December 2 industry statement on post-quantum migration](2026-industry-joint-statement-pqc-migration.md)
