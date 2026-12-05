@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-06
 
+- [Automatic vector compression in AlloyDB ScaNN indexes](../surveys/llm-infrastructure/2026-alloydb-scann-automatic-vector-compression.md)
+- [Adaptive execution planning for LLM generative inference](../surveys/llm-infrastructure/2026-adaptive-optimizer-generative-inference.md)
 - [OpenAI and Anthropic on cryptographic findings and faster PQC migration](../surveys/security-governance/2026-openai-anthropic-cryptography-disclosure-pqc.md)
 
 ## 2026-12-05

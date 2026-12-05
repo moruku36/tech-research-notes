@@ -5,6 +5,11 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-06
+
+- [Automatic vector compression in AlloyDB ScaNN indexes](2026-alloydb-scann-automatic-vector-compression.md) — Google Cloud article and documentation. PCA, SQ8, reordering, and the scope of the compression ratio.
+- [Adaptive execution planning for LLM generative inference](2026-adaptive-optimizer-generative-inference.md) — arXiv v1. Logical and physical plans, KV-cache precision and placement, and replanning during generation.
+
 ## Added 2026-12-05
 
 - [Microsoft Catapult and FPGA acceleration for Bing ranking](2014-microsoft-catapult-bing-fpga-ranking.md) — Qiita explainer and ISCA 2014 paper. Ranking scope, p95 latency and throughput, and recovery.
