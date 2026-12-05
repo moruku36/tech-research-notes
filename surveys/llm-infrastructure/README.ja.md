@@ -5,6 +5,11 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-06追加
+
+- [AlloyDB ScaNN索引の自動ベクトル圧縮](2026-alloydb-scann-automatic-vector-compression.ja.md) — Google Cloudの技術記事と公式文書。PCA、SQ8、再ランキング、圧縮比の範囲。
+- [LLM生成推論の適応的な実行計画](2026-adaptive-optimizer-generative-inference.ja.md) — arXiv v1。論理計画と物理計画、KVキャッシュの精度と配置、生成中の再計画。
+
 ## 2026-12-05追加
 
 - [Microsoft CatapultによるBingランキングのFPGA高速化](2014-microsoft-catapult-bing-fpga-ranking.ja.md) — Qiitaの解説とISCA 2014原論文。ランキングの処理範囲、p95遅延と処理量、障害時の再構成。
