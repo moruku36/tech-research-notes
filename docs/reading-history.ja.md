@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-07
+
+- [DeepSeek API料金とOpenRouterの表示先切り替え](../surveys/llm-infrastructure/2026-deepseek-api-pricing-openrouter-provider-switches.ja.md)
+
 ## 2026-12-06
 
 - [PHOTONによる省メモリーな階層型言語生成](../surveys/llm-infrastructure/2026-photon-hierarchical-generation.ja.md)
