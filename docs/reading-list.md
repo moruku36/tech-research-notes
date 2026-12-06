@@ -9,6 +9,7 @@
 
 ## Added 2026-12-07
 
+- [Krier on intelligence as a resource for AI system design](../surveys/agent-safety/2026-krier-intelligence-as-a-resource.md) — Working paper and arXiv v1. Bounded services, authority at system boundaries, and oversight of automated R&D.
 - [DeepSeek API pricing and OpenRouter provider switches](../surveys/llm-infrastructure/2026-deepseek-api-pricing-openrouter-provider-switches.md) — i10X and official sources. Card provider changes, direct peak/off-peak rates, and input/output cost scenarios.
 
 ## Added 2026-12-06
