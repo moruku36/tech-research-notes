@@ -9,6 +9,7 @@
 
 ## Added 2026-12-06
 
+- [PHOTON for memory-efficient hierarchical language generation](../surveys/llm-infrastructure/2026-photon-hierarchical-generation.md) — arXiv v2. Hierarchical KV caching, recursive generation, and the scope of quality evaluation.
 - [Automatic vector compression in AlloyDB ScaNN indexes](../surveys/llm-infrastructure/2026-alloydb-scann-automatic-vector-compression.md) — Google Cloud article and documentation. PCA, SQ8, reordering, and the scope of the compression ratio.
 - [Adaptive execution planning for LLM generative inference](../surveys/llm-infrastructure/2026-adaptive-optimizer-generative-inference.md) — arXiv v1. Logical and physical plans, KV-cache precision and placement, and replanning during generation.
 - [OpenAI and Anthropic on cryptographic findings and faster PQC migration](../surveys/security-governance/2026-openai-anthropic-cryptography-disclosure-pqc.md) — December 5 joint statement. Scope of disclosure, advance notice to the U.S. government, and a revised migration target.
