@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-07
+
+- [DeepSeek API pricing and OpenRouter provider switches](2026-deepseek-api-pricing-openrouter-provider-switches.md) — i10X and official sources. Card provider changes, direct peak/off-peak rates, and input/output cost scenarios.
+
 ## Added 2026-12-06
 
 - [PHOTON for memory-efficient hierarchical language generation](2026-photon-hierarchical-generation.md) — arXiv v2. Hierarchical KV caching, recursive generation, and the scope of quality evaluation.

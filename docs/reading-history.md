@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-07
+
+- [DeepSeek API pricing and OpenRouter provider switches](../surveys/llm-infrastructure/2026-deepseek-api-pricing-openrouter-provider-switches.md)
+
 ## 2026-12-06
 
 - [PHOTON for memory-efficient hierarchical language generation](../surveys/llm-infrastructure/2026-photon-hierarchical-generation.md)

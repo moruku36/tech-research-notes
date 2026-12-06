@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-07追加
+
+- [DeepSeek API料金とOpenRouterの表示先切り替え](2026-deepseek-api-pricing-openrouter-provider-switches.ja.md) — i10Xの記事と公式資料。表示先の切り替え、直販の時間帯別料金、入出力別の費用。
+
 ## 2026-12-06追加
 
 - [PHOTONによる省メモリーな階層型言語生成](2026-photon-hierarchical-generation.ja.md) — arXiv v2。階層型KVキャッシュ、再帰生成、品質評価の範囲。
