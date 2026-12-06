@@ -9,6 +9,7 @@
 
 ## 2026-12-06追加
 
+- [PHOTONによる省メモリーな階層型言語生成](../surveys/llm-infrastructure/2026-photon-hierarchical-generation.ja.md) — arXiv v2。階層型KVキャッシュ、再帰生成、品質評価の範囲。
 - [AlloyDB ScaNN索引の自動ベクトル圧縮](../surveys/llm-infrastructure/2026-alloydb-scann-automatic-vector-compression.ja.md) — Google Cloudの技術記事と公式文書。PCA、SQ8、再ランキング、圧縮比の範囲。
 - [LLM生成推論の適応的な実行計画](../surveys/llm-infrastructure/2026-adaptive-optimizer-generative-inference.ja.md) — arXiv v1。論理計画と物理計画、KVキャッシュの精度と配置、生成中の再計画。
 - [OpenAI・Anthropicの暗号上の発見と耐量子暗号への移行前倒し](../surveys/security-governance/2026-openai-anthropic-cryptography-disclosure-pqc.ja.md) — 12月5日の共同声明。公表された影響範囲、米政府への報告、移行目標の前倒し。

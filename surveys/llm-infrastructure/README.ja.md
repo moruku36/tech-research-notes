@@ -7,6 +7,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-06追加
 
+- [PHOTONによる省メモリーな階層型言語生成](2026-photon-hierarchical-generation.ja.md) — arXiv v2。階層型KVキャッシュ、再帰生成、品質評価の範囲。
 - [AlloyDB ScaNN索引の自動ベクトル圧縮](2026-alloydb-scann-automatic-vector-compression.ja.md) — Google Cloudの技術記事と公式文書。PCA、SQ8、再ランキング、圧縮比の範囲。
 - [LLM生成推論の適応的な実行計画](2026-adaptive-optimizer-generative-inference.ja.md) — arXiv v1。論理計画と物理計画、KVキャッシュの精度と配置、生成中の再計画。
 
