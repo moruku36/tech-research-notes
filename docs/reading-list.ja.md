@@ -9,6 +9,7 @@
 
 ## 2026-12-07追加
 
+- [知能を資源として捉えるAI安全設計](../surveys/agent-safety/2026-krier-intelligence-as-a-resource.ja.md) — ワーキングペーパーとarXiv v1。用途を限定したサービス、システム境界の権限、研究開発の自動化と監督。
 - [DeepSeek API料金とOpenRouterの表示先切り替え](../surveys/llm-infrastructure/2026-deepseek-api-pricing-openrouter-provider-switches.ja.md) — i10Xの記事と公式資料。表示先の切り替え、直販の時間帯別料金、入出力別の費用。
 
 ## 2026-12-06追加

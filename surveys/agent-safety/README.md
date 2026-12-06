@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-07
+
+- [Krier on intelligence as a resource for AI system design](2026-krier-intelligence-as-a-resource.md) — Working paper and arXiv v1. Bounded services, authority at system boundaries, and oversight of automated R&D.
+
 ## Added 2026-12-05
 
 - [OpenAI’s three sources of evidence for measuring alignment](2026-openai-alignment-measurement-evidence.md) — OpenAI research article. Static evaluations, training and deployment observations, and adversarial auditing.
