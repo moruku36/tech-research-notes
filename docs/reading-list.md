@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-08
+
+- [Anthropic’s playbook for taking agents into production](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.md) — Anthropic field guide. Acceptance criteria, held-out evaluations, shadow mode, and rollout ownership.
+- [DeepSeek’s OpenRouter token and request rankings for the week of November 30](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.md) — City News Service and OpenRouter. Model-level tokens, developer-level text requests, and denominator limits.
+
 ## Added 2026-12-07
 
 - [Azure datacenter networking and failure boundaries](../surveys/cloud-resilience/2026-azure-datacenter-network-evolution.md) — Zenn and primary sources. OneWAN, availability zones, host and switch offloads, and evidence boundaries.

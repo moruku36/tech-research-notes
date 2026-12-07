@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-08
+
+- [Anthropic’s playbook for taking agents into production](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.md)
+- [DeepSeek’s OpenRouter token and request rankings for the week of November 30](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.md)
+
 ## 2026-12-07
 
 - [Azure datacenter networking and failure boundaries](../surveys/cloud-resilience/2026-azure-datacenter-network-evolution.md)

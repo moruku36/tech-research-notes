@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-08
+
+- [Anthropic FDEによるAIエージェントの本番導入手順](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.ja.md)
+- [OpenRouterの週次集計で見るDeepSeekのトークン量とリクエスト数](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.ja.md)
+
 ## 2026-12-07
 
 - [Azureデータセンター網の進化と障害の境界](../surveys/cloud-resilience/2026-azure-datacenter-network-evolution.ja.md)

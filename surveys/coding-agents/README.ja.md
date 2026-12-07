@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-08追加
+
+- [Anthropic FDEによるAIエージェントの本番導入手順](2026-anthropic-fde-agent-production-playbook.ja.md) — Anthropicの実務記事。受け入れ基準、未使用の評価セット、シャドー運用、運用責任。
+
 ## 2026-12-04追加
 
 - [Sakana AIによるワークロード別の最小二乗ソルバー探索](2026-sakana-practical-least-squares-discovery.ja.md) — Sakana AIの解説とarXiv v1。残差条件、計測ノイズを抑えた評価、未使用データでの比較。
