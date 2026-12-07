@@ -5,6 +5,10 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-12-08追加
+
+- [OpenRouterの週次集計で見るDeepSeekのトークン量とリクエスト数](2026-deepseek-openrouter-weekly-usage-nov30.ja.md) — City News ServiceとOpenRouter。モデル別トークン量、開発元別テキスト要求、分母の範囲。
+
 ## 2026-12-05追加
 
 - [Progress Index v1で測る公開重みモデルの到達時期の差](2026-raschka-open-weight-progress-index-lag.ja.md) — Sebastian Raschkaの分析。公開時と観測時の日数差、Progress Index v1の尺度。

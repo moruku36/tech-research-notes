@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-08
+
+- [DeepSeek’s OpenRouter token and request rankings for the week of November 30](2026-deepseek-openrouter-weekly-usage-nov30.md) — City News Service and OpenRouter. Model-level tokens, developer-level text requests, and denominator limits.
+
 ## Added 2026-12-05
 
 - [Measuring open-weight model release lags with Progress Index v1](2026-raschka-open-weight-progress-index-lag.md) — Sebastian Raschka’s analysis. Release-day and snapshot lags on the Progress Index v1 scale.

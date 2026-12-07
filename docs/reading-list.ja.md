@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-08追加
+
+- [Anthropic FDEによるAIエージェントの本番導入手順](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.ja.md) — Anthropicの実務記事。受け入れ基準、未使用の評価セット、シャドー運用、運用責任。
+- [OpenRouterの週次集計で見るDeepSeekのトークン量とリクエスト数](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.ja.md) — City News ServiceとOpenRouter。モデル別トークン量、開発元別テキスト要求、分母の範囲。
+
 ## 2026-12-07追加
 
 - [Azureデータセンター網の進化と障害の境界](../surveys/cloud-resilience/2026-azure-datacenter-network-evolution.ja.md) — Zennと一次資料。OneWAN、可用性ゾーン、ホストとスイッチのオフロード、確認範囲。
