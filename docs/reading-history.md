@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-08
 
+- [Anthropic on measuring capabilities to pace frontier development](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.md)
+- [Governed Amazon Bedrock inference and its enforcement boundaries](../surveys/security-governance/2026-aws-governed-bedrock-inference.md)
 - [Anthropic’s playbook for taking agents into production](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.md)
 - [DeepSeek’s OpenRouter token and request rankings for the week of November 30](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.md)
 

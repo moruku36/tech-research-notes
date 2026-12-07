@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-08追加
+
+- [Amazon Bedrockの推論統制と強制範囲](2026-aws-governed-bedrock-inference.ja.md) — AWSの手順とサンプル。ID連携、認証情報発行時の予算判定、リージョン横断の統制。
+
 ## 2026-12-06追加
 
 - [OpenAI・Anthropicの暗号上の発見と耐量子暗号への移行前倒し](2026-openai-anthropic-cryptography-disclosure-pqc.ja.md) — 12月5日の共同声明。公表された影響範囲、米政府への報告、移行目標の前倒し。

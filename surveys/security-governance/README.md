@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-08
+
+- [Governed Amazon Bedrock inference and its enforcement boundaries](2026-aws-governed-bedrock-inference.md) — AWS walkthrough and sample. Federation, credential-time budgets, and cross-Region controls.
+
 ## Added 2026-12-06
 
 - [OpenAI and Anthropic on cryptographic findings and faster PQC migration](2026-openai-anthropic-cryptography-disclosure-pqc.md) — December 5 joint statement. Scope of disclosure, advance notice to the U.S. government, and a revised migration target.

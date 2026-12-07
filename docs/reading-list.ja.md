@@ -9,6 +9,8 @@
 
 ## 2026-12-08追加
 
+- [Anthropicが提案する先端AI開発のペース管理と能力指標](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.ja.md) — AnthropicとOpenAIの論考。事前学習損失、能力評価、独立監査。
+- [Amazon Bedrockの推論統制と強制範囲](../surveys/security-governance/2026-aws-governed-bedrock-inference.ja.md) — AWSの手順とサンプル。ID連携、認証情報発行時の予算判定、リージョン横断の統制。
 - [Anthropic FDEによるAIエージェントの本番導入手順](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.ja.md) — Anthropicの実務記事。受け入れ基準、未使用の評価セット、シャドー運用、運用責任。
 - [OpenRouterの週次集計で見るDeepSeekのトークン量とリクエスト数](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.ja.md) — City News ServiceとOpenRouter。モデル別トークン量、開発元別テキスト要求、分母の範囲。
 

@@ -9,6 +9,8 @@
 
 ## Added 2026-12-08
 
+- [Anthropic on measuring capabilities to pace frontier development](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.md) — Anthropic and OpenAI essays. Pretraining loss, capability evaluations, and independent oversight.
+- [Governed Amazon Bedrock inference and its enforcement boundaries](../surveys/security-governance/2026-aws-governed-bedrock-inference.md) — AWS walkthrough and sample. Federation, credential-time budgets, and cross-Region controls.
 - [Anthropic’s playbook for taking agents into production](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.md) — Anthropic field guide. Acceptance criteria, held-out evaluations, shadow mode, and rollout ownership.
 - [DeepSeek’s OpenRouter token and request rankings for the week of November 30](../surveys/articles/2026-deepseek-openrouter-weekly-usage-nov30.md) — City News Service and OpenRouter. Model-level tokens, developer-level text requests, and denominator limits.
 

@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-08追加
+
+- [Anthropicが提案する先端AI開発のペース管理と能力指標](2026-anthropic-frontier-pacing-capability-metrics.ja.md) — AnthropicとOpenAIの論考。事前学習損失、能力評価、独立監査。
+
 ## 2026-12-07追加
 
 - [知能を資源として捉えるAI安全設計](2026-krier-intelligence-as-a-resource.ja.md) — ワーキングペーパーとarXiv v1。用途を限定したサービス、システム境界の権限、研究開発の自動化と監督。
