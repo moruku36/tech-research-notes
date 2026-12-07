@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-07
+
+- [Azure datacenter networking and failure boundaries](2026-azure-datacenter-network-evolution.md) — Zenn and primary sources. OneWAN, availability zones, host and switch offloads, and evidence boundaries.
+
 ## Added 2026-12-01
 
 - [Practicing failover during ordinary deployments](2026-cane-failover-in-regular-operations.md) — Practitioner article. Standby drift, surviving capacity, and failure detection tests.

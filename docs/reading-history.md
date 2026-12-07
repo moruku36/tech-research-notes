@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-07
 
+- [Azure datacenter networking and failure boundaries](../surveys/cloud-resilience/2026-azure-datacenter-network-evolution.md)
 - [Krier on intelligence as a resource for AI system design](../surveys/agent-safety/2026-krier-intelligence-as-a-resource.md)
 - [DeepSeek API pricing and OpenRouter provider switches](../surveys/llm-infrastructure/2026-deepseek-api-pricing-openrouter-provider-switches.md)
 

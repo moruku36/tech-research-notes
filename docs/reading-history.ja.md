@@ -7,6 +7,7 @@
 
 ## 2026-12-07
 
+- [Azureデータセンター網の進化と障害の境界](../surveys/cloud-resilience/2026-azure-datacenter-network-evolution.ja.md)
 - [知能を資源として捉えるAI安全設計](../surveys/agent-safety/2026-krier-intelligence-as-a-resource.ja.md)
 - [DeepSeek API料金とOpenRouterの表示先切り替え](../surveys/llm-infrastructure/2026-deepseek-api-pricing-openrouter-provider-switches.ja.md)
 
