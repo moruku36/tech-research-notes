@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-08
+
+- [Anthropic on measuring capabilities to pace frontier development](2026-anthropic-frontier-pacing-capability-metrics.md) — Anthropic and OpenAI essays. Pretraining loss, capability evaluations, and independent oversight.
+
 ## Added 2026-12-07
 
 - [Krier on intelligence as a resource for AI system design](2026-krier-intelligence-as-a-resource.md) — Working paper and arXiv v1. Bounded services, authority at system boundaries, and oversight of automated R&D.
