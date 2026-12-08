@@ -9,6 +9,11 @@
 
 ## Added 2026-12-09
 
+- [Anthropic’s harness audits and the cost of redundant constraints](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.md) — Developer article. Redundant reviews, forced delegation, and the limits of a toy benchmark.
+- [Claude Code in social science: more project starts, no clear rise in papers out](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.md) — Working paper and RCT. Six-month output, randomized access offers, and nonrandom early adopters.
+- [Strands Box on AWS AgentCore and what each isolation layer enforces](../surveys/security-governance/2026-aws-strands-box-agentcore-isolation.md) — AWS walkthrough and docs. Box policy, microVMs, gateway credentials, and private networking.
+- [AWS Outposts ECMP and stateful firewall session handling](../surveys/cloud-resilience/2026-aws-outposts-stateful-firewall-ecmp.md) — AWS guidance. Asymmetric return paths, session state, and uplink maintenance.
+- [CI/CD for BigQuery data agents and what the sample actually tests](../surveys/articles/2026-google-cloud-bigquery-data-agent-cicd.md) — Google Cloud article and sample. Configuration promotion, offline tests, and live validation gaps.
 - [Anthropic’s Workload Authorization Grant and the limits of agent identity](../surveys/security-governance/2026-anthropic-workload-authorization-grant.md) — Announcement, draft, and beta docs. Issuer trust, destination policy, and session auditing.
 - [Google Cloud’s Gemini 4 Hydrogen and Neon customer adoption claims](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.md) — Google Cloud follow-up. Launch telemetry, tool-enabled requests, and customer evaluation limits.
 - [OpenRouter State of AI 2026: agentic traffic and blended cost](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.md) — Platform report and chart data. Agentic key classification, cached input, paid spend, and sampling limits.

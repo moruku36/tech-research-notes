@@ -7,6 +7,7 @@ Vendor reports, conference recaps and company articles appear alongside a work/l
 
 ## Added 2026-12-09
 
+- [CI/CD for BigQuery data agents and what the sample actually tests](2026-google-cloud-bigquery-data-agent-cicd.md) — Google Cloud article and sample. Configuration promotion, offline tests, and live validation gaps.
 - [Google Cloud’s Gemini 4 Hydrogen and Neon customer adoption claims](2026-google-cloud-gemini-hydrogen-neon-adoption.md) — Google Cloud follow-up. Launch telemetry, tool-enabled requests, and customer evaluation limits.
 - [Knuth’s AI-assisted errata and the cost of verification](2026-knuth-ai-errata-verification.md) — Lecture essay and Knuth’s sources. Duplicate reports, temporary review pause, and proof validation.
 - [Ken Mizutani’s 2026 AI agent review and what its evidence measures](2026-mizutani-ai-agent-year-in-review.md) — Year-end interview and source checks. Model and harness results, U.S. vacancies, and paper-count scope.

@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-09
+
+- [Anthropic’s harness audits and the cost of redundant constraints](2026-anthropic-unhobbling-agent-harnesses.md) — Developer article. Redundant reviews, forced delegation, and the limits of a toy benchmark.
+
 ## Added 2026-12-08
 
 - [NRI’s architecture-led Java rewrite and the evidence behind its claims](2026-nri-architecture-led-java-rewrite.md) — Release and critical reading. Source-line counts, modeled maintenance savings, and missing cutover evidence.

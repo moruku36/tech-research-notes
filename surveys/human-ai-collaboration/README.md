@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-09
+
+- [Claude Code in social science: more project starts, no clear rise in papers out](2026-anthropic-coding-agents-social-science-rct.md) — Working paper and RCT. Six-month output, randomized access offers, and nonrandom early adopters.
+
 ## Added 2026-12-03
 
 - [An observational study of Claude use and wellbeing](2026-anthropic-claude-use-and-wellbeing.md) — Anthropic observational study. Intentional use, six-month follow-up, self-reporting, and selection.

@@ -9,6 +9,11 @@
 
 ## 2026-12-09追加
 
+- [Anthropicのハーネス監査と重複した制約のコスト](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.ja.md) — 開発者記事。重複レビュー、強制委譲、簡易ベンチマークの限界。
+- [社会科学のClaude Code試験では着手が増え、論文提出の増加は確認できず](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.ja.md) — ワーキングペーパーと無作為化試験。6か月後の成果、利用機会の提供、先行利用者との差。
+- [AWS AgentCore上のStrands Boxと多層隔離の強制範囲](../surveys/security-governance/2026-aws-strands-box-agentcore-isolation.ja.md) — AWSの手順と公式文書。Boxのポリシー、microVM、ゲートウェイの資格情報、VPCでの隔離。
+- [AWS OutpostsのECMPとステートフルファイアウォールのセッション管理](../surveys/cloud-resilience/2026-aws-outposts-stateful-firewall-ecmp.ja.md) — AWSの設計指針。非対称な復路、セッション状態、アップリンク保守。
+- [BigQueryデータエージェントのCI/CDと公開サンプルの検証範囲](../surveys/articles/2026-google-cloud-bigquery-data-agent-cicd.ja.md) — Google Cloudの記事とサンプル。設定の昇格、オフラインテスト、本番相当の検証の不足。
 - [AnthropicのWorkload Authorization Grantとエージェント識別の限界](../surveys/security-governance/2026-anthropic-workload-authorization-grant.ja.md) — 発表・ドラフト・ベータ文書。発行者の信頼、接続先での認可、セッション監査。
 - [Google CloudのGemini 4 Hydrogen・Neon導入事例と測定範囲](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.ja.md) — Google Cloudの続報。公開直後の利用量、ツール有効化、顧客評価の範囲。
 - [OpenRouter年次報告2026に見るエージェント型の利用と実効単価](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.ja.md) — プラットフォーム報告と図表データ。キー分類、キャッシュ入力、有償支出、集計範囲。

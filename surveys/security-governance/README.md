@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-09
 
+- [Strands Box on AWS AgentCore and what each isolation layer enforces](2026-aws-strands-box-agentcore-isolation.md) — AWS walkthrough and docs. Box policy, microVMs, gateway credentials, and private networking.
 - [Anthropic’s Workload Authorization Grant and the limits of agent identity](2026-anthropic-workload-authorization-grant.md) — Announcement, draft, and beta docs. Issuer trust, destination policy, and session auditing.
 
 ## Added 2026-12-08

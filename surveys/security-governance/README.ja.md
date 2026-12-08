@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-09追加
 
+- [AWS AgentCore上のStrands Boxと多層隔離の強制範囲](2026-aws-strands-box-agentcore-isolation.ja.md) — AWSの手順と公式文書。Boxのポリシー、microVM、ゲートウェイの資格情報、VPCでの隔離。
 - [AnthropicのWorkload Authorization Grantとエージェント識別の限界](2026-anthropic-workload-authorization-grant.ja.md) — 発表・ドラフト・ベータ文書。発行者の信頼、接続先での認可、セッション監査。
 
 ## 2026-12-08追加
