@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-09追加
+
+- [AnthropicのWorkload Authorization Grantとエージェント識別の限界](2026-anthropic-workload-authorization-grant.ja.md) — 発表・ドラフト・ベータ文書。発行者の信頼、接続先での認可、セッション監査。
+
 ## 2026-12-08追加
 
 - [Amazon Bedrockの推論統制と強制範囲](2026-aws-governed-bedrock-inference.ja.md) — AWSの手順とサンプル。ID連携、認証情報発行時の予算判定、リージョン横断の統制。

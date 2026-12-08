@@ -7,6 +7,7 @@
 
 ## 2026-12-09
 
+- [AnthropicのWorkload Authorization Grantとエージェント識別の限界](../surveys/security-governance/2026-anthropic-workload-authorization-grant.ja.md)
 - [Google CloudのGemini 4 Hydrogen・Neon導入事例と測定範囲](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.ja.md)
 - [OpenRouter年次報告2026に見るエージェント型の利用と実効単価](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.ja.md)
 - [クヌースのAI支援による正誤報告と検証の負担](../surveys/articles/2026-knuth-ai-errata-verification.ja.md)
