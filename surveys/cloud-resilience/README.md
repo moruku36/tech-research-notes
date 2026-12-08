@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-09
+
+- [Mercari’s SRE Agent for alert triage and incident response](2026-mercari-sre-agent-alert-incident.md) — SRE Meetup slides. Two response paths, out-of-agent escalation, scoped tools, and unmeasured outcomes.
+
 ## Added 2026-12-07
 
 - [Azure datacenter networking and failure boundaries](2026-azure-datacenter-network-evolution.md) — Zenn and primary sources. OneWAN, availability zones, host and switch offloads, and evidence boundaries.

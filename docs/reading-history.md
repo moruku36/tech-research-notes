@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-09
 
+- [Mercari’s SRE Agent for alert triage and incident response](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.md)
 - [Ken Mizutani’s 2026 AI agent review and what its evidence measures](../surveys/articles/2026-mizutani-ai-agent-year-in-review.md)
 
 ## 2026-12-08

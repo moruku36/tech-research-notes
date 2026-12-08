@@ -9,6 +9,7 @@
 
 ## Added 2026-12-09
 
+- [Mercari’s SRE Agent for alert triage and incident response](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.md) — SRE Meetup slides. Two response paths, out-of-agent escalation, scoped tools, and unmeasured outcomes.
 - [Ken Mizutani’s 2026 AI agent review and what its evidence measures](../surveys/articles/2026-mizutani-ai-agent-year-in-review.md) — Year-end interview and source checks. Model and harness results, U.S. vacancies, and paper-count scope.
 
 ## Added 2026-12-08
