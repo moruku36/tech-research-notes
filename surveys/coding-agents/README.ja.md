@@ -7,6 +7,8 @@ AIコーディング支援・自動修復・自動レビューのベンチマー
 
 ## 2026-12-08追加
 
+- [NRIのアーキテクチャ刷新型Javaリライトと効果の根拠](2026-nri-architecture-led-java-rewrite.ja.md) — 発表の批判的確認。コード行数、保守工数の試算、本番切替の未確認点。
+- [NRIのレガシー刷新の関連資料と別案件の本番移行事例](2026-nri-legacy-modernization-related-evidence.ja.md) — 関連資料。NRIの先行発表とIR、移行リスク、別案件のJR東海の本番切替。
 - [Wayne Suttonのソフトウェアファクトリー図解とConvex](2026-convex-software-factory-verification.ja.md) — 設計の図解。並列数を制限したキュー、マージ前の検証、各機能が担う範囲。
 - [Anthropic FDEによるAIエージェントの本番導入手順](2026-anthropic-fde-agent-production-playbook.ja.md) — Anthropicの実務記事。受け入れ基準、未使用の評価セット、シャドー運用、運用責任。
 

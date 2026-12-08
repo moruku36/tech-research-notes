@@ -7,6 +7,8 @@
 
 ## 2026-12-08
 
+- [NRIのアーキテクチャ刷新型Javaリライトと効果の根拠](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.ja.md)
+- [NRIのレガシー刷新の関連資料と別案件の本番移行事例](../surveys/coding-agents/2026-nri-legacy-modernization-related-evidence.ja.md)
 - [Wayne Suttonのソフトウェアファクトリー図解とConvex](../surveys/coding-agents/2026-convex-software-factory-verification.ja.md)
 - [Hatcheryの原ログ検索によるエージェント記憶](../surveys/llm-infrastructure/2026-hatchery-agent-memory-event-logs.ja.md)
 - [Anthropicが提案する先端AI開発のペース管理と能力指標](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.ja.md)

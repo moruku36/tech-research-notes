@@ -7,6 +7,8 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-08
 
+- [NRI’s architecture-led Java rewrite and the evidence behind its claims](2026-nri-architecture-led-java-rewrite.md) — Release and critical reading. Source-line counts, modeled maintenance savings, and missing cutover evidence.
+- [Related evidence on NRI’s legacy modernization and a separate production migration](2026-nri-legacy-modernization-related-evidence.md) — Companion sources. Earlier NRI releases and IR updates, rewrite risks, and the separate JR Central cutover.
 - [Wayne Sutton’s software factory explainer using Convex](2026-convex-software-factory-verification.md) — Illustrated proposal. Bounded queues, verification before merge, and component boundaries.
 - [Anthropic’s playbook for taking agents into production](2026-anthropic-fde-agent-production-playbook.md) — Anthropic field guide. Acceptance criteria, held-out evaluations, shadow mode, and rollout ownership.
 

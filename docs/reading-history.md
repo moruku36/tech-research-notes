@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-08
 
+- [NRI’s architecture-led Java rewrite and the evidence behind its claims](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.md)
+- [Related evidence on NRI’s legacy modernization and a separate production migration](../surveys/coding-agents/2026-nri-legacy-modernization-related-evidence.md)
 - [Wayne Sutton’s software factory explainer using Convex](../surveys/coding-agents/2026-convex-software-factory-verification.md)
 - [Hatchery’s event-log search baseline for agent memory](../surveys/llm-infrastructure/2026-hatchery-agent-memory-event-logs.md)
 - [Anthropic on measuring capabilities to pace frontier development](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.md)
