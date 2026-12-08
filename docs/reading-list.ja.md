@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-09追加
+
+- [水谷健の2026年AIエージェント総括と数字の読み方](../surveys/articles/2026-mizutani-ai-agent-year-in-review.ja.md) — 年末インタビューと出典照合。モデルとハーネス、米国の求人広告、論文集計の範囲。
+
 ## 2026-12-08追加
 
 - [NRIのアーキテクチャ刷新型Javaリライトと効果の根拠](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.ja.md) — 発表の批判的確認。コード行数、保守工数の試算、本番切替の未確認点。

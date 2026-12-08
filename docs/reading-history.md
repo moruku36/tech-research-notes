@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-09
+
+- [Ken Mizutani’s 2026 AI agent review and what its evidence measures](../surveys/articles/2026-mizutani-ai-agent-year-in-review.md)
+
 ## 2026-12-08
 
 - [NRI’s architecture-led Java rewrite and the evidence behind its claims](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.md)

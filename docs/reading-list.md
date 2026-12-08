@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-09
+
+- [Ken Mizutani’s 2026 AI agent review and what its evidence measures](../surveys/articles/2026-mizutani-ai-agent-year-in-review.md) — Year-end interview and source checks. Model and harness results, U.S. vacancies, and paper-count scope.
+
 ## Added 2026-12-08
 
 - [NRI’s architecture-led Java rewrite and the evidence behind its claims](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.md) — Release and critical reading. Source-line counts, modeled maintenance savings, and missing cutover evidence.
