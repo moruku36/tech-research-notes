@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-09
+
+- [水谷健の2026年AIエージェント総括と数字の読み方](../surveys/articles/2026-mizutani-ai-agent-year-in-review.ja.md)
+
 ## 2026-12-08
 
 - [NRIのアーキテクチャ刷新型Javaリライトと効果の根拠](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.ja.md)

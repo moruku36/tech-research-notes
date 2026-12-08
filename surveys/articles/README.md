@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-09
+
+- [Ken Mizutani’s 2026 AI agent review and what its evidence measures](2026-mizutani-ai-agent-year-in-review.md) — Year-end interview and source checks. Model and harness results, U.S. vacancies, and paper-count scope.
+
 ## Added 2026-12-08
 
 - [DeepSeek’s OpenRouter token and request rankings for the week of November 30](2026-deepseek-openrouter-weekly-usage-nov30.md) — City News Service and OpenRouter. Model-level tokens, developer-level text requests, and denominator limits.
