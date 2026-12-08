@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-08追加
+
+- [Hatcheryの原ログ検索によるエージェント記憶](2026-hatchery-agent-memory-event-logs.ja.md) — Hatcheryの評価報告。必要時の原ログ検索、モデルによるwikiの効果の違い、評価範囲。
+
 ## 2026-12-07追加
 
 - [DeepSeek API料金とOpenRouterの表示先切り替え](2026-deepseek-api-pricing-openrouter-provider-switches.ja.md) — i10Xの記事と公式資料。表示先の切り替え、直販の時間帯別料金、入出力別の費用。

@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-08
+
+- [Hatchery’s event-log search baseline for agent memory](2026-hatchery-agent-memory-event-logs.md) — Hatchery benchmark report. On-demand log search, model-dependent wiki gains, and evaluation scope.
+
 ## Added 2026-12-07
 
 - [DeepSeek API pricing and OpenRouter provider switches](2026-deepseek-api-pricing-openrouter-provider-switches.md) — i10X and official sources. Card provider changes, direct peak/off-peak rates, and input/output cost scenarios.
