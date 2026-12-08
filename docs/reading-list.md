@@ -9,6 +9,8 @@
 
 ## Added 2026-12-08
 
+- [NRI’s architecture-led Java rewrite and the evidence behind its claims](../surveys/coding-agents/2026-nri-architecture-led-java-rewrite.md) — Release and critical reading. Source-line counts, modeled maintenance savings, and missing cutover evidence.
+- [Related evidence on NRI’s legacy modernization and a separate production migration](../surveys/coding-agents/2026-nri-legacy-modernization-related-evidence.md) — Companion sources. Earlier NRI releases and IR updates, rewrite risks, and the separate JR Central cutover.
 - [Wayne Sutton’s software factory explainer using Convex](../surveys/coding-agents/2026-convex-software-factory-verification.md) — Illustrated proposal. Bounded queues, verification before merge, and component boundaries.
 - [Hatchery’s event-log search baseline for agent memory](../surveys/llm-infrastructure/2026-hatchery-agent-memory-event-logs.md) — Hatchery benchmark report. On-demand log search, model-dependent wiki gains, and evaluation scope.
 - [Anthropic on measuring capabilities to pace frontier development](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.md) — Anthropic and OpenAI essays. Pretraining loss, capability evaluations, and independent oversight.
