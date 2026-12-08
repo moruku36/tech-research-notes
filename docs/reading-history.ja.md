@@ -7,6 +7,7 @@
 
 ## 2026-12-09
 
+- [メルカリのSRE Agentによるアラートの一次対応とインシデント対応](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.ja.md)
 - [水谷健の2026年AIエージェント総括と数字の読み方](../surveys/articles/2026-mizutani-ai-agent-year-in-review.ja.md)
 
 ## 2026-12-08

@@ -9,6 +9,7 @@
 
 ## 2026-12-09追加
 
+- [メルカリのSRE Agentによるアラートの一次対応とインシデント対応](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.ja.md) — SRE Meetup資料。2つの対応ループ、外部のタイムアウト監視、操作権限、未確認の運用効果。
 - [水谷健の2026年AIエージェント総括と数字の読み方](../surveys/articles/2026-mizutani-ai-agent-year-in-review.ja.md) — 年末インタビューと出典照合。モデルとハーネス、米国の求人広告、論文集計の範囲。
 
 ## 2026-12-08追加

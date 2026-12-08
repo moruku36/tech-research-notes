@@ -4,6 +4,10 @@
 
 障害注入、復旧判定、実験の安全・協調を扱う論文。
 
+## 2026-12-09追加
+
+- [メルカリのSRE Agentによるアラートの一次対応とインシデント対応](2026-mercari-sre-agent-alert-incident.ja.md) — SRE Meetup資料。2つの対応ループ、外部のタイムアウト監視、操作権限、未確認の運用効果。
+
 ## 2026-12-07追加
 
 - [Azureデータセンター網の進化と障害の境界](2026-azure-datacenter-network-evolution.ja.md) — Zennと一次資料。OneWAN、可用性ゾーン、ホストとスイッチのオフロード、確認範囲。
