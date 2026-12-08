@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-09追加
+
+- [社会科学のClaude Code試験では着手が増え、論文提出の増加は確認できず](2026-anthropic-coding-agents-social-science-rct.ja.md) — ワーキングペーパーと無作為化試験。6か月後の成果、利用機会の提供、先行利用者との差。
+
 ## 2026-12-03追加
 
 - [Claudeの使い方とウェルビーイングに関する観察研究](2026-anthropic-claude-use-and-wellbeing.ja.md) — Anthropicの観察研究。利用の意図性、6か月の追跡、自己申告と選択の偏り。

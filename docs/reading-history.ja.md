@@ -7,6 +7,11 @@
 
 ## 2026-12-09
 
+- [Anthropicのハーネス監査と重複した制約のコスト](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.ja.md)
+- [社会科学のClaude Code試験では着手が増え、論文提出の増加は確認できず](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.ja.md)
+- [AWS AgentCore上のStrands Boxと多層隔離の強制範囲](../surveys/security-governance/2026-aws-strands-box-agentcore-isolation.ja.md)
+- [AWS OutpostsのECMPとステートフルファイアウォールのセッション管理](../surveys/cloud-resilience/2026-aws-outposts-stateful-firewall-ecmp.ja.md)
+- [BigQueryデータエージェントのCI/CDと公開サンプルの検証範囲](../surveys/articles/2026-google-cloud-bigquery-data-agent-cicd.ja.md)
 - [AnthropicのWorkload Authorization Grantとエージェント識別の限界](../surveys/security-governance/2026-anthropic-workload-authorization-grant.ja.md)
 - [Google CloudのGemini 4 Hydrogen・Neon導入事例と測定範囲](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.ja.md)
 - [OpenRouter年次報告2026に見るエージェント型の利用と実効単価](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.ja.md)

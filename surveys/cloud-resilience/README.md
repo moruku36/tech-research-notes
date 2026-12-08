@@ -6,6 +6,7 @@ Papers on fault injection, recovery decisions, safety and experiment coordinatio
 
 ## Added 2026-12-09
 
+- [AWS Outposts ECMP and stateful firewall session handling](2026-aws-outposts-stateful-firewall-ecmp.md) — AWS guidance. Asymmetric return paths, session state, and uplink maintenance.
 - [Mercari’s SRE Agent for alert triage and incident response](2026-mercari-sre-agent-alert-incident.md) — SRE Meetup slides. Two response paths, out-of-agent escalation, scoped tools, and unmeasured outcomes.
 
 ## Added 2026-12-07

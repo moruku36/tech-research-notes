@@ -6,6 +6,7 @@
 
 ## 2026-12-09追加
 
+- [AWS OutpostsのECMPとステートフルファイアウォールのセッション管理](2026-aws-outposts-stateful-firewall-ecmp.ja.md) — AWSの設計指針。非対称な復路、セッション状態、アップリンク保守。
 - [メルカリのSRE Agentによるアラートの一次対応とインシデント対応](2026-mercari-sre-agent-alert-incident.ja.md) — SRE Meetup資料。2つの対応ループ、外部のタイムアウト監視、操作権限、未確認の運用効果。
 
 ## 2026-12-07追加
