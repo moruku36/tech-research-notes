@@ -7,6 +7,8 @@
 
 ## 2026-12-09追加
 
+- [Google CloudのGemini 4 Hydrogen・Neon導入事例と測定範囲](2026-google-cloud-gemini-hydrogen-neon-adoption.ja.md) — Google Cloudの続報。公開直後の利用量、ツール有効化、顧客評価の範囲。
+- [クヌースのAI支援による正誤報告と検証の負担](2026-knuth-ai-errata-verification.ja.md) — 講演エッセイと本人の資料。重複報告、レビューの一時保留、証明の検証。
 - [水谷健の2026年AIエージェント総括と数字の読み方](2026-mizutani-ai-agent-year-in-review.ja.md) — 年末インタビューと出典照合。モデルとハーネス、米国の求人広告、論文集計の範囲。
 
 ## 2026-12-08追加

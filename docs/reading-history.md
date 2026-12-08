@@ -7,6 +7,9 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-09
 
+- [Google Cloud’s Gemini 4 Hydrogen and Neon customer adoption claims](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.md)
+- [OpenRouter State of AI 2026: agentic traffic and blended cost](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.md)
+- [Knuth’s AI-assisted errata and the cost of verification](../surveys/articles/2026-knuth-ai-errata-verification.md)
 - [Mercari’s SRE Agent for alert triage and incident response](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.md)
 - [Ken Mizutani’s 2026 AI agent review and what its evidence measures](../surveys/articles/2026-mizutani-ai-agent-year-in-review.md)
 
