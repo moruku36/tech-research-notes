@@ -9,6 +9,9 @@
 
 ## 2026-12-09追加
 
+- [Google CloudのGemini 4 Hydrogen・Neon導入事例と測定範囲](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.ja.md) — Google Cloudの続報。公開直後の利用量、ツール有効化、顧客評価の範囲。
+- [OpenRouter年次報告2026に見るエージェント型の利用と実効単価](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.ja.md) — プラットフォーム報告と図表データ。キー分類、キャッシュ入力、有償支出、集計範囲。
+- [クヌースのAI支援による正誤報告と検証の負担](../surveys/articles/2026-knuth-ai-errata-verification.ja.md) — 講演エッセイと本人の資料。重複報告、レビューの一時保留、証明の検証。
 - [メルカリのSRE Agentによるアラートの一次対応とインシデント対応](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.ja.md) — SRE Meetup資料。2つの対応ループ、外部のタイムアウト監視、操作権限、未確認の運用効果。
 - [水谷健の2026年AIエージェント総括と数字の読み方](../surveys/articles/2026-mizutani-ai-agent-year-in-review.ja.md) — 年末インタビューと出典照合。モデルとハーネス、米国の求人広告、論文集計の範囲。
 

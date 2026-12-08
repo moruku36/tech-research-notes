@@ -9,6 +9,9 @@
 
 ## Added 2026-12-09
 
+- [Google Cloud’s Gemini 4 Hydrogen and Neon customer adoption claims](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.md) — Google Cloud follow-up. Launch telemetry, tool-enabled requests, and customer evaluation limits.
+- [OpenRouter State of AI 2026: agentic traffic and blended cost](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.md) — Platform report and chart data. Agentic key classification, cached input, paid spend, and sampling limits.
+- [Knuth’s AI-assisted errata and the cost of verification](../surveys/articles/2026-knuth-ai-errata-verification.md) — Lecture essay and Knuth’s sources. Duplicate reports, temporary review pause, and proof validation.
 - [Mercari’s SRE Agent for alert triage and incident response](../surveys/cloud-resilience/2026-mercari-sre-agent-alert-incident.md) — SRE Meetup slides. Two response paths, out-of-agent escalation, scoped tools, and unmeasured outcomes.
 - [Ken Mizutani’s 2026 AI agent review and what its evidence measures](../surveys/articles/2026-mizutani-ai-agent-year-in-review.md) — Year-end interview and source checks. Model and harness results, U.S. vacancies, and paper-count scope.
 
