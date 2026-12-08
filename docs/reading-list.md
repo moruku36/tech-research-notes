@@ -9,6 +9,7 @@
 
 ## Added 2026-12-09
 
+- [Anthropic’s Workload Authorization Grant and the limits of agent identity](../surveys/security-governance/2026-anthropic-workload-authorization-grant.md) — Announcement, draft, and beta docs. Issuer trust, destination policy, and session auditing.
 - [Google Cloud’s Gemini 4 Hydrogen and Neon customer adoption claims](../surveys/articles/2026-google-cloud-gemini-hydrogen-neon-adoption.md) — Google Cloud follow-up. Launch telemetry, tool-enabled requests, and customer evaluation limits.
 - [OpenRouter State of AI 2026: agentic traffic and blended cost](../surveys/llm-infrastructure/2026-openrouter-state-of-ai-usage-cost.md) — Platform report and chart data. Agentic key classification, cached input, paid spend, and sampling limits.
 - [Knuth’s AI-assisted errata and the cost of verification](../surveys/articles/2026-knuth-ai-errata-verification.md) — Lecture essay and Knuth’s sources. Duplicate reports, temporary review pause, and proof validation.

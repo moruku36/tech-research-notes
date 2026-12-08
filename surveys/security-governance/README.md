@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-09
+
+- [Anthropic’s Workload Authorization Grant and the limits of agent identity](2026-anthropic-workload-authorization-grant.md) — Announcement, draft, and beta docs. Issuer trust, destination policy, and session auditing.
+
 ## Added 2026-12-08
 
 - [Governed Amazon Bedrock inference and its enforcement boundaries](2026-aws-governed-bedrock-inference.md) — AWS walkthrough and sample. Federation, credential-time budgets, and cross-Region controls.
