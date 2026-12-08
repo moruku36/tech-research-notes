@@ -7,6 +7,7 @@ AIコーディング支援・自動修復・自動レビューのベンチマー
 
 ## 2026-12-08追加
 
+- [Wayne Suttonのソフトウェアファクトリー図解とConvex](2026-convex-software-factory-verification.ja.md) — 設計の図解。並列数を制限したキュー、マージ前の検証、各機能が担う範囲。
 - [Anthropic FDEによるAIエージェントの本番導入手順](2026-anthropic-fde-agent-production-playbook.ja.md) — Anthropicの実務記事。受け入れ基準、未使用の評価セット、シャドー運用、運用責任。
 
 ## 2026-12-04追加

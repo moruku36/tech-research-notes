@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-08
 
+- [Wayne Sutton’s software factory explainer using Convex](2026-convex-software-factory-verification.md) — Illustrated proposal. Bounded queues, verification before merge, and component boundaries.
 - [Anthropic’s playbook for taking agents into production](2026-anthropic-fde-agent-production-playbook.md) — Anthropic field guide. Acceptance criteria, held-out evaluations, shadow mode, and rollout ownership.
 
 ## Added 2026-12-04

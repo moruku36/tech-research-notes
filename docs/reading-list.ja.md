@@ -9,6 +9,7 @@
 
 ## 2026-12-08追加
 
+- [Wayne Suttonのソフトウェアファクトリー図解とConvex](../surveys/coding-agents/2026-convex-software-factory-verification.ja.md) — 設計の図解。並列数を制限したキュー、マージ前の検証、各機能が担う範囲。
 - [Hatcheryの原ログ検索によるエージェント記憶](../surveys/llm-infrastructure/2026-hatchery-agent-memory-event-logs.ja.md) — Hatcheryの評価報告。必要時の原ログ検索、モデルによるwikiの効果の違い、評価範囲。
 - [Anthropicが提案する先端AI開発のペース管理と能力指標](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.ja.md) — AnthropicとOpenAIの論考。事前学習損失、能力評価、独立監査。
 - [Amazon Bedrockの推論統制と強制範囲](../surveys/security-governance/2026-aws-governed-bedrock-inference.ja.md) — AWSの手順とサンプル。ID連携、認証情報発行時の予算判定、リージョン横断の統制。
