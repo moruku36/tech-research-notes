@@ -9,6 +9,7 @@
 
 ## Added 2026-12-08
 
+- [Hatchery’s event-log search baseline for agent memory](../surveys/llm-infrastructure/2026-hatchery-agent-memory-event-logs.md) — Hatchery benchmark report. On-demand log search, model-dependent wiki gains, and evaluation scope.
 - [Anthropic on measuring capabilities to pace frontier development](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.md) — Anthropic and OpenAI essays. Pretraining loss, capability evaluations, and independent oversight.
 - [Governed Amazon Bedrock inference and its enforcement boundaries](../surveys/security-governance/2026-aws-governed-bedrock-inference.md) — AWS walkthrough and sample. Federation, credential-time budgets, and cross-Region controls.
 - [Anthropic’s playbook for taking agents into production](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.md) — Anthropic field guide. Acceptance criteria, held-out evaluations, shadow mode, and rollout ownership.

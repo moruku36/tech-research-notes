@@ -7,6 +7,7 @@
 
 ## 2026-12-08
 
+- [Hatcheryの原ログ検索によるエージェント記憶](../surveys/llm-infrastructure/2026-hatchery-agent-memory-event-logs.ja.md)
 - [Anthropicが提案する先端AI開発のペース管理と能力指標](../surveys/agent-safety/2026-anthropic-frontier-pacing-capability-metrics.ja.md)
 - [Amazon Bedrockの推論統制と強制範囲](../surveys/security-governance/2026-aws-governed-bedrock-inference.ja.md)
 - [Anthropic FDEによるAIエージェントの本番導入手順](../surveys/coding-agents/2026-anthropic-fde-agent-production-playbook.ja.md)
