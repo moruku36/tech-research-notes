@@ -7,6 +7,7 @@ AIコーディング支援・自動修復・自動レビューのベンチマー
 
 ## 2026-12-09追加
 
+- [Sakana AIのAutoSim──シミュレータの当てはまりと物理機構の発見](2026-sakana-autosim-programmatic-regression.ja.md) — arXiv v1と公開資料。実行可能なソルバー探索、長期予測、機構の復元とデータ分割の限界。
 - [Anthropicのハーネス監査と重複した制約のコスト](2026-anthropic-unhobbling-agent-harnesses.ja.md) — 開発者記事。重複レビュー、強制委譲、簡易ベンチマークの限界。
 
 ## 2026-12-08追加

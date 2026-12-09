@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-09
 
+- [Sakana AI’s AutoSim: fitting simulators versus discovering mechanisms](../surveys/coding-agents/2026-sakana-autosim-programmatic-regression.md)
 - [GitHub Copilot and technical hiring: what the 29% estimate means](../economics/2026-raymond-dillon-copilot-technical-hiring.md)
 - [Anthropic’s harness audits and the cost of redundant constraints](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.md)
 - [Claude Code in social science: more project starts, no clear rise in papers out](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.md)
