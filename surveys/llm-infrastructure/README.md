@@ -7,6 +7,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 ## Added 2026-12-09
 
+- [Network of Theseus: architecture conversion and the limits of the efficiency evidence](2026-mit-network-of-theseus.md) — MIT News and paper v2. Staged conversion, accuracy baselines, measured GPU latency, and unmeasured power savings.
 - [OpenRouter State of AI 2026: agentic traffic and blended cost](2026-openrouter-state-of-ai-usage-cost.md) — Platform report and chart data. Agentic key classification, cached input, paid spend, and sampling limits.
 
 ## Added 2026-12-08

@@ -7,6 +7,7 @@
 
 ## 2026-12-09
 
+- [Network of Theseus──モデル構造の変換と推論効率の実測範囲](../surveys/llm-infrastructure/2026-mit-network-of-theseus.ja.md)
 - [Sakana AIのAutoSim──シミュレータの当てはまりと物理機構の発見](../surveys/coding-agents/2026-sakana-autosim-programmatic-regression.ja.md)
 - [GitHub Copilotと技術職採用──「29%減」の推定範囲](../economics/2026-raymond-dillon-copilot-technical-hiring.ja.md)
 - [Anthropicのハーネス監査と重複した制約のコスト](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.ja.md)

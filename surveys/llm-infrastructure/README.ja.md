@@ -7,6 +7,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-09追加
 
+- [Network of Theseus──モデル構造の変換と推論効率の実測範囲](2026-mit-network-of-theseus.ja.md) — MIT Newsと論文v2。段階的な構造変換、精度差の比較条件、GPU遅延の実測と省電力の未検証。
 - [OpenRouter年次報告2026に見るエージェント型の利用と実効単価](2026-openrouter-state-of-ai-usage-cost.ja.md) — プラットフォーム報告と図表データ。キー分類、キャッシュ入力、有償支出、集計範囲。
 
 ## 2026-12-08追加
