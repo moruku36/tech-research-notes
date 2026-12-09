@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-10追加
+
+- [OpenAIの脆弱性対応事例──共有部品の影響調査から更新配備まで](../surveys/security-governance/2026-openai-coordinated-vulnerability-response.ja.md) — OpenAIの事例とMicrosoftの更新文書。共有部品、製品別の影響、修正公開と配備の区別。
+
 ## 2026-12-09追加
 
 - [Network of Theseus──モデル構造の変換と推論効率の実測範囲](../surveys/llm-infrastructure/2026-mit-network-of-theseus.ja.md) — MIT Newsと論文v2。段階的な構造変換、精度差の比較条件、GPU遅延の実測と省電力の未検証。

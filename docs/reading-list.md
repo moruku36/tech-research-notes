@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-10
+
+- [OpenAI’s vulnerability response case: from shared dependencies to deployed fixes](../surveys/security-governance/2026-openai-coordinated-vulnerability-response.md) — OpenAI report and Microsoft update notices. Shared dependencies, product-specific exposure, and patch publication versus deployment.
+
 ## Added 2026-12-09
 
 - [Network of Theseus: architecture conversion and the limits of the efficiency evidence](../surveys/llm-infrastructure/2026-mit-network-of-theseus.md) — MIT News and paper v2. Staged conversion, accuracy baselines, measured GPU latency, and unmeasured power savings.
