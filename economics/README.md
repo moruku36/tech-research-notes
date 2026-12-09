@@ -4,6 +4,10 @@
 
 Reading notes on economic research and corporate filings, prospectuses and financial disclosures. Academic research and disclosures/speeches are labeled separately; distinguish source claims, verified facts and interpretation.
 
+## Academic research — added 2026-12-09
+
+- [GitHub Copilot and technical hiring: what the 29% estimate means](2026-raymond-dillon-copilot-technical-hiring.md) — Labor economics preprint. Scheduled contract reviews, junior hiring, and confidence intervals.
+
 ## Academic research — added 2026-11-17
 
 - [Coffeehouses and science: access to knowledge in historical London](2026-coffeehouses-rise-science.md) — Economic-history working paper. Event study, correlation and model counterfactual separated.
