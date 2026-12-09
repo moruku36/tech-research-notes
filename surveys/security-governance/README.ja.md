@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-10追加
+
+- [OpenAIの脆弱性対応事例──共有部品の影響調査から更新配備まで](2026-openai-coordinated-vulnerability-response.ja.md) — OpenAIの事例とMicrosoftの更新文書。共有部品、製品別の影響、修正公開と配備の区別。
+
 ## 2026-12-09追加
 
 - [AWS AgentCore上のStrands Boxと多層隔離の強制範囲](2026-aws-strands-box-agentcore-isolation.ja.md) — AWSの手順と公式文書。Boxのポリシー、microVM、ゲートウェイの資格情報、VPCでの隔離。

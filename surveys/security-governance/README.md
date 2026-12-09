@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-10
+
+- [OpenAI’s vulnerability response case: from shared dependencies to deployed fixes](2026-openai-coordinated-vulnerability-response.md) — OpenAI report and Microsoft update notices. Shared dependencies, product-specific exposure, and patch publication versus deployment.
+
 ## Added 2026-12-09
 
 - [Strands Box on AWS AgentCore and what each isolation layer enforces](2026-aws-strands-box-agentcore-isolation.md) — AWS walkthrough and docs. Box policy, microVMs, gateway credentials, and private networking.

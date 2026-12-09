@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-10
+
+- [OpenAIの脆弱性対応事例──共有部品の影響調査から更新配備まで](../surveys/security-governance/2026-openai-coordinated-vulnerability-response.ja.md)
+
 ## 2026-12-09
 
 - [Network of Theseus──モデル構造の変換と推論効率の実測範囲](../surveys/llm-infrastructure/2026-mit-network-of-theseus.ja.md)
