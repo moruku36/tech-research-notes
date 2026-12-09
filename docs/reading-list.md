@@ -9,6 +9,7 @@
 
 ## Added 2026-12-09
 
+- [Sakana AI’s AutoSim: fitting simulators versus discovering mechanisms](../surveys/coding-agents/2026-sakana-autosim-programmatic-regression.md) — arXiv v1 and project release. Executable solver search, long rollouts, mechanism recovery, and data-split limits.
 - [GitHub Copilot and technical hiring: what the 29% estimate means](../economics/2026-raymond-dillon-copilot-technical-hiring.md) — Labor economics preprint. Scheduled contract reviews, junior hiring, and confidence intervals.
 - [Anthropic’s harness audits and the cost of redundant constraints](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.md) — Developer article. Redundant reviews, forced delegation, and the limits of a toy benchmark.
 - [Claude Code in social science: more project starts, no clear rise in papers out](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.md) — Working paper and RCT. Six-month output, randomized access offers, and nonrandom early adopters.

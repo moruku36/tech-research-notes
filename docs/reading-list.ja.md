@@ -9,6 +9,7 @@
 
 ## 2026-12-09追加
 
+- [Sakana AIのAutoSim──シミュレータの当てはまりと物理機構の発見](../surveys/coding-agents/2026-sakana-autosim-programmatic-regression.ja.md) — arXiv v1と公開資料。実行可能なソルバー探索、長期予測、機構の復元とデータ分割の限界。
 - [GitHub Copilotと技術職採用──「29%減」の推定範囲](../economics/2026-raymond-dillon-copilot-technical-hiring.ja.md) — 労働経済学のプレプリント。契約見直しを利用した推定、若手技術職の採用、信頼区間。
 - [Anthropicのハーネス監査と重複した制約のコスト](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.ja.md) — 開発者記事。重複レビュー、強制委譲、簡易ベンチマークの限界。
 - [社会科学のClaude Code試験では着手が増え、論文提出の増加は確認できず](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.ja.md) — ワーキングペーパーと無作為化試験。6か月後の成果、利用機会の提供、先行利用者との差。

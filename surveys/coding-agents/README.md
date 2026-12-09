@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-09
 
+- [Sakana AI’s AutoSim: fitting simulators versus discovering mechanisms](2026-sakana-autosim-programmatic-regression.md) — arXiv v1 and project release. Executable solver search, long rollouts, mechanism recovery, and data-split limits.
 - [Anthropic’s harness audits and the cost of redundant constraints](2026-anthropic-unhobbling-agent-harnesses.md) — Developer article. Redundant reviews, forced delegation, and the limits of a toy benchmark.
 
 ## Added 2026-12-08

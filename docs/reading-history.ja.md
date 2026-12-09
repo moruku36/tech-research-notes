@@ -7,6 +7,7 @@
 
 ## 2026-12-09
 
+- [Sakana AIのAutoSim──シミュレータの当てはまりと物理機構の発見](../surveys/coding-agents/2026-sakana-autosim-programmatic-regression.ja.md)
 - [GitHub Copilotと技術職採用──「29%減」の推定範囲](../economics/2026-raymond-dillon-copilot-technical-hiring.ja.md)
 - [Anthropicのハーネス監査と重複した制約のコスト](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.ja.md)
 - [社会科学のClaude Code試験では着手が増え、論文提出の増加は確認できず](../surveys/human-ai-collaboration/2026-anthropic-coding-agents-social-science-rct.ja.md)
