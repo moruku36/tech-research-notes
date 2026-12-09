@@ -9,6 +9,7 @@
 
 ## 2026-12-09追加
 
+- [Network of Theseus──モデル構造の変換と推論効率の実測範囲](../surveys/llm-infrastructure/2026-mit-network-of-theseus.ja.md) — MIT Newsと論文v2。段階的な構造変換、精度差の比較条件、GPU遅延の実測と省電力の未検証。
 - [Sakana AIのAutoSim──シミュレータの当てはまりと物理機構の発見](../surveys/coding-agents/2026-sakana-autosim-programmatic-regression.ja.md) — arXiv v1と公開資料。実行可能なソルバー探索、長期予測、機構の復元とデータ分割の限界。
 - [GitHub Copilotと技術職採用──「29%減」の推定範囲](../economics/2026-raymond-dillon-copilot-technical-hiring.ja.md) — 労働経済学のプレプリント。契約見直しを利用した推定、若手技術職の採用、信頼区間。
 - [Anthropicのハーネス監査と重複した制約のコスト](../surveys/coding-agents/2026-anthropic-unhobbling-agent-harnesses.ja.md) — 開発者記事。重複レビュー、強制委譲、簡易ベンチマークの限界。
