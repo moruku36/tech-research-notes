@@ -7,6 +7,7 @@
 
 ## 2026-12-11
 
+- [Claude Duetの待機リスト解除──利用条件・承認・監督](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.ja.md)
 - [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.ja.md)
 - [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md)
 

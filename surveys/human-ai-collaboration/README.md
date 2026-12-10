@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-11
+
+- [Claude Duet leaves preview: availability, approvals, and oversight](2026-claude-duet-waitlist-lifted.md) — Release, changelog, and help center. Team rollout, standing rules, and the limits of the approval-prompt metric.
+
 ## Added 2026-12-09
 
 - [Claude Code in social science: more project starts, no clear rise in papers out](2026-anthropic-coding-agents-social-science-rct.md) — Working paper and RCT. Six-month output, randomized access offers, and nonrandom early adopters.
