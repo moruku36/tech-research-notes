@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-11追加
+
+- [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md) — ASRIの研究記事と公開補足。独立探索、協調による誤答の一致、費用と再評価の限界。
+
 ## 2026-12-10追加
 
 - [Nemotron-Cascade──分野別の強化学習とコーディング評価の読み方](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.ja.md) — arXiv v2。分野別の強化学習、単発の成功率、採点フィードバック付きIOI評価。

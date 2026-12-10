@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-11
+
+- [Agent Management Science: what changes when agent teams are organized differently](../surveys/llm-infrastructure/2026-asri-agent-management-science.md)
+
 ## 2026-12-10
 
 - [Nemotron-Cascade: staged reinforcement learning and what its coding scores measure](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.md)

@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-11
+
+- [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md)
+
 ## 2026-12-10
 
 - [Nemotron-Cascade──分野別の強化学習とコーディング評価の読み方](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.ja.md)
