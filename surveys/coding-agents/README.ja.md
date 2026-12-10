@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-10追加
+
+- [Nemotron-Cascade──分野別の強化学習とコーディング評価の読み方](2026-nvidia-nemotron-cascade-domain-rl.ja.md) — arXiv v2。分野別の強化学習、単発の成功率、採点フィードバック付きIOI評価。
+
 ## 2026-12-09追加
 
 - [Sakana AIのAutoSim──シミュレータの当てはまりと物理機構の発見](2026-sakana-autosim-programmatic-regression.ja.md) — arXiv v1と公開資料。実行可能なソルバー探索、長期予測、機構の復元とデータ分割の限界。

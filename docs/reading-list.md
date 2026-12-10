@@ -9,6 +9,7 @@
 
 ## Added 2026-12-10
 
+- [Nemotron-Cascade: staged reinforcement learning and what its coding scores measure](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.md) — arXiv v2. Domain-wise reinforcement learning, single-attempt success, and IOI evaluation with judging feedback.
 - [OpenAI’s vulnerability response case: from shared dependencies to deployed fixes](../surveys/security-governance/2026-openai-coordinated-vulnerability-response.md) — OpenAI report and Microsoft update notices. Shared dependencies, product-specific exposure, and patch publication versus deployment.
 
 ## Added 2026-12-09
