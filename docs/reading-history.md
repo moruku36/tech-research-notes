@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-10
 
+- [Nemotron-Cascade: staged reinforcement learning and what its coding scores measure](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.md)
 - [OpenAI’s vulnerability response case: from shared dependencies to deployed fixes](../surveys/security-governance/2026-openai-coordinated-vulnerability-response.md)
 
 ## 2026-12-09

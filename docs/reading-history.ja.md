@@ -7,6 +7,7 @@
 
 ## 2026-12-10
 
+- [Nemotron-Cascade──分野別の強化学習とコーディング評価の読み方](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.ja.md)
 - [OpenAIの脆弱性対応事例──共有部品の影響調査から更新配備まで](../surveys/security-governance/2026-openai-coordinated-vulnerability-response.ja.md)
 
 ## 2026-12-09

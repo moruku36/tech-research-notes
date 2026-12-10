@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-10
+
+- [Nemotron-Cascade: staged reinforcement learning and what its coding scores measure](2026-nvidia-nemotron-cascade-domain-rl.md) — arXiv v2. Domain-wise reinforcement learning, single-attempt success, and IOI evaluation with judging feedback.
+
 ## Added 2026-12-09
 
 - [Sakana AI’s AutoSim: fitting simulators versus discovering mechanisms](2026-sakana-autosim-programmatic-regression.md) — arXiv v1 and project release. Executable solver search, long rollouts, mechanism recovery, and data-split limits.
