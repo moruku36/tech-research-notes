@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-11追加
+
+- [金融・大規模システムのGoogle Cloudエージェント統制──外向き通信と監査証跡](2026-google-cloud-financial-agent-governance-zenn.ja.md) — Zennの設計解説とGoogle公式文書。外向き通信のプレビュー、監査の記録範囲、保持ロック。
+
 ## 2026-12-10追加
 
 - [OpenAIの脆弱性対応事例──共有部品の影響調査から更新配備まで](2026-openai-coordinated-vulnerability-response.ja.md) — OpenAIの事例とMicrosoftの更新文書。共有部品、製品別の影響、修正公開と配備の区別。

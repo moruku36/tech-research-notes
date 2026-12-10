@@ -7,6 +7,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-11追加
 
+- [OpenAI Responses APIのCompaction──引き継がれる状態と引き継ぎ直す設定](2026-openai-responses-compaction.ja.md) — OpenAI公式ガイドとAPIリファレンス。3方式の違い、設定・ツールの継続、出力の再利用。
 - [Agent Management Science──エージェントの編成で何が変わるか](2026-asri-agent-management-science.ja.md) — ASRIの研究記事と公開補足。独立探索、協調による誤答の一致、費用と再評価の限界。
 
 ## 2026-12-09追加
