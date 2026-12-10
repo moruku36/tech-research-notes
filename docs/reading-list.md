@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-11
+
+- [Agent Management Science: what changes when agent teams are organized differently](../surveys/llm-infrastructure/2026-asri-agent-management-science.md) — ASRI research post and artifacts. Independent exploration, correlated mistakes, costs, and re-evaluation.
+
 ## Added 2026-12-10
 
 - [Nemotron-Cascade: staged reinforcement learning and what its coding scores measure](../surveys/coding-agents/2026-nvidia-nemotron-cascade-domain-rl.md) — arXiv v2. Domain-wise reinforcement learning, single-attempt success, and IOI evaluation with judging feedback.

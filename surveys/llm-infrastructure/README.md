@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-11
+
+- [Agent Management Science: what changes when agent teams are organized differently](2026-asri-agent-management-science.md) — ASRI research post and artifacts. Independent exploration, correlated mistakes, costs, and re-evaluation.
+
 ## Added 2026-12-09
 
 - [Network of Theseus: architecture conversion and the limits of the efficiency evidence](2026-mit-network-of-theseus.md) — MIT News and paper v2. Staged conversion, accuracy baselines, measured GPU latency, and unmeasured power savings.
