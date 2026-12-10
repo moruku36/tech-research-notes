@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-11
 
+- [Claude Duet leaves preview: availability, approvals, and oversight](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.md)
 - [Qwen-SVG: editable multimodal scenes and what was released](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.md)
 - [Agent Management Science: what changes when agent teams are organized differently](../surveys/llm-infrastructure/2026-asri-agent-management-science.md)
 
