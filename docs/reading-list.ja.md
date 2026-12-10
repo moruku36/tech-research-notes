@@ -9,6 +9,7 @@
 
 ## 2026-12-11追加
 
+- [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.ja.md) — 技術報告と公開サンプル。SVGでの表現、JavaScriptによる音声復元、モデルの公開範囲。
 - [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md) — ASRIの研究記事と公開補足。独立探索、協調による誤答の一致、費用と再評価の限界。
 
 ## 2026-12-10追加

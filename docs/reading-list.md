@@ -9,6 +9,7 @@
 
 ## Added 2026-12-11
 
+- [Qwen-SVG: editable multimodal scenes and what was released](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.md) — Technical report and sample. SVG representation, JavaScript audio decoding, and model availability.
 - [Agent Management Science: what changes when agent teams are organized differently](../surveys/llm-infrastructure/2026-asri-agent-management-science.md) — ASRI research post and artifacts. Independent exploration, correlated mistakes, costs, and re-evaluation.
 
 ## Added 2026-12-10

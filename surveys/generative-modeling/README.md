@@ -4,6 +4,10 @@
 
 Papers and research articles on structured 3D generation, controllable editing, datasets, and evaluation.
 
+## Added 2026-12-11
+
+- [Qwen-SVG: editable multimodal scenes and what was released](2026-qwen-svg-code-multimodal.md) — Technical report and sample. SVG representation, JavaScript audio decoding, and model availability.
+
 ## Added 2026-12-02
 
 - [Paintress and Expedition-33 for remembering generated scene appearance](2026-paintress-expedition-33-world-memory.md) — arXiv v1. Executable geometry, 3D Gaussian appearance memory, and revisit evaluation.
