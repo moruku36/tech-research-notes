@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-11
+
+- [Google Cloud agent governance for finance: egress controls and audit evidence](2026-google-cloud-financial-agent-governance-zenn.md) — Zenn practitioner overview checked against Google documentation. Preview egress controls, audit coverage, and retention.
+
 ## Added 2026-12-10
 
 - [OpenAI’s vulnerability response case: from shared dependencies to deployed fixes](2026-openai-coordinated-vulnerability-response.md) — OpenAI report and Microsoft update notices. Shared dependencies, product-specific exposure, and patch publication versus deployment.

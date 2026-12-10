@@ -9,6 +9,8 @@
 
 ## Added 2026-12-11
 
+- [OpenAI Responses API compaction: what carries forward](../surveys/llm-infrastructure/2026-openai-responses-compaction.md) — OpenAI guide and API reference. Three compaction modes, settings and tools, and replay boundaries.
+- [Google Cloud agent governance for finance: egress controls and audit evidence](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.md) — Zenn practitioner overview checked against Google documentation. Preview egress controls, audit coverage, and retention.
 - [Claude Duet leaves preview: availability, approvals, and oversight](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.md) — Release, changelog, and help center. Team rollout, standing rules, and the limits of the approval-prompt metric.
 - [Qwen-SVG: editable multimodal scenes and what was released](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.md) — Technical report and sample. SVG representation, JavaScript audio decoding, and model availability.
 - [Agent Management Science: what changes when agent teams are organized differently](../surveys/llm-infrastructure/2026-asri-agent-management-science.md) — ASRI research post and artifacts. Independent exploration, correlated mistakes, costs, and re-evaluation.

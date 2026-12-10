@@ -9,6 +9,8 @@
 
 ## 2026-12-11追加
 
+- [OpenAI Responses APIのCompaction──引き継がれる状態と引き継ぎ直す設定](../surveys/llm-infrastructure/2026-openai-responses-compaction.ja.md) — OpenAI公式ガイドとAPIリファレンス。3方式の違い、設定・ツールの継続、出力の再利用。
+- [金融・大規模システムのGoogle Cloudエージェント統制──外向き通信と監査証跡](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.ja.md) — Zennの設計解説とGoogle公式文書。外向き通信のプレビュー、監査の記録範囲、保持ロック。
 - [Claude Duetの待機リスト解除──利用条件・承認・監督](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.ja.md) — 公式発表・変更履歴・ヘルプ。Teamの有効化、承認の例外、確認回数の読み方。
 - [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.ja.md) — 技術報告と公開サンプル。SVGでの表現、JavaScriptによる音声復元、モデルの公開範囲。
 - [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md) — ASRIの研究記事と公開補足。独立探索、協調による誤答の一致、費用と再評価の限界。

@@ -7,6 +7,8 @@
 
 ## 2026-12-11
 
+- [OpenAI Responses APIのCompaction──引き継がれる状態と引き継ぎ直す設定](../surveys/llm-infrastructure/2026-openai-responses-compaction.ja.md)
+- [金融・大規模システムのGoogle Cloudエージェント統制──外向き通信と監査証跡](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.ja.md)
 - [Claude Duetの待機リスト解除──利用条件・承認・監督](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.ja.md)
 - [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.ja.md)
 - [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md)

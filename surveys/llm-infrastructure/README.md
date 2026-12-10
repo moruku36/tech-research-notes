@@ -7,6 +7,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 ## Added 2026-12-11
 
+- [OpenAI Responses API compaction: what carries forward](2026-openai-responses-compaction.md) — OpenAI guide and API reference. Three compaction modes, settings and tools, and replay boundaries.
 - [Agent Management Science: what changes when agent teams are organized differently](2026-asri-agent-management-science.md) — ASRI research post and artifacts. Independent exploration, correlated mistakes, costs, and re-evaluation.
 
 ## Added 2026-12-09
