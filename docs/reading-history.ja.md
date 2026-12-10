@@ -7,6 +7,7 @@
 
 ## 2026-12-11
 
+- [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](../surveys/generative-modeling/2026-qwen-svg-code-multimodal.ja.md)
 - [Agent Management Science──エージェントの編成で何が変わるか](../surveys/llm-infrastructure/2026-asri-agent-management-science.ja.md)
 
 ## 2026-12-10

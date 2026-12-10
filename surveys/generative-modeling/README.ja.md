@@ -4,6 +4,10 @@
 
 構造化された3D環境の生成、制御可能な編集、データと評価を扱う論文・研究記事。
 
+## 2026-12-11追加
+
+- [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](2026-qwen-svg-code-multimodal.ja.md) — 技術報告と公開サンプル。SVGでの表現、JavaScriptによる音声復元、モデルの公開範囲。
+
 ## 2026-12-02追加
 
 - [PaintressとExpedition-33で測る生成シーンの外観保持](2026-paintress-expedition-33-world-memory.ja.md) — arXiv v1。実行可能な形状、3Dガウシアンによる外観記憶、再訪時の評価。
