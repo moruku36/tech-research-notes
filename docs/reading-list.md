@@ -9,6 +9,7 @@
 
 ## Added 2026-12-12
 
+- [DeepSeek’s reported Shanghai IPO target and the evidence behind earlier valuations](../economics/2026-deepseek-reported-shanghai-ipo.md) — Reuters reporting and investor disclosures. IPO target, procedural milestones, and implied valuation.
 - [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](../surveys/articles/2026-openai-gpt-6-3-astra-launch.md) — OpenAI launch, API reference, and system card. Rollout, benchmark comparisons, pricing tiers, and permissions.
 - [Anthropic’s AI-transition guidance for defensive security operations](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.md) — Practitioner guidance and source checks. Exposure, emergency patching, identity, and investigation readiness.
 

@@ -7,6 +7,7 @@
 
 ## 2026-12-12
 
+- [DeepSeekの上海IPO観測と過去の評価額を裏づける資料](../economics/2026-deepseek-reported-shanghai-ipo.ja.md)
 - [GPT-6.3 Astraの提供開始と評価コスト・持続モード](../surveys/articles/2026-openai-gpt-6-3-astra-launch.ja.md)
 - [AnthropicのAI時代の防御指針と現場で測るべきもの](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.ja.md)
 
