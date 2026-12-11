@@ -29,6 +29,14 @@
 
 AWS文書によると、Anthropic APIのセッション予算やFiles APIなどはこのプレビューの対象外。顧客のAWSアカウントにツールがある場合も、プロジェクトロールとマウントしたストレージの可視範囲を確認する。
 
+## 12月11日付のAWS実装記事で確認できたこと
+
+- 組み込みツールはAgentCore Runtimeか自己管理のツールランナーで動き、カスタムツールは利用アプリが実行する。MCPツールはサービスがセッションのIAMロールでAgentCore Gatewayを呼ぶ。ランナーがファイルを読めば、その内容はツール結果としてサービスに届き得る。
+- AWSの例では組み込みツールとMCPツールのAutoはモデルが呼び出しを審査する設定。人手承認にはAlways askを使う。ランナー内のコマンドはOSユーザーの権限で動くため、環境側のファイル・認証情報・通信範囲を絞る。
+- APIリファレンス上、AgentCore Runtimeのランナーコンテナは起動から最大8時間。実行中の呼び出しが止まり、新しいコンテナで先頭から実行され得る。外部に書き込む処理は再試行を見込んで設計する。
+
+2026年12月12日JSTに[AWSの実装記事（提示URL）](https://aws.amazon.com/jp/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)と[英語版](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)、[ユーザーガイド](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html)、[APIリファレンス](https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-reference.html)を照合。AWS環境での実行は未検証。
+
 ## 関連ノート
 
 [AWS上でのClaudeの提供形態とAWS AI Factories](2026-anthropic-claude-aws-deployment-options.ja.md)

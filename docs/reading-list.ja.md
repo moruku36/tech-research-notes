@@ -9,6 +9,8 @@
 
 ## 2026-12-12追加
 
+- [VirusTotal Skills ScanとWizで見るエージェントスキルの検査範囲](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.ja.md) — Google Cloudの発表とVirusTotal文書。パッケージの判定、実環境の露出、提出時の共有範囲。
+- [nano-vLLMのMoE推論をVerusで検証した範囲とGPU実測](../surveys/coding-agents/2026-yang-nano-vllm-verus-moe.ja.md) — arXiv v1。AI起草の契約、人手監査、条件をそろえたスループット。
 - [DeepSeekの上海IPO観測と過去の評価額を裏づける資料](../economics/2026-deepseek-reported-shanghai-ipo.ja.md) — Reuters報道と投資家開示。上場目標、手続きの節目、持分からの評価額概算。
 - [GPT-6.3 Astraの提供開始と評価コスト・持続モード](../surveys/articles/2026-openai-gpt-6-3-astra-launch.ja.md) — OpenAI公式発表・API仕様・システムカード。提供範囲、比較条件、料金区分、操作の承認。
 - [AnthropicのAI時代の防御指針と現場で測るべきもの](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.ja.md) — Anthropicの防御指針と関連一次資料。公開範囲、緊急更新、認証・権限、調査体制。

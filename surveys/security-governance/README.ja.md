@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-12追加
 
+- [VirusTotal Skills ScanとWizで見るエージェントスキルの検査範囲](2026-google-virustotal-wiz-skills-scan.ja.md) — Google Cloudの発表とVirusTotal文書。パッケージの判定、実環境の露出、提出時の共有範囲。
 - [AnthropicのAI時代の防御指針と現場で測るべきもの](2026-anthropic-ai-transition-defensive-operations.ja.md) — Anthropicの防御指針と関連一次資料。公開範囲、緊急更新、認証・権限、調査体制。
 
 ## 2026-12-11追加

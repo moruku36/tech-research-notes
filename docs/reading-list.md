@@ -9,6 +9,8 @@
 
 ## Added 2026-12-12
 
+- [VirusTotal Skills Scan and Wiz findings for agent skill packages](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.md) — Google Cloud launch and VirusTotal documentation. Package verdicts, exposure context, and submission privacy.
+- [Verus proofs and GPU measurements for MoE inference in nano-vLLM](../surveys/coding-agents/2026-yang-nano-vllm-verus-moe.md) — arXiv v1. AI-drafted contracts, human proof audit, and throughput under matched conditions.
 - [DeepSeek’s reported Shanghai IPO target and the evidence behind earlier valuations](../economics/2026-deepseek-reported-shanghai-ipo.md) — Reuters reporting and investor disclosures. IPO target, procedural milestones, and implied valuation.
 - [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](../surveys/articles/2026-openai-gpt-6-3-astra-launch.md) — OpenAI launch, API reference, and system card. Rollout, benchmark comparisons, pricing tiers, and permissions.
 - [Anthropic’s AI-transition guidance for defensive security operations](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.md) — Practitioner guidance and source checks. Exposure, emergency patching, identity, and investigation readiness.
