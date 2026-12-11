@@ -7,6 +7,10 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-11
 
+- [Gemini’s December platform update: deferred pricing and governance boundaries](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.md)
+- [OpenAI’s inference water and electricity estimates: typical query versus total load](../surveys/articles/2026-openai-inference-water-energy.md)
+- [Security Architect Agent for AWS: assessment scope, plans, and approvals](../surveys/security-governance/2026-aws-security-architect-agent-sra.md)
+- [Expert tiering on DGX Spark: fitting a 188 GB MoE model into 128 GB](../surveys/llm-infrastructure/2026-expert-tiering-unified-memory.md)
 - [OpenAI Responses API compaction: what carries forward](../surveys/llm-infrastructure/2026-openai-responses-compaction.md)
 - [Google Cloud agent governance for finance: egress controls and audit evidence](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.md)
 - [Claude Duet leaves preview: availability, approvals, and oversight](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.md)

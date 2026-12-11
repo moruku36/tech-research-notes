@@ -9,6 +9,10 @@
 
 ## Added 2026-12-11
 
+- [Gemini’s December platform update: deferred pricing and governance boundaries](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.md) — Google Cloud roundup and product docs. Deferred scheduling, estimated costs, and controls by release stage.
+- [OpenAI’s inference water and electricity estimates: typical query versus total load](../surveys/articles/2026-openai-inference-water-energy.md) — OpenAI article and technical report. Per-query distribution, indirect water, and accounting scope.
+- [Security Architect Agent for AWS: assessment scope, plans, and approvals](../surveys/security-governance/2026-aws-security-architect-agent-sra.md) — AWS launch and public README. Read-only assessment, management-account blind spots, and model data flow.
+- [Expert tiering on DGX Spark: fitting a 188 GB MoE model into 128 GB](../surveys/llm-infrastructure/2026-expert-tiering-unified-memory.md) — arXiv v1 and supplement. Single-copy expert placement, decode speed, and exactness limits.
 - [OpenAI Responses API compaction: what carries forward](../surveys/llm-infrastructure/2026-openai-responses-compaction.md) — OpenAI guide and API reference. Three compaction modes, settings and tools, and replay boundaries.
 - [Google Cloud agent governance for finance: egress controls and audit evidence](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.md) — Zenn practitioner overview checked against Google documentation. Preview egress controls, audit coverage, and retention.
 - [Claude Duet leaves preview: availability, approvals, and oversight](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.md) — Release, changelog, and help center. Team rollout, standing rules, and the limits of the approval-prompt metric.

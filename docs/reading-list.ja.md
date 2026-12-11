@@ -9,6 +9,10 @@
 
 ## 2026-12-11追加
 
+- [Geminiの12月基盤更新──非同期推論の価格とガバナンスの範囲](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.ja.md) — Google Cloudの月次発表と製品文書。非同期実行、概算費用、機能ごとの提供段階。
+- [OpenAIの推論水・電力推計──典型的な1件と総量を分けて読む](../surveys/articles/2026-openai-inference-water-energy.ja.md) — OpenAI公式記事と技術報告。1件あたりの分布、発電由来の水消費、集計の境界。
+- [AWS Security Architect Agent──評価できる範囲と設計案・承認の境界](../surveys/security-governance/2026-aws-security-architect-agent-sra.ja.md) — AWS公式発表と公開README。読み取り評価、管理アカウントの未評価項目、モデルへのデータ経路。
+- [統合メモリでのExpert Tiering──188 GBのMoEを128 GB機で動かす](../surveys/llm-infrastructure/2026-expert-tiering-unified-memory.ja.md) — arXiv v1と補足資料。エキスパートの単一コピー配置、デコード速度、出力一致の範囲。
 - [OpenAI Responses APIのCompaction──引き継がれる状態と引き継ぎ直す設定](../surveys/llm-infrastructure/2026-openai-responses-compaction.ja.md) — OpenAI公式ガイドとAPIリファレンス。3方式の違い、設定・ツールの継続、出力の再利用。
 - [金融・大規模システムのGoogle Cloudエージェント統制──外向き通信と監査証跡](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.ja.md) — Zennの設計解説とGoogle公式文書。外向き通信のプレビュー、監査の記録範囲、保持ロック。
 - [Claude Duetの待機リスト解除──利用条件・承認・監督](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.ja.md) — 公式発表・変更履歴・ヘルプ。Teamの有効化、承認の例外、確認回数の読み方。

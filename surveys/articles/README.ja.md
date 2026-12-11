@@ -5,6 +5,11 @@
 企業レポート・学会イベント記事・会社の調査記事に加え、仕事・労働研究の学術論文を収録する。学術論文は記事件数に含めず、種別を明記する。
 
 
+## 2026-12-11追加
+
+- [Geminiの12月基盤更新──非同期推論の価格とガバナンスの範囲](2026-google-cloud-gemini-december-platform-updates.ja.md) — Google Cloudの月次発表と製品文書。非同期実行、概算費用、機能ごとの提供段階。
+- [OpenAIの推論水・電力推計──典型的な1件と総量を分けて読む](2026-openai-inference-water-energy.ja.md) — OpenAI公式記事と技術報告。1件あたりの分布、発電由来の水消費、集計の境界。
+
 ## 2026-12-09追加
 
 - [BigQueryデータエージェントのCI/CDと公開サンプルの検証範囲](2026-google-cloud-bigquery-data-agent-cicd.ja.md) — Google Cloudの記事とサンプル。設定の昇格、オフラインテスト、本番相当の検証の不足。
