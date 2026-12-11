@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-11
 
+- [Anthropic’s Your thoughts on AI: nearly half a million interviews, not a public-opinion poll](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.md)
 - [Gemini’s December platform update: deferred pricing and governance boundaries](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.md)
 - [OpenAI’s inference water and electricity estimates: typical query versus total load](../surveys/articles/2026-openai-inference-water-energy.md)
 - [Security Architect Agent for AWS: assessment scope, plans, and approvals](../surveys/security-governance/2026-aws-security-architect-agent-sra.md)

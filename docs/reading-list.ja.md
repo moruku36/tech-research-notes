@@ -9,6 +9,7 @@
 
 ## 2026-12-11追加
 
+- [AnthropicのAI意識調査──約49万件のインタビューと代表性の限界](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.ja.md) — Anthropic Instituteの分析と方法資料。任意参加、エピソードごとの分母、公開範囲。
 - [Geminiの12月基盤更新──非同期推論の価格とガバナンスの範囲](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.ja.md) — Google Cloudの月次発表と製品文書。非同期実行、概算費用、機能ごとの提供段階。
 - [OpenAIの推論水・電力推計──典型的な1件と総量を分けて読む](../surveys/articles/2026-openai-inference-water-energy.ja.md) — OpenAI公式記事と技術報告。1件あたりの分布、発電由来の水消費、集計の境界。
 - [AWS Security Architect Agent──評価できる範囲と設計案・承認の境界](../surveys/security-governance/2026-aws-security-architect-agent-sra.ja.md) — AWS公式発表と公開README。読み取り評価、管理アカウントの未評価項目、モデルへのデータ経路。

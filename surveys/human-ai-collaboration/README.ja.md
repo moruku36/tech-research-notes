@@ -6,6 +6,7 @@ AIの同僚への期待、待ち時間・注意の扱い、AI利用による業�
 
 ## 2026-12-11追加
 
+- [AnthropicのAI意識調査──約49万件のインタビューと代表性の限界](2026-anthropic-your-thoughts-on-ai-interviews.ja.md) — Anthropic Instituteの分析と方法資料。任意参加、エピソードごとの分母、公開範囲。
 - [Claude Duetの待機リスト解除──利用条件・承認・監督](2026-claude-duet-waitlist-lifted.ja.md) — 公式発表・変更履歴・ヘルプ。Teamの有効化、承認の例外、確認回数の読み方。
 
 ## 2026-12-09追加
