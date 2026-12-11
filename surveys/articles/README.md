@@ -5,6 +5,11 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-11
+
+- [Gemini’s December platform update: deferred pricing and governance boundaries](2026-google-cloud-gemini-december-platform-updates.md) — Google Cloud roundup and product docs. Deferred scheduling, estimated costs, and controls by release stage.
+- [OpenAI’s inference water and electricity estimates: typical query versus total load](2026-openai-inference-water-energy.md) — OpenAI article and technical report. Per-query distribution, indirect water, and accounting scope.
+
 ## Added 2026-12-09
 
 - [CI/CD for BigQuery data agents and what the sample actually tests](2026-google-cloud-bigquery-data-agent-cicd.md) — Google Cloud article and sample. Configuration promotion, offline tests, and live validation gaps.

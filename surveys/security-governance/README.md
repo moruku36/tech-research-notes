@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-11
 
+- [Security Architect Agent for AWS: assessment scope, plans, and approvals](2026-aws-security-architect-agent-sra.md) — AWS launch and public README. Read-only assessment, management-account blind spots, and model data flow.
 - [Google Cloud agent governance for finance: egress controls and audit evidence](2026-google-cloud-financial-agent-governance-zenn.md) — Zenn practitioner overview checked against Google documentation. Preview egress controls, audit coverage, and retention.
 
 ## Added 2026-12-10

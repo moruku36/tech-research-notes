@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-11追加
 
+- [AWS Security Architect Agent──評価できる範囲と設計案・承認の境界](2026-aws-security-architect-agent-sra.ja.md) — AWS公式発表と公開README。読み取り評価、管理アカウントの未評価項目、モデルへのデータ経路。
 - [金融・大規模システムのGoogle Cloudエージェント統制──外向き通信と監査証跡](2026-google-cloud-financial-agent-governance-zenn.ja.md) — Zennの設計解説とGoogle公式文書。外向き通信のプレビュー、監査の記録範囲、保持ロック。
 
 ## 2026-12-10追加

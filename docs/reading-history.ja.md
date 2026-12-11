@@ -7,6 +7,10 @@
 
 ## 2026-12-11
 
+- [Geminiの12月基盤更新──非同期推論の価格とガバナンスの範囲](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.ja.md)
+- [OpenAIの推論水・電力推計──典型的な1件と総量を分けて読む](../surveys/articles/2026-openai-inference-water-energy.ja.md)
+- [AWS Security Architect Agent──評価できる範囲と設計案・承認の境界](../surveys/security-governance/2026-aws-security-architect-agent-sra.ja.md)
+- [統合メモリでのExpert Tiering──188 GBのMoEを128 GB機で動かす](../surveys/llm-infrastructure/2026-expert-tiering-unified-memory.ja.md)
 - [OpenAI Responses APIのCompaction──引き継がれる状態と引き継ぎ直す設定](../surveys/llm-infrastructure/2026-openai-responses-compaction.ja.md)
 - [金融・大規模システムのGoogle Cloudエージェント統制──外向き通信と監査証跡](../surveys/security-governance/2026-google-cloud-financial-agent-governance-zenn.ja.md)
 - [Claude Duetの待機リスト解除──利用条件・承認・監督](../surveys/human-ai-collaboration/2026-claude-duet-waitlist-lifted.ja.md)

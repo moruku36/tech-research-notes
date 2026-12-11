@@ -7,6 +7,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 ## Added 2026-12-11
 
+- [Expert tiering on DGX Spark: fitting a 188 GB MoE model into 128 GB](2026-expert-tiering-unified-memory.md) — arXiv v1 and supplement. Single-copy expert placement, decode speed, and exactness limits.
 - [OpenAI Responses API compaction: what carries forward](2026-openai-responses-compaction.md) — OpenAI guide and API reference. Three compaction modes, settings and tools, and replay boundaries.
 - [Agent Management Science: what changes when agent teams are organized differently](2026-asri-agent-management-science.md) — ASRI research post and artifacts. Independent exploration, correlated mistakes, costs, and re-evaluation.
 
