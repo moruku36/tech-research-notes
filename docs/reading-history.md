@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-12
 
+- [VirusTotal Skills Scan and Wiz findings for agent skill packages](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.md)
+- [Verus proofs and GPU measurements for MoE inference in nano-vLLM](../surveys/coding-agents/2026-yang-nano-vllm-verus-moe.md)
 - [DeepSeek’s reported Shanghai IPO target and the evidence behind earlier valuations](../economics/2026-deepseek-reported-shanghai-ipo.md)
 - [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](../surveys/articles/2026-openai-gpt-6-3-astra-launch.md)
 - [Anthropic’s AI-transition guidance for defensive security operations](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.md)

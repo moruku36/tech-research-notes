@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-12追加
+
+- [nano-vLLMのMoE推論をVerusで検証した範囲とGPU実測](2026-yang-nano-vllm-verus-moe.ja.md) — arXiv v1。AI起草の契約、人手監査、条件をそろえたスループット。
+
 ## 2026-12-10追加
 
 - [Nemotron-Cascade──分野別の強化学習とコーディング評価の読み方](2026-nvidia-nemotron-cascade-domain-rl.ja.md) — arXiv v2。分野別の強化学習、単発の成功率、採点フィードバック付きIOI評価。

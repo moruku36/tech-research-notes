@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-12
 
+- [VirusTotal Skills Scan and Wiz findings for agent skill packages](2026-google-virustotal-wiz-skills-scan.md) — Google Cloud launch and VirusTotal documentation. Package verdicts, exposure context, and submission privacy.
 - [Anthropic’s AI-transition guidance for defensive security operations](2026-anthropic-ai-transition-defensive-operations.md) — Practitioner guidance and source checks. Exposure, emergency patching, identity, and investigation readiness.
 
 ## Added 2026-12-11

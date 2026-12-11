@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-12
+
+- [Verus proofs and GPU measurements for MoE inference in nano-vLLM](2026-yang-nano-vllm-verus-moe.md) — arXiv v1. AI-drafted contracts, human proof audit, and throughput under matched conditions.
+
 ## Added 2026-12-10
 
 - [Nemotron-Cascade: staged reinforcement learning and what its coding scores measure](2026-nvidia-nemotron-cascade-domain-rl.md) — arXiv v2. Domain-wise reinforcement learning, single-attempt success, and IOI evaluation with judging feedback.
