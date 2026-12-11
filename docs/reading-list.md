@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-12
+
+- [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](../surveys/articles/2026-openai-gpt-6-3-astra-launch.md) — OpenAI launch, API reference, and system card. Rollout, benchmark comparisons, pricing tiers, and permissions.
+- [Anthropic’s AI-transition guidance for defensive security operations](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.md) — Practitioner guidance and source checks. Exposure, emergency patching, identity, and investigation readiness.
+
 ## Added 2026-12-11
 
 - [Anthropic’s Your thoughts on AI: nearly half a million interviews, not a public-opinion poll](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.md) — Anthropic Institute analysis and methods. Opt-in sample, anecdote denominators, and release limits.

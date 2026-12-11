@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-12
+
+- [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](../surveys/articles/2026-openai-gpt-6-3-astra-launch.md)
+- [Anthropic’s AI-transition guidance for defensive security operations](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.md)
+
 ## 2026-12-11
 
 - [Anthropic’s Your thoughts on AI: nearly half a million interviews, not a public-opinion poll](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.md)

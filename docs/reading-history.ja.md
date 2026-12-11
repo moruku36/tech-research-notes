@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-12
+
+- [GPT-6.3 Astraの提供開始と評価コスト・持続モード](../surveys/articles/2026-openai-gpt-6-3-astra-launch.ja.md)
+- [AnthropicのAI時代の防御指針と現場で測るべきもの](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.ja.md)
+
 ## 2026-12-11
 
 - [AnthropicのAI意識調査──約49万件のインタビューと代表性の限界](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.ja.md)

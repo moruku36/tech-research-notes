@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-12追加
+
+- [GPT-6.3 Astraの提供開始と評価コスト・持続モード](../surveys/articles/2026-openai-gpt-6-3-astra-launch.ja.md) — OpenAI公式発表・API仕様・システムカード。提供範囲、比較条件、料金区分、操作の承認。
+- [AnthropicのAI時代の防御指針と現場で測るべきもの](../surveys/security-governance/2026-anthropic-ai-transition-defensive-operations.ja.md) — Anthropicの防御指針と関連一次資料。公開範囲、緊急更新、認証・権限、調査体制。
+
 ## 2026-12-11追加
 
 - [AnthropicのAI意識調査──約49万件のインタビューと代表性の限界](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.ja.md) — Anthropic Instituteの分析と方法資料。任意参加、エピソードごとの分母、公開範囲。

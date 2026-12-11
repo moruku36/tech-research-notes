@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-12
+
+- [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](2026-openai-gpt-6-3-astra-launch.md) — OpenAI launch, API reference, and system card. Rollout, benchmark comparisons, pricing tiers, and permissions.
+
 ## Added 2026-12-11
 
 - [Gemini’s December platform update: deferred pricing and governance boundaries](2026-google-cloud-gemini-december-platform-updates.md) — Google Cloud roundup and product docs. Deferred scheduling, estimated costs, and controls by release stage.
