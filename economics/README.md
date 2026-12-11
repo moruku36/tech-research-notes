@@ -4,6 +4,10 @@
 
 Reading notes on economic research and corporate filings, prospectuses and financial disclosures. Academic research and disclosures/speeches are labeled separately; distinguish source claims, verified facts and interpretation.
 
+## Market reporting — added 2026-12-12
+
+- [DeepSeek’s reported Shanghai IPO target and the evidence behind earlier valuations](2026-deepseek-reported-shanghai-ipo.md) — Reuters reporting and investor disclosures. IPO target, procedural milestones, and implied valuation.
+
 ## Academic research — added 2026-12-09
 
 - [GitHub Copilot and technical hiring: what the 29% estimate means](2026-raymond-dillon-copilot-technical-hiring.md) — Labor economics preprint. Scheduled contract reviews, junior hiring, and confidence intervals.
