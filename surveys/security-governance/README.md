@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-12
+
+- [Anthropic’s AI-transition guidance for defensive security operations](2026-anthropic-ai-transition-defensive-operations.md) — Practitioner guidance and source checks. Exposure, emergency patching, identity, and investigation readiness.
+
 ## Added 2026-12-11
 
 - [Security Architect Agent for AWS: assessment scope, plans, and approvals](2026-aws-security-architect-agent-sra.md) — AWS launch and public README. Read-only assessment, management-account blind spots, and model data flow.

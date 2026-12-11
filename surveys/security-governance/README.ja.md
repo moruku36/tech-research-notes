@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-12追加
+
+- [AnthropicのAI時代の防御指針と現場で測るべきもの](2026-anthropic-ai-transition-defensive-operations.ja.md) — Anthropicの防御指針と関連一次資料。公開範囲、緊急更新、認証・権限、調査体制。
+
 ## 2026-12-11追加
 
 - [AWS Security Architect Agent──評価できる範囲と設計案・承認の境界](2026-aws-security-architect-agent-sra.ja.md) — AWS公式発表と公開README。読み取り評価、管理アカウントの未評価項目、モデルへのデータ経路。
