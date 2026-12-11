@@ -9,6 +9,7 @@
 
 ## Added 2026-12-11
 
+- [Anthropic’s Your thoughts on AI: nearly half a million interviews, not a public-opinion poll](../surveys/human-ai-collaboration/2026-anthropic-your-thoughts-on-ai-interviews.md) — Anthropic Institute analysis and methods. Opt-in sample, anecdote denominators, and release limits.
 - [Gemini’s December platform update: deferred pricing and governance boundaries](../surveys/articles/2026-google-cloud-gemini-december-platform-updates.md) — Google Cloud roundup and product docs. Deferred scheduling, estimated costs, and controls by release stage.
 - [OpenAI’s inference water and electricity estimates: typical query versus total load](../surveys/articles/2026-openai-inference-water-energy.md) — OpenAI article and technical report. Per-query distribution, indirect water, and accounting scope.
 - [Security Architect Agent for AWS: assessment scope, plans, and approvals](../surveys/security-governance/2026-aws-security-architect-agent-sra.md) — AWS launch and public README. Read-only assessment, management-account blind spots, and model data flow.

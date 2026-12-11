@@ -6,6 +6,7 @@ What people expect from AI co-workers, how tools treat waiting time and attentio
 
 ## Added 2026-12-11
 
+- [Anthropic’s Your thoughts on AI: nearly half a million interviews, not a public-opinion poll](2026-anthropic-your-thoughts-on-ai-interviews.md) — Anthropic Institute analysis and methods. Opt-in sample, anecdote denominators, and release limits.
 - [Claude Duet leaves preview: availability, approvals, and oversight](2026-claude-duet-waitlist-lifted.md) — Release, changelog, and help center. Team rollout, standing rules, and the limits of the approval-prompt metric.
 
 ## Added 2026-12-09
