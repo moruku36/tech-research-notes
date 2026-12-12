@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-13追加
+
+- [Google Cloudのマルチエージェント開発ガードレールと実験条件](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.ja.md) — Google Cloudの記事と技術報告。独立テスト、ミューテーションテスト、複数対策を組み合わせた結果。
+
 ## 2026-12-12追加
 
 - [VirusTotal Skills ScanとWizで見るエージェントスキルの検査範囲](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.ja.md) — Google Cloudの発表とVirusTotal文書。パッケージの判定、実環境の露出、提出時の共有範囲。

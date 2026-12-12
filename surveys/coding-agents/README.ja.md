@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-13追加
+
+- [Google Cloudのマルチエージェント開発ガードレールと実験条件](2026-google-cloud-multi-agent-coding-guardrails.ja.md) — Google Cloudの記事と技術報告。独立テスト、ミューテーションテスト、複数対策を組み合わせた結果。
+
 ## 2026-12-12追加
 
 - [nano-vLLMのMoE推論をVerusで検証した範囲とGPU実測](2026-yang-nano-vllm-verus-moe.ja.md) — arXiv v1。AI起草の契約、人手監査、条件をそろえたスループット。

@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-13
+
+- [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.md)
+
 ## 2026-12-12
 
 - [VirusTotal Skills Scan and Wiz findings for agent skill packages](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.md)

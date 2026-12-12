@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-13
+
+- [Google Cloudのマルチエージェント開発ガードレールと実験条件](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.ja.md)
+
 ## 2026-12-12
 
 - [VirusTotal Skills ScanとWizで見るエージェントスキルの検査範囲](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.ja.md)

@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-13
+
+- [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.md) — Google Cloud article and technical report. Independent tests, mutation feedback, and combined controls.
+
 ## Added 2026-12-12
 
 - [VirusTotal Skills Scan and Wiz findings for agent skill packages](../surveys/security-governance/2026-google-virustotal-wiz-skills-scan.md) — Google Cloud launch and VirusTotal documentation. Package verdicts, exposure context, and submission privacy.

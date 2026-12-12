@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-13
+
+- [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](2026-google-cloud-multi-agent-coding-guardrails.md) — Google Cloud article and technical report. Independent tests, mutation feedback, and combined controls.
+
 ## Added 2026-12-12
 
 - [Verus proofs and GPU measurements for MoE inference in nano-vLLM](2026-yang-nano-vllm-verus-moe.md) — arXiv v1. AI-drafted contracts, human proof audit, and throughput under matched conditions.
