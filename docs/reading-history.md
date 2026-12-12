@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-13
 
+- [EviMAD: when evidence aggregation helps recover from an incorrect majority](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.md)
 - [Google Cloud account takeover defenses and where the controls apply](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.md)
 - [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.md)
 

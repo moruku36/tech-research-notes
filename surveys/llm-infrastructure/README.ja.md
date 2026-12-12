@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-13追加
+
+- [EviMAD──誤った多数意見を証拠の集約でどこまで覆せるか](2026-evimad-evidential-agent-debate.ja.md) — arXiv v1。選択式課題の正答率、誤った多数意見からの回復、審判モデルへの依存、トークン使用量。
+
 ## 2026-12-11追加
 
 - [統合メモリでのExpert Tiering──188 GBのMoEを128 GB機で動かす](2026-expert-tiering-unified-memory.ja.md) — arXiv v1と補足資料。エキスパートの単一コピー配置、デコード速度、出力一致の範囲。

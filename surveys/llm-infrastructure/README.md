@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-13
+
+- [EviMAD: when evidence aggregation helps recover from an incorrect majority](2026-evimad-evidential-agent-debate.md) — arXiv v1. Multiple-choice accuracy, recovery from a wrong majority, referee dependence, and token use.
+
 ## Added 2026-12-11
 
 - [Expert tiering on DGX Spark: fitting a 188 GB MoE model into 128 GB](2026-expert-tiering-unified-memory.md) — arXiv v1 and supplement. Single-copy expert placement, decode speed, and exactness limits.
