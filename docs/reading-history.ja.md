@@ -7,6 +7,7 @@
 
 ## 2026-12-13
 
+- [OpenAIのabc予想プレプリントとLeanで確認できる範囲](../surveys/coding-agents/2026-openai-abc-conjecture.ja.md)
 - [EviMAD──誤った多数意見を証拠の集約でどこまで覆せるか](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.ja.md)
 - [Google Cloudのアカウント乗っ取り対策と各制御の適用範囲](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.ja.md)
 - [Google Cloudのマルチエージェント開発ガードレールと実験条件](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.ja.md)
