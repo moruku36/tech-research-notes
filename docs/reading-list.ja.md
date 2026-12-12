@@ -9,6 +9,7 @@
 
 ## 2026-12-13追加
 
+- [Google Cloudのアカウント乗っ取り対策と各制御の適用範囲](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.ja.md) — Google Cloud記事と公式仕様。既存鍵、認証・権限、支出上限、ログと復旧。
 - [Google Cloudのマルチエージェント開発ガードレールと実験条件](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.ja.md) — Google Cloudの記事と技術報告。独立テスト、ミューテーションテスト、複数対策を組み合わせた結果。
 
 ## 2026-12-12追加
