@@ -7,6 +7,7 @@ AIコーディング支援・自動修復・自動レビューのベンチマー
 
 ## 2026-12-13追加
 
+- [OpenAIのabc予想プレプリントとLeanで確認できる範囲](2026-openai-abc-conjecture.ja.md) — OpenAIの論文・Leanソース。整数版の古典形と有効形、数体版の主張、第三者ビルド報告。
 - [Google Cloudのマルチエージェント開発ガードレールと実験条件](2026-google-cloud-multi-agent-coding-guardrails.ja.md) — Google Cloudの記事と技術報告。独立テスト、ミューテーションテスト、複数対策を組み合わせた結果。
 
 ## 2026-12-12追加

@@ -1,0 +1,29 @@
+**English** | [日本語](2026-openai-abc-conjecture.ja.md)
+
+# OpenAI’s abc preprint and the scope of the Lean evidence
+
+## Overview
+
+- For positive coprime integers with `a + b = c`, `rad(abc)` multiplies the distinct prime divisors of `abc`. The classical conjecture asks whether, for every real `ε > 0`, one constant `Kε` bounds `c / rad(abc)^(1+ε)` over all such triples. OpenAI’s Theorem A claims a bound using a tower of six base-two exponentiations and a finite procedure for computing the least multiplier for rational `ε > 0`. The cutoff makes the proposed exhaustive search impractical. The proof of the stated threshold cites Appendix A of the companion Vojta manuscript. [Preprint, Theorem A and §13.2](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [Vojta companion manuscript](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/README.md)
+- Theorem D takes a separate route to classical integer abc by bounding how many dyadic intervals of logarithmic height can contain exceptions. The count leaves the largest exceptional height unspecified. Theorems B and C claim height inequalities for moving binary forms and marked curves. Substituting `XY(X+Y)` in Theorem B yields abc over each fixed number field, with no effective error constant claimed for that theorem. [Preprint, Theorems B–D and §1.4](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+- OpenAI publishes proof code for the classical integer statement. Its finite-exception and uniform-multiplier declarations match the corresponding statements in Google DeepMind’s Formal Conjectures collection. The separate `EffectiveABC` targets include an explicit integer bound, a stopping bound, and computability results for the optimum. Their formal cutoff uses a different formula from the PDF’s tower bound. The exact correspondence to the PDF’s numerical threshold and coverage of Theorems B and C remain unverified in this note. [Classical Lean source](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Main.lean) · [Formal Conjectures reference](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ABC.lean) · [Effective Lean source](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean) · [Formal cutoff definition](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Statement.lean)
+- Mark Vladimir Prizmic reports independently compiling OpenAI’s modules with Lean 4.34.1 and Mathlib `d13f23b7`. His separate Erdős #373 package imports the classical abc result, and its README reports an axiom audit listing only `propext`, `Classical.choice`, and `Quot.sound` for the downstream theorem. This provides outside build evidence for the classical result. The cited report does not provide a theorem-by-theorem audit of the PDF or its number-field extension. [Zenodo build report](https://zenodo.org/records/25135074) · [Erdős #373 package](https://github.com/markprizmic1-source/erdos373-lean)
+
+## Six practical points
+
+- Pin the manuscript and formal code to the same revision before comparing statements.
+- Check the domain, the radical, and whether the multiplier depends only on `ε`.
+- Trace numerical thresholds to their definitions and the companion results they invoke.
+- Record the Lean toolchain, Mathlib revision, theorem name, and transitive axiom audit for any rebuild.
+- Follow the number-field extension back to its own hypotheses and proof.
+- Record an outside build, a manuscript review, and a journal decision as distinct evidence.
+
+## Sources and verification scope
+
+- OpenAI, [*The abc conjecture*](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf), 82-page preprint dated 2026-12-11, listed in the [2026-12-12 release](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026).
+- Checked on 2026-12-13 JST. Read the main statements in the PDF and the arguments in §13 in the LaTeX source, then compared them with the Lean declarations and the outside build report. The Lean build was not rerun for this note. Independent line-by-line review and peer-reviewed publication of the preprint remain unconfirmed. [LaTeX source](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/build/main.tex) · [Lean catalogue](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/formalization.yaml)
+- OpenAI says its proof does not rely on Mochizuki’s inter-universal Teichmüller theory. Its release also acknowledges Levent Alpöge and a collaborator’s December 7 Claude-assisted announcement. Quanta reported that their public materials at press time contained formal statements and that the corresponding proofs had yet to be released. That announcement supplies context for the overlapping claims. [Preprint, §1.4–1.5](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [Release history](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026) · [Quanta Magazine](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/)
+
+## Related note
+
+[ProofPatch and Lean statement review](2026-proofpatch-lean-statement-review.md) covers how to check whether a formal statement continues to express the intended theorem.

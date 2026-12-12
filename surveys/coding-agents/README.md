@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-13
 
+- [OpenAI’s abc preprint and the scope of the Lean evidence](2026-openai-abc-conjecture.md) — OpenAI preprint and Lean sources. Classical and effective integer abc, the number-field claim, and an outside build report.
 - [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](2026-google-cloud-multi-agent-coding-guardrails.md) — Google Cloud article and technical report. Independent tests, mutation feedback, and combined controls.
 
 ## Added 2026-12-12

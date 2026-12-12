@@ -9,6 +9,7 @@
 
 ## Added 2026-12-13
 
+- [OpenAI’s abc preprint and the scope of the Lean evidence](../surveys/coding-agents/2026-openai-abc-conjecture.md) — OpenAI preprint and Lean sources. Classical and effective integer abc, the number-field claim, and an outside build report.
 - [EviMAD: when evidence aggregation helps recover from an incorrect majority](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.md) — arXiv v1. Multiple-choice accuracy, recovery from a wrong majority, referee dependence, and token use.
 - [Google Cloud account takeover defenses and where the controls apply](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.md) — Google Cloud guidance and documentation. Legacy keys, identity, spend caps, and recovery.
 - [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.md) — Google Cloud article and technical report. Independent tests, mutation feedback, and combined controls.
