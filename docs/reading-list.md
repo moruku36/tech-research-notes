@@ -9,6 +9,7 @@
 
 ## Added 2026-12-13
 
+- [Google Cloud account takeover defenses and where the controls apply](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.md) — Google Cloud guidance and documentation. Legacy keys, identity, spend caps, and recovery.
 - [Google Cloud’s multi-agent coding guardrails and the conditions behind the results](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.md) — Google Cloud article and technical report. Independent tests, mutation feedback, and combined controls.
 
 ## Added 2026-12-12

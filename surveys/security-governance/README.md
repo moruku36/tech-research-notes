@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-13
+
+- [Google Cloud account takeover defenses and where the controls apply](2026-google-cloud-account-takeover-hardening.md) — Google Cloud guidance and documentation. Legacy keys, identity, spend caps, and recovery.
+
 ## Added 2026-12-12
 
 - [VirusTotal Skills Scan and Wiz findings for agent skill packages](2026-google-virustotal-wiz-skills-scan.md) — Google Cloud launch and VirusTotal documentation. Package verdicts, exposure context, and submission privacy.

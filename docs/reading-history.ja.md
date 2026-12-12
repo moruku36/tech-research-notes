@@ -7,6 +7,7 @@
 
 ## 2026-12-13
 
+- [Google Cloudのアカウント乗っ取り対策と各制御の適用範囲](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.ja.md)
 - [Google Cloudのマルチエージェント開発ガードレールと実験条件](../surveys/coding-agents/2026-google-cloud-multi-agent-coding-guardrails.ja.md)
 
 ## 2026-12-12
