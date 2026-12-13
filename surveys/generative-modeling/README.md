@@ -4,6 +4,11 @@
 
 Papers and research articles on structured 3D generation, controllable editing, datasets, and evaluation.
 
+## Added 2026-12-13
+
+- [Metric similarity analysis for neural representations](2026-metric-similarity-neural-representations.md) — arXiv v2. Pullback and Fisher–Rao metrics, controlled network comparisons, and the scope of the SDXL example.
+- [Scale-sensitive shattering and the limits of statistical model evaluation](2026-scale-sensitive-shattering.md) — arXiv v2. Optimal scales for uniform convergence and agnostic learning, covering numbers, and IPM evaluability.
+
 ## Added 2026-12-11
 
 - [Qwen-SVG: editable multimodal scenes and what was released](2026-qwen-svg-code-multimodal.md) — Technical report and sample. SVG representation, JavaScript audio decoding, and model availability.

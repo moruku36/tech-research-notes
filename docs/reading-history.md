@@ -7,6 +7,9 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-13
 
+- [Metric similarity analysis for neural representations](../surveys/generative-modeling/2026-metric-similarity-neural-representations.md)
+- [Scale-sensitive shattering and the limits of statistical model evaluation](../surveys/generative-modeling/2026-scale-sensitive-shattering.md)
+- [ACORN: choosing which biodiversity observations experts review](../surveys/human-ai-collaboration/2026-acorn-biodiversity-targeted-review.md)
 - [GitHub’s May 2026 incident: what was exposed and what changed](../surveys/security-governance/2026-github-may-security-incident.md)
 - [OpenAI’s abc preprint and the scope of the Lean evidence](../surveys/coding-agents/2026-openai-abc-conjecture.md)
 - [EviMAD: when evidence aggregation helps recover from an incorrect majority](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.md)

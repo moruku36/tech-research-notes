@@ -9,6 +9,9 @@
 
 ## 2026-12-13追加
 
+- [MSAで比べるニューラル表現の内在的な幾何](../surveys/generative-modeling/2026-metric-similarity-neural-representations.ja.md) — arXiv v2。引き戻し計量とFisher–Rao計量、条件を制御したモデル比較、SDXLの実験範囲。
+- [Fat-shatteringで読む学習・評価の限界と誤差の尺度](../surveys/generative-modeling/2026-scale-sensitive-shattering.ja.md) — arXiv v2。一様収束と不可知学習の尺度、被覆数、積分確率距離での評価可能性。
+- [ACORN──生息推定に効く観測を専門家に優先して回す](../surveys/human-ai-collaboration/2026-acorn-biodiversity-targeted-review.ja.md) — arXiv v2と公開コード。分類スコアの利用、優先レビュー、全件ラベルによる推定との一致。
 - [GitHubの2026年5月インシデント──流出範囲と対策の進捗](../surveys/security-governance/2026-github-may-security-incident.ja.md) — 12月の続報と公式勧告。社内リポジトリ、顧客提供情報、署名鍵、拡張機能の管理。
 - [OpenAIのabc予想プレプリントとLeanで確認できる範囲](../surveys/coding-agents/2026-openai-abc-conjecture.ja.md) — OpenAIの論文・Leanソース。整数版の古典形と有効形、数体版の主張、第三者ビルド報告。
 - [EviMAD──誤った多数意見を証拠の集約でどこまで覆せるか](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.ja.md) — arXiv v1。選択式課題の正答率、誤った多数意見からの回復、審判モデルへの依存、トークン使用量。

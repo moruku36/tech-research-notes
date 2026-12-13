@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-13追加
+
+- [ACORN──生息推定に効く観測を専門家に優先して回す](2026-acorn-biodiversity-targeted-review.ja.md) — arXiv v2と公開コード。分類スコアの利用、優先レビュー、全件ラベルによる推定との一致。
+
 ## 2026-12-11追加
 
 - [AnthropicのAI意識調査──約49万件のインタビューと代表性の限界](2026-anthropic-your-thoughts-on-ai-interviews.ja.md) — Anthropic Instituteの分析と方法資料。任意参加、エピソードごとの分母、公開範囲。

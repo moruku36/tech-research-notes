@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-13
+
+- [ACORN: choosing which biodiversity observations experts review](2026-acorn-biodiversity-targeted-review.md) — arXiv v2 and public code. Classifier scores as evidence, targeted review, and agreement with fully labeled estimates.
+
 ## Added 2026-12-11
 
 - [Anthropic’s Your thoughts on AI: nearly half a million interviews, not a public-opinion poll](2026-anthropic-your-thoughts-on-ai-interviews.md) — Anthropic Institute analysis and methods. Opt-in sample, anecdote denominators, and release limits.

@@ -4,6 +4,11 @@
 
 構造化された3D環境の生成、制御可能な編集、データと評価を扱う論文・研究記事。
 
+## 2026-12-13追加
+
+- [MSAで比べるニューラル表現の内在的な幾何](2026-metric-similarity-neural-representations.ja.md) — arXiv v2。引き戻し計量とFisher–Rao計量、条件を制御したモデル比較、SDXLの実験範囲。
+- [Fat-shatteringで読む学習・評価の限界と誤差の尺度](2026-scale-sensitive-shattering.ja.md) — arXiv v2。一様収束と不可知学習の尺度、被覆数、積分確率距離での評価可能性。
+
 ## 2026-12-11追加
 
 - [Qwen-SVG──編集できるマルチモーダル表現と公開範囲](2026-qwen-svg-code-multimodal.ja.md) — 技術報告と公開サンプル。SVGでの表現、JavaScriptによる音声復元、モデルの公開範囲。
