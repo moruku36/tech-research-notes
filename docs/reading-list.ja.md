@@ -9,6 +9,7 @@
 
 ## 2026-12-14追加
 
+- [Google Cloudのエージェント配置3方式とAX v0.4の実証範囲](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.ja.md) — Google Cloudの設計ガイドとAXプレビューの実行例。推論ループの置き場所、信頼境界、クラスタ間で移せるもの。
 - [ChatGPTの長時間作業──Persistent modeとGoal mode](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.ja.md) — ChatGPT LearnとCodexのリリースノート。デスクトップのモード選択、Resting、完了条件、プロバイダー差。
 
 ## 2026-12-13追加

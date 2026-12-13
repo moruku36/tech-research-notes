@@ -9,6 +9,7 @@
 
 ## Added 2026-12-14
 
+- [Google Cloud’s agent topologies and what AX v0.4 demonstrates](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.md) — Google Cloud design guide and AX preview demo. Planner placement, trust boundaries, and what moves between clusters.
 - [ChatGPT long-running work in Persistent and Goal modes](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.md) — ChatGPT Learn and Codex release notes. Desktop mode selection, Resting, verification criteria, and provider limits.
 
 ## Added 2026-12-13

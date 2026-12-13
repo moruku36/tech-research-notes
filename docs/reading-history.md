@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-14
 
+- [Google Cloud’s agent topologies and what AX v0.4 demonstrates](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.md)
 - [ChatGPT long-running work in Persistent and Goal modes](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.md)
 
 ## 2026-12-13

@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-14
+
+- [Google Cloud’s agent topologies and what AX v0.4 demonstrates](2026-google-cloud-agent-topologies.md) — Google Cloud design guide and AX preview demo. Planner placement, trust boundaries, and what moves between clusters.
+
 ## Added 2026-12-13
 
 - [Elastic weight consolidation and the limits of continual learning](2017-kirkpatrick-elastic-weight-consolidation.md) — arXiv v2 and subsequent benchmarks. Diagonal Fisher penalties, permuted MNIST and Atari, and task- versus class-incremental results.

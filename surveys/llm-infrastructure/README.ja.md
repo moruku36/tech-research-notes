@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-14追加
+
+- [Google Cloudのエージェント配置3方式とAX v0.4の実証範囲](2026-google-cloud-agent-topologies.ja.md) — Google Cloudの設計ガイドとAXプレビューの実行例。推論ループの置き場所、信頼境界、クラスタ間で移せるもの。
+
 ## 2026-12-13追加
 
 - [EWCは壊滅的忘却をどこまで抑えられるか](2017-kirkpatrick-elastic-weight-consolidation.ja.md) — arXiv v2と後続比較。Fisher情報行列の対角近似、画素置換MNISTとAtari、タスク増分とクラス増分の違い。
