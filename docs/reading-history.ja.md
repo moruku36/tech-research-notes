@@ -7,6 +7,7 @@
 
 ## 2026-12-14
 
+- [Google Cloudのエージェント配置3方式とAX v0.4の実証範囲](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.ja.md)
 - [ChatGPTの長時間作業──Persistent modeとGoal mode](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.ja.md)
 
 ## 2026-12-13
