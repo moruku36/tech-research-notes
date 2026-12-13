@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-14追加
+
+- [ChatGPTの長時間作業──Persistent modeとGoal mode](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.ja.md) — ChatGPT LearnとCodexのリリースノート。デスクトップのモード選択、Resting、完了条件、プロバイダー差。
+
 ## 2026-12-13追加
 
 - [EWCは壊滅的忘却をどこまで抑えられるか](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.ja.md) — arXiv v2と後続比較。Fisher情報行列の対角近似、画素置換MNISTとAtari、タスク増分とクラス増分の違い。

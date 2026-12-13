@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-14
+
+- [ChatGPT long-running work in Persistent and Goal modes](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.md)
+
 ## 2026-12-13
 
 - [Elastic weight consolidation and the limits of continual learning](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.md)
