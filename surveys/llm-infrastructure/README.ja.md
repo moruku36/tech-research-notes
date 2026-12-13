@@ -7,6 +7,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-13追加
 
+- [EWCは壊滅的忘却をどこまで抑えられるか](2017-kirkpatrick-elastic-weight-consolidation.ja.md) — arXiv v2と後続比較。Fisher情報行列の対角近似、画素置換MNISTとAtari、タスク増分とクラス増分の違い。
 - [EviMAD──誤った多数意見を証拠の集約でどこまで覆せるか](2026-evimad-evidential-agent-debate.ja.md) — arXiv v1。選択式課題の正答率、誤った多数意見からの回復、審判モデルへの依存、トークン使用量。
 
 ## 2026-12-11追加

@@ -9,6 +9,7 @@
 
 ## Added 2026-12-13
 
+- [Elastic weight consolidation and the limits of continual learning](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.md) — arXiv v2 and subsequent benchmarks. Diagonal Fisher penalties, permuted MNIST and Atari, and task- versus class-incremental results.
 - [Metric similarity analysis for neural representations](../surveys/generative-modeling/2026-metric-similarity-neural-representations.md) — arXiv v2. Pullback and Fisher–Rao metrics, controlled network comparisons, and the scope of the SDXL example.
 - [Scale-sensitive shattering and the limits of statistical model evaluation](../surveys/generative-modeling/2026-scale-sensitive-shattering.md) — arXiv v2. Optimal scales for uniform convergence and agnostic learning, covering numbers, and IPM evaluability.
 - [ACORN: choosing which biodiversity observations experts review](../surveys/human-ai-collaboration/2026-acorn-biodiversity-targeted-review.md) — arXiv v2 and public code. Classifier scores as evidence, targeted review, and agreement with fully labeled estimates.

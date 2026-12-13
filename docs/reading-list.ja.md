@@ -9,6 +9,7 @@
 
 ## 2026-12-13追加
 
+- [EWCは壊滅的忘却をどこまで抑えられるか](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.ja.md) — arXiv v2と後続比較。Fisher情報行列の対角近似、画素置換MNISTとAtari、タスク増分とクラス増分の違い。
 - [MSAで比べるニューラル表現の内在的な幾何](../surveys/generative-modeling/2026-metric-similarity-neural-representations.ja.md) — arXiv v2。引き戻し計量とFisher–Rao計量、条件を制御したモデル比較、SDXLの実験範囲。
 - [Fat-shatteringで読む学習・評価の限界と誤差の尺度](../surveys/generative-modeling/2026-scale-sensitive-shattering.ja.md) — arXiv v2。一様収束と不可知学習の尺度、被覆数、積分確率距離での評価可能性。
 - [ACORN──生息推定に効く観測を専門家に優先して回す](../surveys/human-ai-collaboration/2026-acorn-biodiversity-targeted-review.ja.md) — arXiv v2と公開コード。分類スコアの利用、優先レビュー、全件ラベルによる推定との一致。

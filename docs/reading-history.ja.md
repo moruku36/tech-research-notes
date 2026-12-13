@@ -7,6 +7,7 @@
 
 ## 2026-12-13
 
+- [EWCは壊滅的忘却をどこまで抑えられるか](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.ja.md)
 - [MSAで比べるニューラル表現の内在的な幾何](../surveys/generative-modeling/2026-metric-similarity-neural-representations.ja.md)
 - [Fat-shatteringで読む学習・評価の限界と誤差の尺度](../surveys/generative-modeling/2026-scale-sensitive-shattering.ja.md)
 - [ACORN──生息推定に効く観測を専門家に優先して回す](../surveys/human-ai-collaboration/2026-acorn-biodiversity-targeted-review.ja.md)
