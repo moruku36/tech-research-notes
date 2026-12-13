@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-14
+
+- [ChatGPTの長時間作業──Persistent modeとGoal mode](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.ja.md)
+
 ## 2026-12-13
 
 - [EWCは壊滅的忘却をどこまで抑えられるか](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.ja.md)

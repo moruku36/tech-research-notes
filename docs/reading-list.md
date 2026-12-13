@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-14
+
+- [ChatGPT long-running work in Persistent and Goal modes](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.md) — ChatGPT Learn and Codex release notes. Desktop mode selection, Resting, verification criteria, and provider limits.
+
 ## Added 2026-12-13
 
 - [Elastic weight consolidation and the limits of continual learning](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.md) — arXiv v2 and subsequent benchmarks. Diagonal Fisher penalties, permuted MNIST and Atari, and task- versus class-incremental results.

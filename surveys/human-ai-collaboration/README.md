@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-14
+
+- [ChatGPT long-running work in Persistent and Goal modes](2026-chatgpt-long-running-work.md) — ChatGPT Learn and Codex release notes. Desktop mode selection, Resting, verification criteria, and provider limits.
+
 ## Added 2026-12-13
 
 - [ACORN: choosing which biodiversity observations experts review](2026-acorn-biodiversity-targeted-review.md) — arXiv v2 and public code. Classifier scores as evidence, targeted review, and agreement with fully labeled estimates.
