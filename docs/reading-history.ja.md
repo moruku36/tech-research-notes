@@ -7,6 +7,7 @@
 
 ## 2026-12-13
 
+- [GitHubの2026年5月インシデント──流出範囲と対策の進捗](../surveys/security-governance/2026-github-may-security-incident.ja.md)
 - [OpenAIのabc予想プレプリントとLeanで確認できる範囲](../surveys/coding-agents/2026-openai-abc-conjecture.ja.md)
 - [EviMAD──誤った多数意見を証拠の集約でどこまで覆せるか](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.ja.md)
 - [Google Cloudのアカウント乗っ取り対策と各制御の適用範囲](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.ja.md)
