@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-13
 
+- [GitHub’s May 2026 incident: what was exposed and what changed](../surveys/security-governance/2026-github-may-security-incident.md)
 - [OpenAI’s abc preprint and the scope of the Lean evidence](../surveys/coding-agents/2026-openai-abc-conjecture.md)
 - [EviMAD: when evidence aggregation helps recover from an incorrect majority](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.md)
 - [Google Cloud account takeover defenses and where the controls apply](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.md)

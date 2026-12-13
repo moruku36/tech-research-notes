@@ -9,6 +9,7 @@
 
 ## 2026-12-13追加
 
+- [GitHubの2026年5月インシデント──流出範囲と対策の進捗](../surveys/security-governance/2026-github-may-security-incident.ja.md) — 12月の続報と公式勧告。社内リポジトリ、顧客提供情報、署名鍵、拡張機能の管理。
 - [OpenAIのabc予想プレプリントとLeanで確認できる範囲](../surveys/coding-agents/2026-openai-abc-conjecture.ja.md) — OpenAIの論文・Leanソース。整数版の古典形と有効形、数体版の主張、第三者ビルド報告。
 - [EviMAD──誤った多数意見を証拠の集約でどこまで覆せるか](../surveys/llm-infrastructure/2026-evimad-evidential-agent-debate.ja.md) — arXiv v1。選択式課題の正答率、誤った多数意見からの回復、審判モデルへの依存、トークン使用量。
 - [Google Cloudのアカウント乗っ取り対策と各制御の適用範囲](../surveys/security-governance/2026-google-cloud-account-takeover-hardening.ja.md) — Google Cloud記事と公式仕様。既存鍵、認証・権限、支出上限、ログと復旧。

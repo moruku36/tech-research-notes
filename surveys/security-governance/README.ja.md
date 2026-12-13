@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-13追加
 
+- [GitHubの2026年5月インシデント──流出範囲と対策の進捗](2026-github-may-security-incident.ja.md) — 12月の続報と公式勧告。社内リポジトリ、顧客提供情報、署名鍵、拡張機能の管理。
 - [Google Cloudのアカウント乗っ取り対策と各制御の適用範囲](2026-google-cloud-account-takeover-hardening.ja.md) — Google Cloud記事と公式仕様。既存鍵、認証・権限、支出上限、ログと復旧。
 
 ## 2026-12-12追加

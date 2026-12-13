@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-13
 
+- [GitHub’s May 2026 incident: what was exposed and what changed](2026-github-may-security-incident.md) — December incident report and vendor advisories. Internal repositories, customer-provided data, signing keys, and extension policy.
 - [Google Cloud account takeover defenses and where the controls apply](2026-google-cloud-account-takeover-hardening.md) — Google Cloud guidance and documentation. Legacy keys, identity, spend caps, and recovery.
 
 ## Added 2026-12-12
