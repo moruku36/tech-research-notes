@@ -7,6 +7,7 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-14追加
 
+- [AWSとNVIDIA DAQIRI──実験データをエッジとクラウドで処理する実証](2026-aws-daqiri-edge-cloud-lab.ja.md) — AWSのサンプル・実行ログとNVIDIAの計測。合成データの振り分け、モデル更新、受信と推論の性能差。
 - [Google Cloudのエージェント配置3方式とAX v0.4の実証範囲](2026-google-cloud-agent-topologies.ja.md) — Google Cloudの設計ガイドとAXプレビューの実行例。推論ループの置き場所、信頼境界、クラスタ間で移せるもの。
 
 ## 2026-12-13追加
