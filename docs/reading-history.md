@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-13
 
+- [Elastic weight consolidation and the limits of continual learning](../surveys/llm-infrastructure/2017-kirkpatrick-elastic-weight-consolidation.md)
 - [Metric similarity analysis for neural representations](../surveys/generative-modeling/2026-metric-similarity-neural-representations.md)
 - [Scale-sensitive shattering and the limits of statistical model evaluation](../surveys/generative-modeling/2026-scale-sensitive-shattering.md)
 - [ACORN: choosing which biodiversity observations experts review](../surveys/human-ai-collaboration/2026-acorn-biodiversity-targeted-review.md)

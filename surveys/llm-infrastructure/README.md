@@ -7,6 +7,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 ## Added 2026-12-13
 
+- [Elastic weight consolidation and the limits of continual learning](2017-kirkpatrick-elastic-weight-consolidation.md) — arXiv v2 and subsequent benchmarks. Diagonal Fisher penalties, permuted MNIST and Atari, and task- versus class-incremental results.
 - [EviMAD: when evidence aggregation helps recover from an incorrect majority](2026-evimad-evidential-agent-debate.md) — arXiv v1. Multiple-choice accuracy, recovery from a wrong majority, referee dependence, and token use.
 
 ## Added 2026-12-11
