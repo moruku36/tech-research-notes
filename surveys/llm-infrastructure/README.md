@@ -7,6 +7,7 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 ## Added 2026-12-14
 
+- [AWS and NVIDIA DAQIRI: what the edge-to-cloud lab demo measured](2026-aws-daqiri-edge-cloud-lab.md) — AWS sample, recorded runs, and NVIDIA benchmarks. Synthetic-data triage, model updates, and separate receive and inference limits.
 - [Google Cloud’s agent topologies and what AX v0.4 demonstrates](2026-google-cloud-agent-topologies.md) — Google Cloud design guide and AX preview demo. Planner placement, trust boundaries, and what moves between clusters.
 
 ## Added 2026-12-13
