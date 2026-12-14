@@ -9,6 +9,7 @@
 
 ## Added 2026-12-14
 
+- [Govbot: what a chatbot prototype shows about public procurement](../surveys/security-governance/2026-anno-govbot-ai-procurement.md) — Anno’s article and official procurement notice. FAQ quality, prototype costs, and the status of generative answers.
 - [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md) — ACL 2026. Message-generation latency, ALFWorld success rates, and deployment limits.
 - [Forbes JAPAN on neuralese and Microsoft’s AI oversight proposals](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.md) — Forbes JAPAN, Microsoft’s white paper and MAI draft, and the scope of evidence from Interlat.
 - [AWS and NVIDIA DAQIRI: what the edge-to-cloud lab demo measured](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.md) — AWS sample, recorded runs, and NVIDIA benchmarks. Synthetic-data triage, model updates, and separate receive and inference limits.

@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-14
 
+- [Govbot: what a chatbot prototype shows about public procurement](../surveys/security-governance/2026-anno-govbot-ai-procurement.md)
 - [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md)
 - [Forbes JAPAN on neuralese and Microsoft’s AI oversight proposals](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.md)
 - [AWS and NVIDIA DAQIRI: what the edge-to-cloud lab demo measured](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.md)
