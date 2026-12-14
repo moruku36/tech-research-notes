@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-15追加
+
+- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSでの提供、操作とタスクの時間、停止の挙動。
+
 ## 2026-12-14追加
 
 - [ChatGPTの長時間作業──Persistent modeとGoal mode](2026-chatgpt-long-running-work.ja.md) — ChatGPT LearnとCodexのリリースノート。デスクトップのモード選択、Resting、完了条件、プロバイダー差。

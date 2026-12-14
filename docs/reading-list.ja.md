@@ -7,6 +7,12 @@
 
 
 
+## 2026-12-15追加
+
+- [DeepSeek V4.1 Flash 1214──API名を維持したモデル更新](../surveys/llm-infrastructure/2026-deepseek-flash-1214.ja.md) — DeepSeekの更新ログとモデルカード。API名、ベンチマークの条件、コンピューター操作。
+- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](../surveys/human-ai-collaboration/2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSでの提供、操作とタスクの時間、停止の挙動。
+- [NVIDIAが提案する、モデルが進化しても残る投資先](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.ja.md) — NVIDIA・Shopify・Glean。業務評価、特化モデルへの振り分け、推論提供費の比較。
+
 ## 2026-12-14追加
 
 - [カミナシのAI時代の開発生産性ダッシュボードが測るもの](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.ja.md) — 技術ブログと集計プロンプト。EP、レビュー待ち時間、品質の代理指標。

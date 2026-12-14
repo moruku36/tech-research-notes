@@ -5,6 +5,12 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-15
+
+- [DeepSeek V4.1 Flash 1214: a model change behind the same API name](../surveys/llm-infrastructure/2026-deepseek-flash-1214.md)
+- [OpenAI Skydive: action latency, task time, and user control](../surveys/human-ai-collaboration/2026-openai-skydive.md)
+- [NVIDIA on what to keep investing in as AI models improve](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.md)
+
 ## 2026-12-14
 
 - [Kaminashi’s AI productivity dashboard and what its PR metrics measure](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.md)

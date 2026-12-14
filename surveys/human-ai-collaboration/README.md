@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-15
+
+- [OpenAI Skydive: action latency, task time, and user control](2026-openai-skydive.md) — OpenAI launch and Help Center. macOS rollout, action latency, task time, and stop behavior.
+
 ## Added 2026-12-14
 
 - [ChatGPT long-running work in Persistent and Goal modes](2026-chatgpt-long-running-work.md) — ChatGPT Learn and Codex release notes. Desktop mode selection, Resting, verification criteria, and provider limits.

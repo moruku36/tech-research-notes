@@ -7,6 +7,12 @@
 
 
 
+## Added 2026-12-15
+
+- [DeepSeek V4.1 Flash 1214: a model change behind the same API name](../surveys/llm-infrastructure/2026-deepseek-flash-1214.md) — DeepSeek changelog and model card. API aliases, benchmark conditions, and computer use.
+- [OpenAI Skydive: action latency, task time, and user control](../surveys/human-ai-collaboration/2026-openai-skydive.md) — OpenAI launch and Help Center. macOS rollout, action latency, task time, and stop behavior.
+- [NVIDIA on what to keep investing in as AI models improve](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.md) — NVIDIA, Shopify and Glean. Business evaluations, specialist routing, and serving-cost comparisons.
+
 ## Added 2026-12-14
 
 - [Kaminashi’s AI productivity dashboard and what its PR metrics measure](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.md) — Engineering blog and sample aggregation prompt. Effort Points, review waits, and quality proxies.
