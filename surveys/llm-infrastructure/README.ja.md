@@ -7,6 +7,8 @@ LLM推論のハードウェア選択、スケジューリング、KVキャッシ
 
 ## 2026-12-15追加
 
+- [AWS AgentCore Continuous Insightsで繰り返す失敗を追う](2026-aws-agentcore-continuous-insights.ja.md) — AWSの実演と開発者ガイド。サンプリング、ID、失敗分類ごとの件数。
+- [AWS re:Invent 2026──エージェント群の費用観測と制御](2026-aws-reinvent-agent-fleet-cost-controls.ja.md) — AWS総括と個別発表。予算による遮断、費用推計、隔離の適用範囲。
 - [DeepSeek V4.1 Flash 1214──API名を維持したモデル更新](2026-deepseek-flash-1214.ja.md) — DeepSeekの更新ログとモデルカード。API名、ベンチマークの条件、コンピューター操作。
 - [NVIDIAが提案する、モデルが進化しても残る投資先](2026-nvidia-specialized-model-investment.ja.md) — NVIDIA・Shopify・Glean。業務評価、特化モデルへの振り分け、推論提供費の比較。
 

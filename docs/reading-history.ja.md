@@ -7,6 +7,9 @@
 
 ## 2026-12-15
 
+- [AWS AgentCore Continuous Insightsで繰り返す失敗を追う](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.ja.md)
+- [AWS re:Invent 2026──エージェント群の費用観測と制御](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.ja.md)
+- [MicrosoftのMCRA 12月版──AIとエージェントを含むセキュリティ設計](../surveys/security-governance/2026-microsoft-mcra-december.ja.md)
 - [DeepSeek V4.1 Flash 1214──API名を維持したモデル更新](../surveys/llm-infrastructure/2026-deepseek-flash-1214.ja.md)
 - [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](../surveys/human-ai-collaboration/2026-openai-skydive.ja.md)
 - [NVIDIAが提案する、モデルが進化しても残る投資先](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.ja.md)
