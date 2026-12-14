@@ -9,6 +9,7 @@
 
 ## 2026-12-14追加
 
+- [Ontology Pipeline──オントロジーをどこから作り始めるか](../surveys/llm-infrastructure/2026-ogawa-ontology-pipeline.ja.md) — 小川氏の読書ガイド、付属のStudio、W3C仕様。用語の共有、検証、問い合わせ。
 - [Govbot──チャットボットの試作から見える行政調達の課題](../surveys/security-governance/2026-anno-govbot-ai-procurement.ja.md) — 安野氏の論考とデジタル庁の公示。FAQの品質、試作の費用、生成AIで直接回答する方式の検討状況。
 - [Interlat──潜在表現の通信で何が速くなったか](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.ja.md) — ACL 2026。メッセージ生成時間、ALFWorldの成功率、運用への適用範囲。
 - [Forbes JAPANが報じたニューラリーズとMicrosoftのAI監督提案](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.ja.md) — Forbes JAPAN、Microsoftの白書とMAI行動規範草案、Interlatが実験で示した範囲。

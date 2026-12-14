@@ -9,6 +9,7 @@
 
 ## Added 2026-12-14
 
+- [Where to start with the Ontology Pipeline](../surveys/llm-infrastructure/2026-ogawa-ontology-pipeline.md) — Ogawa’s reading guide, the companion Studio, and W3C specifications. Shared terminology, validation, and a sample graph query.
 - [Govbot: what a chatbot prototype shows about public procurement](../surveys/security-governance/2026-anno-govbot-ai-procurement.md) — Anno’s article and official procurement notice. FAQ quality, prototype costs, and the status of generative answers.
 - [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md) — ACL 2026. Message-generation latency, ALFWorld success rates, and deployment limits.
 - [Forbes JAPAN on neuralese and Microsoft’s AI oversight proposals](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.md) — Forbes JAPAN, Microsoft’s white paper and MAI draft, and the scope of evidence from Interlat.
