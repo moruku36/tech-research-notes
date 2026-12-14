@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-14
 
+- [Kaminashi’s AI productivity dashboard and what its PR metrics measure](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.md)
 - [Where to start with the Ontology Pipeline](../surveys/llm-infrastructure/2026-ogawa-ontology-pipeline.md)
 - [Govbot: what a chatbot prototype shows about public procurement](../surveys/security-governance/2026-anno-govbot-ai-procurement.md)
 - [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md)

@@ -7,6 +7,7 @@
 
 ## 2026-12-14
 
+- [カミナシのAI時代の開発生産性ダッシュボードが測るもの](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.ja.md)
 - [Ontology Pipeline──オントロジーをどこから作り始めるか](../surveys/llm-infrastructure/2026-ogawa-ontology-pipeline.ja.md)
 - [Govbot──チャットボットの試作から見える行政調達の課題](../surveys/security-governance/2026-anno-govbot-ai-procurement.ja.md)
 - [Interlat──潜在表現の通信で何が速くなったか](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.ja.md)

@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-14
+
+- [Kaminashi’s AI productivity dashboard and what its PR metrics measure](2026-kaminashi-ai-productivity-dashboard.md) — Engineering blog and metric definitions. PR size, review coverage, and the limits of activity and quality proxies.
+
 ## Added 2026-12-13
 
 - [OpenAI’s abc preprint and the scope of the Lean evidence](2026-openai-abc-conjecture.md) — OpenAI preprint and Lean sources. Classical and effective integer abc, the number-field claim, and an outside build report.

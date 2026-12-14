@@ -9,6 +9,7 @@
 
 ## 2026-12-14追加
 
+- [カミナシのAI時代の開発生産性ダッシュボードが測るもの](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.ja.md) — 技術ブログと集計プロンプト。EP、レビュー待ち時間、品質の代理指標。
 - [Ontology Pipeline──オントロジーをどこから作り始めるか](../surveys/llm-infrastructure/2026-ogawa-ontology-pipeline.ja.md) — 小川氏の読書ガイド、付属のStudio、W3C仕様。用語の共有、検証、問い合わせ。
 - [Govbot──チャットボットの試作から見える行政調達の課題](../surveys/security-governance/2026-anno-govbot-ai-procurement.ja.md) — 安野氏の論考とデジタル庁の公示。FAQの品質、試作の費用、生成AIで直接回答する方式の検討状況。
 - [Interlat──潜在表現の通信で何が速くなったか](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.ja.md) — ACL 2026。メッセージ生成時間、ALFWorldの成功率、運用への適用範囲。
