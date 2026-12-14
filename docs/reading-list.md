@@ -9,6 +9,7 @@
 
 ## Added 2026-12-14
 
+- [Kaminashi’s AI productivity dashboard and what its PR metrics measure](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.md) — Engineering blog and sample aggregation prompt. Effort Points, review waits, and quality proxies.
 - [Where to start with the Ontology Pipeline](../surveys/llm-infrastructure/2026-ogawa-ontology-pipeline.md) — Ogawa’s reading guide, the companion Studio, and W3C specifications. Shared terminology, validation, and a sample graph query.
 - [Govbot: what a chatbot prototype shows about public procurement](../surveys/security-governance/2026-anno-govbot-ai-procurement.md) — Anno’s article and official procurement notice. FAQ quality, prototype costs, and the status of generative answers.
 - [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md) — ACL 2026. Message-generation latency, ALFWorld success rates, and deployment limits.
