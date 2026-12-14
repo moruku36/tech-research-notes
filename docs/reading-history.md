@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-15
 
+- [Tracebit’s game decoys: what the AWS experiment measured](../surveys/deception-defense/2026-tracebit-agent-games-decoys.md)
 - [AWS AgentCore Continuous Insights and recurring failures](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.md)
 - [AWS re:Invent 2026 on controlling and measuring agent fleet costs](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.md)
 - [Microsoft’s December MCRA update for AI and agent security](../surveys/security-governance/2026-microsoft-mcra-december.md)

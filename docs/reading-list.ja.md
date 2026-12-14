@@ -9,6 +9,7 @@
 
 ## 2026-12-15追加
 
+- [Tracebitのゲーム型おとり──AWS実験で測った範囲](../surveys/deception-defense/2026-tracebit-agent-games-decoys.ja.md) — Tracebitの報告とAWSの監査ログ指針。おとりの検知、目標達成、実行時間の限界。
 - [AWS AgentCore Continuous Insightsで繰り返す失敗を追う](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.ja.md) — AWSの実演と開発者ガイド。サンプリング、ID、失敗分類ごとの件数。
 - [AWS re:Invent 2026──エージェント群の費用観測と制御](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.ja.md) — AWS総括と個別発表。予算による遮断、費用推計、隔離の適用範囲。
 - [MicrosoftのMCRA 12月版──AIとエージェントを含むセキュリティ設計](../surveys/security-governance/2026-microsoft-mcra-december.ja.md) — Microsoftの発表と変更一覧。優先施策、ゼロトラスト、人とエージェントの運用。
