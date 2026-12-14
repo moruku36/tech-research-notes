@@ -9,6 +9,7 @@
 
 ## Added 2026-12-15
 
+- [Tracebit’s game decoys: what the AWS experiment measured](../surveys/deception-defense/2026-tracebit-agent-games-decoys.md) — Tracebit’s report and AWS logging guidance. Decoy alerts, objective attainment, and runtime limits.
 - [AWS AgentCore Continuous Insights and recurring failures](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.md) — AWS walkthrough and developer guide. Sampled evaluations, stable IDs, and counts per failure pattern.
 - [AWS re:Invent 2026 on controlling and measuring agent fleet costs](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.md) — AWS recap and launch notices. Budget enforcement, estimates, and the scope of quarantine.
 - [Microsoft’s December MCRA update for AI and agent security](../surveys/security-governance/2026-microsoft-mcra-december.md) — Microsoft Community Hub and Learn. Security priorities, Zero Trust and human-agent operations.
