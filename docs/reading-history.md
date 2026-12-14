@@ -7,6 +7,9 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-15
 
+- [AWS AgentCore Continuous Insights and recurring failures](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.md)
+- [AWS re:Invent 2026 on controlling and measuring agent fleet costs](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.md)
+- [Microsoft’s December MCRA update for AI and agent security](../surveys/security-governance/2026-microsoft-mcra-december.md)
 - [DeepSeek V4.1 Flash 1214: a model change behind the same API name](../surveys/llm-infrastructure/2026-deepseek-flash-1214.md)
 - [OpenAI Skydive: action latency, task time, and user control](../surveys/human-ai-collaboration/2026-openai-skydive.md)
 - [NVIDIA on what to keep investing in as AI models improve](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.md)

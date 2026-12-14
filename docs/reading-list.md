@@ -9,6 +9,9 @@
 
 ## Added 2026-12-15
 
+- [AWS AgentCore Continuous Insights and recurring failures](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.md) — AWS walkthrough and developer guide. Sampled evaluations, stable IDs, and counts per failure pattern.
+- [AWS re:Invent 2026 on controlling and measuring agent fleet costs](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.md) — AWS recap and launch notices. Budget enforcement, estimates, and the scope of quarantine.
+- [Microsoft’s December MCRA update for AI and agent security](../surveys/security-governance/2026-microsoft-mcra-december.md) — Microsoft Community Hub and Learn. Security priorities, Zero Trust and human-agent operations.
 - [DeepSeek V4.1 Flash 1214: a model change behind the same API name](../surveys/llm-infrastructure/2026-deepseek-flash-1214.md) — DeepSeek changelog and model card. API aliases, benchmark conditions, and computer use.
 - [OpenAI Skydive: action latency, task time, and user control](../surveys/human-ai-collaboration/2026-openai-skydive.md) — OpenAI launch and Help Center. macOS rollout, action latency, task time, and stop behavior.
 - [NVIDIA on what to keep investing in as AI models improve](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.md) — NVIDIA, Shopify and Glean. Business evaluations, specialist routing, and serving-cost comparisons.

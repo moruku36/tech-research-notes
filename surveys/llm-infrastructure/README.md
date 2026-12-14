@@ -7,6 +7,8 @@ Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 ## Added 2026-12-15
 
+- [AWS AgentCore Continuous Insights and recurring failures](2026-aws-agentcore-continuous-insights.md) — AWS walkthrough and developer guide. Sampled evaluations, stable IDs, and counts per failure pattern.
+- [AWS re:Invent 2026 on controlling and measuring agent fleet costs](2026-aws-reinvent-agent-fleet-cost-controls.md) — AWS recap and launch notices. Budget enforcement, estimates, and the scope of quarantine.
 - [DeepSeek V4.1 Flash 1214: a model change behind the same API name](2026-deepseek-flash-1214.md) — DeepSeek changelog and model card. API aliases, benchmark conditions, and computer use.
 - [NVIDIA on what to keep investing in as AI models improve](2026-nvidia-specialized-model-investment.md) — NVIDIA, Shopify and Glean. Business evaluations, specialist routing, and serving-cost comparisons.
 

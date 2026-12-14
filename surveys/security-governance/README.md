@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-15
+
+- [Microsoft’s December MCRA update for AI and agent security](2026-microsoft-mcra-december.md) — Microsoft Community Hub and Learn. Security priorities, Zero Trust and human-agent operations.
+
 ## Added 2026-12-14
 
 - [Govbot: what a chatbot prototype shows about public procurement](2026-anno-govbot-ai-procurement.md) — Anno’s article, prototype README, procurement notice, and committee exchange. FAQ quality, prototype costs, and the scope of the maintenance tender.
