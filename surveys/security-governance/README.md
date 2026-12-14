@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-14
+
+- [Govbot: what a chatbot prototype shows about public procurement](2026-anno-govbot-ai-procurement.md) — Anno’s article, prototype README, procurement notice, and committee exchange. FAQ quality, prototype costs, and the scope of the maintenance tender.
+
 ## Added 2026-12-13
 
 - [GitHub’s May 2026 incident: what was exposed and what changed](2026-github-may-security-incident.md) — December incident report and vendor advisories. Internal repositories, customer-provided data, signing keys, and extension policy.

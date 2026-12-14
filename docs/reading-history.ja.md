@@ -7,6 +7,7 @@
 
 ## 2026-12-14
 
+- [Govbot──チャットボットの試作から見える行政調達の課題](../surveys/security-governance/2026-anno-govbot-ai-procurement.ja.md)
 - [Interlat──潜在表現の通信で何が速くなったか](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.ja.md)
 - [Forbes JAPANが報じたニューラリーズとMicrosoftのAI監督提案](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.ja.md)
 - [AWSとNVIDIA DAQIRI──実験データをエッジとクラウドで処理する実証](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.ja.md)
