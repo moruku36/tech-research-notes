@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-14追加
+
+- [Forbes JAPANが報じたニューラリーズとMicrosoftのAI監督提案](2026-forbes-neuralese-agent-oversight.ja.md) — Forbes JAPAN、Microsoftの白書とMAI行動規範草案、Interlatが実験で示した範囲。
+
 ## 2026-12-08追加
 
 - [Anthropicが提案する先端AI開発のペース管理と能力指標](2026-anthropic-frontier-pacing-capability-metrics.ja.md) — AnthropicとOpenAIの論考。事前学習損失、能力評価、独立監査。

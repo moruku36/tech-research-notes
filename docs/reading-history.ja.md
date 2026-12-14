@@ -7,6 +7,8 @@
 
 ## 2026-12-14
 
+- [Interlat──潜在表現の通信で何が速くなったか](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.ja.md)
+- [Forbes JAPANが報じたニューラリーズとMicrosoftのAI監督提案](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.ja.md)
 - [AWSとNVIDIA DAQIRI──実験データをエッジとクラウドで処理する実証](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.ja.md)
 - [Google Cloudのエージェント配置3方式とAX v0.4の実証範囲](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.ja.md)
 - [ChatGPTの長時間作業──Persistent modeとGoal mode](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.ja.md)

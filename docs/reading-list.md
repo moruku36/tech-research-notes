@@ -9,6 +9,8 @@
 
 ## Added 2026-12-14
 
+- [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md) — ACL 2026. Message-generation latency, ALFWorld success rates, and deployment limits.
+- [Forbes JAPAN on neuralese and Microsoft’s AI oversight proposals](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.md) — Forbes JAPAN, Microsoft’s white paper and MAI draft, and the scope of evidence from Interlat.
 - [AWS and NVIDIA DAQIRI: what the edge-to-cloud lab demo measured](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.md) — AWS sample, recorded runs, and NVIDIA benchmarks. Synthetic-data triage, model updates, and separate receive and inference limits.
 - [Google Cloud’s agent topologies and what AX v0.4 demonstrates](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.md) — Google Cloud design guide and AX preview demo. Planner placement, trust boundaries, and what moves between clusters.
 - [ChatGPT long-running work in Persistent and Goal modes](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.md) — ChatGPT Learn and Codex release notes. Desktop mode selection, Resting, verification criteria, and provider limits.

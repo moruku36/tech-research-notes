@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-14
 
+- [Interlat: what latent agent communication speeds up](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.md)
+- [Forbes JAPAN on neuralese and Microsoft’s AI oversight proposals](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.md)
 - [AWS and NVIDIA DAQIRI: what the edge-to-cloud lab demo measured](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.md)
 - [Google Cloud’s agent topologies and what AX v0.4 demonstrates](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.md)
 - [ChatGPT long-running work in Persistent and Goal modes](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.md)
