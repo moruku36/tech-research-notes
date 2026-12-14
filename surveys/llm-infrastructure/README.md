@@ -5,6 +5,11 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-15
+
+- [DeepSeek V4.1 Flash 1214: a model change behind the same API name](2026-deepseek-flash-1214.md) — DeepSeek changelog and model card. API aliases, benchmark conditions, and computer use.
+- [NVIDIA on what to keep investing in as AI models improve](2026-nvidia-specialized-model-investment.md) — NVIDIA, Shopify and Glean. Business evaluations, specialist routing, and serving-cost comparisons.
+
 ## Added 2026-12-14
 
 - [Where to start with the Ontology Pipeline](2026-ogawa-ontology-pipeline.md) — Ogawa’s reading guide and Talisman’s Studio. Controlled vocabulary, formal modeling, and the scope of the example graph.

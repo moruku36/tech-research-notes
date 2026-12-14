@@ -5,6 +5,12 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-15
+
+- [DeepSeek V4.1 Flash 1214──API名を維持したモデル更新](../surveys/llm-infrastructure/2026-deepseek-flash-1214.ja.md)
+- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](../surveys/human-ai-collaboration/2026-openai-skydive.ja.md)
+- [NVIDIAが提案する、モデルが進化しても残る投資先](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.ja.md)
+
 ## 2026-12-14
 
 - [カミナシのAI時代の開発生産性ダッシュボードが測るもの](../surveys/coding-agents/2026-kaminashi-ai-productivity-dashboard.ja.md)

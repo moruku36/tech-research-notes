@@ -5,6 +5,11 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-15追加
+
+- [DeepSeek V4.1 Flash 1214──API名を維持したモデル更新](2026-deepseek-flash-1214.ja.md) — DeepSeekの更新ログとモデルカード。API名、ベンチマークの条件、コンピューター操作。
+- [NVIDIAが提案する、モデルが進化しても残る投資先](2026-nvidia-specialized-model-investment.ja.md) — NVIDIA・Shopify・Glean。業務評価、特化モデルへの振り分け、推論提供費の比較。
+
 ## 2026-12-14追加
 
 - [Ontology Pipeline──オントロジーをどこから作り始めるか](2026-ogawa-ontology-pipeline.ja.md) — 小川氏の読書ガイドとTalisman氏のStudio。統制語彙、形式化、サンプルグラフで確認した範囲。
