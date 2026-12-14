@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-14
+
+- [Forbes JAPAN on neuralese and Microsoft’s AI oversight proposals](2026-forbes-neuralese-agent-oversight.md) — Forbes JAPAN, Microsoft’s white paper and MAI draft, and the scope of evidence from Interlat.
+
 ## Added 2026-12-08
 
 - [Anthropic on measuring capabilities to pace frontier development](2026-anthropic-frontier-pacing-capability-metrics.md) — Anthropic and OpenAI essays. Pretraining loss, capability evaluations, and independent oversight.

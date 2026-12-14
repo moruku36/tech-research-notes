@@ -9,6 +9,8 @@
 
 ## 2026-12-14追加
 
+- [Interlat──潜在表現の通信で何が速くなったか](../surveys/llm-infrastructure/2026-interlat-latent-agent-communication.ja.md) — ACL 2026。メッセージ生成時間、ALFWorldの成功率、運用への適用範囲。
+- [Forbes JAPANが報じたニューラリーズとMicrosoftのAI監督提案](../surveys/agent-safety/2026-forbes-neuralese-agent-oversight.ja.md) — Forbes JAPAN、Microsoftの白書とMAI行動規範草案、Interlatが実験で示した範囲。
 - [AWSとNVIDIA DAQIRI──実験データをエッジとクラウドで処理する実証](../surveys/llm-infrastructure/2026-aws-daqiri-edge-cloud-lab.ja.md) — AWSのサンプル・実行ログとNVIDIAの計測。合成データの振り分け、モデル更新、受信と推論の性能差。
 - [Google Cloudのエージェント配置3方式とAX v0.4の実証範囲](../surveys/llm-infrastructure/2026-google-cloud-agent-topologies.ja.md) — Google Cloudの設計ガイドとAXプレビューの実行例。推論ループの置き場所、信頼境界、クラスタ間で移せるもの。
 - [ChatGPTの長時間作業──Persistent modeとGoal mode](../surveys/human-ai-collaboration/2026-chatgpt-long-running-work.ja.md) — ChatGPT LearnとCodexのリリースノート。デスクトップのモード選択、Resting、完了条件、プロバイダー差。
