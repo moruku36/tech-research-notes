@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-16
+
+- [OpenAI on preserving human understanding in AI research](../surveys/agent-safety/2026-openai-preserving-human-understanding.md)
+
 ## 2026-12-15
 
 - [NRI Secure’s Path to Security by Design: public preview and procurement example](../surveys/security-governance/2026-nri-secure-security-by-design.md)

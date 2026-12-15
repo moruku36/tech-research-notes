@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-16追加
+
+- [OpenAIが提案する、AI研究で人間の理解を保つための条件](../surveys/agent-safety/2026-openai-preserving-human-understanding.ja.md) — OpenAIの論考とControl Roomの技術解説。研究責任者、停止機構、理解度の測り方。
+
 ## 2026-12-15追加
 
 - [NRIセキュア「セキュリティ・バイ・デザイン実現への道」──公開プレビューと調達事例](../surveys/security-governance/2026-nri-secure-security-by-design.ja.md) — 公開プレビューと関連一次資料。開発工程への組み込み、RFPで求める証拠。

@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-16追加
+
+- [OpenAIが提案する、AI研究で人間の理解を保つための条件](2026-openai-preserving-human-understanding.ja.md) — OpenAIの論考とControl Roomの技術解説。研究責任者、停止機構、理解度の測り方。
+
 ## 2026-12-14追加
 
 - [Forbes JAPANが報じたニューラリーズとMicrosoftのAI監督提案](2026-forbes-neuralese-agent-oversight.ja.md) — Forbes JAPAN、Microsoftの白書とMAI行動規範草案、Interlatが実験で示した範囲。
