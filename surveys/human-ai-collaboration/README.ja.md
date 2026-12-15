@@ -4,6 +4,11 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-16追加
+
+- [Claude ScienceのClaude本体への移行と共有](2026-claude-science-migration-sharing.ja.md) — 公式発表、移行FAQ、研究事例。利用期限、コピーと共有、個別事例で確認した範囲。
+- [Googleの科学研究におけるAI利用調査が示す範囲](2026-google-ai-in-science-early-insights.ja.md) — Googleの記事と論文第2版。利用の広がり、自己申告の短縮時間、検証の負担。
+
 ## 2026-12-15追加
 
 - [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSでの提供、操作とタスクの時間、停止の挙動。

@@ -9,6 +9,8 @@
 
 ## Added 2026-12-16
 
+- [Claude Science moves into Claude](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.md) — Release and migration FAQ. Standalone access dates, copying, sharing, and remote compute.
+- [Google’s AI in Science study and what the usage data shows](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.md) — Google article and paper v2. Usage coverage, survey denominators, and verification costs.
 - [Gartner’s frontier AI vendor comparison and what it covers](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.md) — Public release, matrix, and research abstract. Vendor capabilities, assessment limits, and procurement evidence.
 - [OpenAI on preserving human understanding in AI research](../surveys/agent-safety/2026-openai-preserving-human-understanding.md) — Policy essay and Control Room documentation. Research ownership, stop controls, and open questions on measuring understanding.
 
