@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-16
+
+- [OpenAI on preserving human understanding in AI research](../surveys/agent-safety/2026-openai-preserving-human-understanding.md) — Policy essay and Control Room documentation. Research ownership, stop controls, and open questions on measuring understanding.
+
 ## Added 2026-12-15
 
 - [NRI Secure’s Path to Security by Design: public preview and procurement example](../surveys/security-governance/2026-nri-secure-security-by-design.md) — Public ebook preview and related primary sources. Lifecycle controls and RFP evidence.

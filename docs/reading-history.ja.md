@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-16
+
+- [OpenAIが提案する、AI研究で人間の理解を保つための条件](../surveys/agent-safety/2026-openai-preserving-human-understanding.ja.md)
+
 ## 2026-12-15
 
 - [NRIセキュア「セキュリティ・バイ・デザイン実現への道」──公開プレビューと調達事例](../surveys/security-governance/2026-nri-secure-security-by-design.ja.md)
