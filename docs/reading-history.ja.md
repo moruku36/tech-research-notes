@@ -7,6 +7,7 @@
 
 ## 2026-12-16
 
+- [Anthropicのエージェントチームはどこまで作業を速めたか](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.ja.md)
 - [Claude ScienceのClaude本体への移行と共有](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.ja.md)
 - [Googleの科学研究におけるAI利用調査が示す範囲](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.ja.md)
 - [Gartnerの先端AIベンダー比較で分かること](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.ja.md)

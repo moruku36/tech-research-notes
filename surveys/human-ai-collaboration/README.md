@@ -6,6 +6,7 @@ What people expect from AI co-workers, how tools treat waiting time and attentio
 
 ## Added 2026-12-16
 
+- [Anthropic’s agent teams and the evidence for faster results](2026-anthropic-scaling-agent-teams.md) — Anthropic report and METR comparison. Internal telemetry, model-rated sessions, and time to a shared score.
 - [Claude Science moves into Claude](2026-claude-science-migration-sharing.md) — Release, migration FAQ and research examples. Standalone access dates, copying and sharing, and evidence for individual workflows.
 - [Google’s AI in Science study and what the usage data shows](2026-google-ai-in-science-early-insights.md) — Google article and paper v2. Usage coverage, self-reported time savings, and verification costs.
 

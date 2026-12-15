@@ -9,6 +9,7 @@
 
 ## 2026-12-16追加
 
+- [Anthropicのエージェントチームはどこまで作業を速めたか](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.ja.md) — Anthropicの技術報告とMETRの比較実験。社内稼働、モデルによる判定、同じ得点までの時間。
 - [Claude ScienceのClaude本体への移行と共有](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.ja.md) — 公式発表と移行FAQ。単体版の利用期限、コピーと共有、計算環境。
 - [Googleの科学研究におけるAI利用調査が示す範囲](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.ja.md) — Googleの記事と論文第2版。利用の広がり、アンケートの分母、検証の負担。
 - [Gartnerの先端AIベンダー比較で分かること](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.ja.md) — 公開発表、比較図と調査要旨。企業単位の能力評価、公開範囲、調達で確認する証拠。

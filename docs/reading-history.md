@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-16
 
+- [Anthropic’s agent teams and the evidence for faster results](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.md)
 - [Claude Science moves into Claude](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.md)
 - [Google’s AI in Science study and what the usage data shows](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.md)
 - [Gartner’s frontier AI vendor comparison and what it covers](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.md)
