@@ -9,6 +9,7 @@
 
 ## Added 2026-12-16
 
+- [Anthropic’s agent teams and the evidence for faster results](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.md) — Anthropic report and METR comparison. Internal telemetry, model-rated sessions, and time to a shared score.
 - [Claude Science moves into Claude](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.md) — Release and migration FAQ. Standalone access dates, copying, sharing, and remote compute.
 - [Google’s AI in Science study and what the usage data shows](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.md) — Google article and paper v2. Usage coverage, survey denominators, and verification costs.
 - [Gartner’s frontier AI vendor comparison and what it covers](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.md) — Public release, matrix, and research abstract. Vendor capabilities, assessment limits, and procurement evidence.
