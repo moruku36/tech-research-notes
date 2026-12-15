@@ -7,6 +7,11 @@
 
 ## 2026-12-16
 
+- [GKE Granular NATによる名前空間単位の送信元IP管理](../surveys/cloud-resilience/2026-google-gke-granular-nat.ja.md)
+- [OpenAIのNGINX実験と修正優先度](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.ja.md)
+- [AWS Deep Insightの本番向けハーネスと計測範囲](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.ja.md)
+- [Anthropic Economic Indexの月次公開と新しい基準系列](../surveys/human-ai-collaboration/2026-anthropic-economic-index-december-monthly.ja.md)
+- [OpenAIの企業AI利用データと2027年の見通し](../surveys/human-ai-collaboration/2026-openai-enterprise-ai-2027.ja.md)
 - [Anthropicのエージェントチームはどこまで作業を速めたか](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.ja.md)
 - [Claude ScienceのClaude本体への移行と共有](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.ja.md)
 - [Googleの科学研究におけるAI利用調査が示す範囲](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.ja.md)

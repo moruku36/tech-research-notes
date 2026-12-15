@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-16追加
+
+- [AWS Deep Insightの本番向けハーネスと計測範囲](2026-aws-deep-insight-production-harness.ja.md) — AWSの事例、サンプル、AgentCoreのクォータ。実行環境の分離、成果物の保存、1セッションの計測。
+
 ## 2026-12-15追加
 
 - [AWS AgentCore Continuous Insightsで繰り返す失敗を追う](2026-aws-agentcore-continuous-insights.ja.md) — AWSの実演と開発者ガイド。サンプリング、ID、失敗分類ごとの件数。

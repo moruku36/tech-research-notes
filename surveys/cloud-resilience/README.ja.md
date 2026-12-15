@@ -4,6 +4,10 @@
 
 障害注入、復旧判定、実験の安全・協調を扱う論文。
 
+## 2026-12-16追加
+
+- [GKE Granular NATによる名前空間単位の送信元IP管理](2026-google-gke-granular-nat.ja.md) — Google Cloudのプレビューと設定ガイド。送信元IPの割り当て、経路の前提、ノードプールの再作成。
+
 ## 2026-12-09追加
 
 - [AWS OutpostsのECMPとステートフルファイアウォールのセッション管理](2026-aws-outposts-stateful-firewall-ecmp.ja.md) — AWSの設計指針。非対称な復路、セッション状態、アップリンク保守。
