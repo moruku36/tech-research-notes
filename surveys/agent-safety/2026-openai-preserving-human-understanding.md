@@ -26,6 +26,7 @@
 ## Sources and verification scope
 
 - Read the public essay and footnotes, including the definition of full recursive self-improvement and the team name change. Kai Chen and OpenAI, published December 14, 2026. Checked December 16, 2026 JST. [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding/)
+- Cross-checked the publication date, authors, description of human review, and footnotes in OpenAI’s Japanese edition of the same essay. [Official Japanese edition](https://openai.com/ja-JP/index/preserving-human-understanding/)
 - Cross-checked the description of research inference authorization and the scope and timing of stop behavior against OpenAI’s technical account. Internal job logs, safety cases, and review outcomes were unavailable for independent verification. [Control Room](https://openai.com/index/control-room/)
 - Read the related proposals on capability thresholds and on publishing pretraining measurements. Those measurements track model prediction performance on an evaluation corpus. The new essay calls for a separate measure of what humans can understand or verify. [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/), [Perplexity and intelligence](https://openai.com/index/perplexity-and-intelligence/)
 
