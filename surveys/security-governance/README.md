@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-15
 
+- [NRI Secure’s Path to Security by Design: public preview and procurement example](2026-nri-secure-security-by-design.md) — Public ebook preview, MS&AD case, and government guidance. Development workflow and evidence at procurement.
 - [Microsoft’s December MCRA update for AI and agent security](2026-microsoft-mcra-december.md) — Microsoft Community Hub and Learn. Security priorities, Zero Trust and human-agent operations.
 
 ## Added 2026-12-14

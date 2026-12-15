@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-15
 
+- [NRI Secure’s Path to Security by Design: public preview and procurement example](../surveys/security-governance/2026-nri-secure-security-by-design.md)
 - [Sakana Code and Fugu Max v2: release scope and benchmark conditions](../surveys/coding-agents/2026-sakana-code-fugu-max-v2.md)
 - [Tracebit’s game decoys: what the AWS experiment measured](../surveys/deception-defense/2026-tracebit-agent-games-decoys.md)
 - [AWS AgentCore Continuous Insights and recurring failures](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.md)

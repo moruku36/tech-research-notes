@@ -9,6 +9,7 @@
 
 ## 2026-12-15追加
 
+- [NRIセキュア「セキュリティ・バイ・デザイン実現への道」──公開プレビューと調達事例](../surveys/security-governance/2026-nri-secure-security-by-design.ja.md) — 公開プレビューと関連一次資料。開発工程への組み込み、RFPで求める証拠。
 - [Sakana CodeとFugu Max v2──公開範囲とベンチマークの条件](../surveys/coding-agents/2026-sakana-code-fugu-max-v2.ja.md) — Sakana AIの発表と公開リポジトリ。ハーネスの提供範囲、モデルの版、解決率と費用の集計条件。
 - [Tracebitのゲーム型おとり──AWS実験で測った範囲](../surveys/deception-defense/2026-tracebit-agent-games-decoys.ja.md) — Tracebitの報告とAWSの監査ログ指針。おとりの検知、目標達成、実行時間の限界。
 - [AWS AgentCore Continuous Insightsで繰り返す失敗を追う](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.ja.md) — AWSの実演と開発者ガイド。サンプリング、ID、失敗分類ごとの件数。
