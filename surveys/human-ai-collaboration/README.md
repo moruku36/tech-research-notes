@@ -4,6 +4,11 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-16
+
+- [Claude Science moves into Claude](2026-claude-science-migration-sharing.md) — Release, migration FAQ and research examples. Standalone access dates, copying and sharing, and evidence for individual workflows.
+- [Google’s AI in Science study and what the usage data shows](2026-google-ai-in-science-early-insights.md) — Google article and paper v2. Usage coverage, self-reported time savings, and verification costs.
+
 ## Added 2026-12-15
 
 - [OpenAI Skydive: action latency, task time, and user control](2026-openai-skydive.md) — OpenAI launch and Help Center. macOS rollout, action latency, task time, and stop behavior.
