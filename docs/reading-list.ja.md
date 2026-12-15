@@ -9,6 +9,7 @@
 
 ## 2026-12-16追加
 
+- [Gartnerの先端AIベンダー比較で分かること](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.ja.md) — 公開発表、比較図と調査要旨。企業単位の能力評価、公開範囲、調達で確認する証拠。
 - [OpenAIが提案する、AI研究で人間の理解を保つための条件](../surveys/agent-safety/2026-openai-preserving-human-understanding.ja.md) — OpenAIの論考とControl Roomの技術解説。研究責任者、停止機構、理解度の測り方。
 
 ## 2026-12-15追加
