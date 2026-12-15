@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-16
+
+- [Gartner’s frontier AI vendor comparison and what it covers](2026-gartner-ai-frontier-vendor-landscape.md) — Public release, matrix, and research abstract. Vendor capabilities, assessment limits, and procurement evidence.
+
 ## Added 2026-12-15
 
 - [NRI Secure’s Path to Security by Design: public preview and procurement example](2026-nri-secure-security-by-design.md) — Public ebook preview, MS&AD case, and government guidance. Development workflow and evidence at procurement.

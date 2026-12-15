@@ -7,6 +7,7 @@
 
 ## 2026-12-16
 
+- [Gartnerの先端AIベンダー比較で分かること](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.ja.md)
 - [OpenAIが提案する、AI研究で人間の理解を保つための条件](../surveys/agent-safety/2026-openai-preserving-human-understanding.ja.md)
 
 ## 2026-12-15

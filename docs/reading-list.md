@@ -9,6 +9,7 @@
 
 ## Added 2026-12-16
 
+- [Gartner’s frontier AI vendor comparison and what it covers](../surveys/security-governance/2026-gartner-ai-frontier-vendor-landscape.md) — Public release, matrix, and research abstract. Vendor capabilities, assessment limits, and procurement evidence.
 - [OpenAI on preserving human understanding in AI research](../surveys/agent-safety/2026-openai-preserving-human-understanding.md) — Policy essay and Control Room documentation. Research ownership, stop controls, and open questions on measuring understanding.
 
 ## Added 2026-12-15
