@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-16
+
+- [GKE Granular NAT and namespace-level egress](2026-google-gke-granular-nat.md) — Google Cloud preview and configuration guide. Source IP selection, routing prerequisites, and node-pool recreation.
+
 ## Added 2026-12-09
 
 - [AWS Outposts ECMP and stateful firewall session handling](2026-aws-outposts-stateful-firewall-ecmp.md) — AWS guidance. Asymmetric return paths, session state, and uplink maintenance.

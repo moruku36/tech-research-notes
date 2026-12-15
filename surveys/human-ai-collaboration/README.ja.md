@@ -6,6 +6,8 @@ AIの同僚への期待、待ち時間・注意の扱い、AI利用による業�
 
 ## 2026-12-16追加
 
+- [Anthropic Economic Indexの月次公開と新しい基準系列](2026-anthropic-economic-index-december-monthly.ja.md) — 12月発表と公開データカード。抽出方法の変更、版管理、職種別のタスクのカバー率。
+- [OpenAIの企業AI利用データと2027年の見通し](2026-openai-enterprise-ai-2027.ja.md) — OpenAIの記事、Enterprise Signals、BNY事例。トークンの分母、月ごとの企業群、成果を示す証拠。
 - [Anthropicのエージェントチームはどこまで作業を速めたか](2026-anthropic-scaling-agent-teams.ja.md) — Anthropicの技術報告とMETRの比較実験。社内稼働、モデルによる判定、同じ得点までの時間。
 - [Claude ScienceのClaude本体への移行と共有](2026-claude-science-migration-sharing.ja.md) — 公式発表、移行FAQ、研究事例。利用期限、コピーと共有、個別事例で確認した範囲。
 - [Googleの科学研究におけるAI利用調査が示す範囲](2026-google-ai-in-science-early-insights.ja.md) — Googleの記事と論文第2版。利用の広がり、自己申告の短縮時間、検証の負担。

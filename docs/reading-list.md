@@ -9,6 +9,11 @@
 
 ## Added 2026-12-16
 
+- [GKE Granular NAT and namespace-level egress](../surveys/cloud-resilience/2026-google-gke-granular-nat.md) — Google Cloud preview and configuration guide. Source IP selection, routing prerequisites, and node-pool recreation.
+- [OpenAI’s NGINX experiment and patch prioritization](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.md) — OpenAI report and NGINX advisory. Scope of the lab comparison and how to verify coverage of a fix.
+- [Deep Insight’s production harness and what AWS measured](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.md) — AWS case, sample repo, and AgentCore quotas. Workload separation, durable artifacts, and one traced session.
+- [Anthropic Economic Index: the new monthly baseline](../surveys/human-ai-collaboration/2026-anthropic-economic-index-december-monthly.md) — December release and public data card. Sampling changes, versioned history, and occupation coverage.
+- [OpenAI’s enterprise AI usage data and 2027 outlook](../surveys/human-ai-collaboration/2026-openai-enterprise-ai-2027.md) — OpenAI article, Enterprise Signals, and BNY case. Token denominators, monthly cohorts, and outcome evidence.
 - [Anthropic’s agent teams and the evidence for faster results](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.md) — Anthropic report and METR comparison. Internal telemetry, model-rated sessions, and time to a shared score.
 - [Claude Science moves into Claude](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.md) — Release and migration FAQ. Standalone access dates, copying, sharing, and remote compute.
 - [Google’s AI in Science study and what the usage data shows](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.md) — Google article and paper v2. Usage coverage, survey denominators, and verification costs.

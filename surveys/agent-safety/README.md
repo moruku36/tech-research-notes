@@ -6,6 +6,7 @@ Whether AI agents act outside their authorization, and how they can be attacked 
 
 ## Added 2026-12-16
 
+- [OpenAI’s NGINX experiment and patch prioritization](2026-openai-dynamic-weird-machine-defense.md) — OpenAI report and NGINX advisory. Scope of the lab comparison and how to verify coverage of a fix.
 - [OpenAI on preserving human understanding in AI research](2026-openai-preserving-human-understanding.md) — Policy essay and Control Room documentation. Research ownership, stop controls, and open questions on measuring understanding.
 
 ## Added 2026-12-14

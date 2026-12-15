@@ -9,6 +9,11 @@
 
 ## 2026-12-16追加
 
+- [GKE Granular NATによる名前空間単位の送信元IP管理](../surveys/cloud-resilience/2026-google-gke-granular-nat.ja.md) — Google Cloudのプレビューと設定ガイド。送信元IPの割り当て、経路の前提、ノードプールの再作成。
+- [OpenAIのNGINX実験と修正優先度](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.ja.md) — OpenAIの実験報告とNGINXの勧告。実験で確認した範囲と修正の適用確認。
+- [AWS Deep Insightの本番向けハーネスと計測範囲](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.ja.md) — AWSの事例、サンプル、AgentCoreのクォータ。実行環境の分離、成果物の保存、1セッションの計測。
+- [Anthropic Economic Indexの月次公開と新しい基準系列](../surveys/human-ai-collaboration/2026-anthropic-economic-index-december-monthly.ja.md) — 12月発表と公開データカード。抽出方法の変更、版管理、職種別のタスクのカバー率。
+- [OpenAIの企業AI利用データと2027年の見通し](../surveys/human-ai-collaboration/2026-openai-enterprise-ai-2027.ja.md) — OpenAIの記事、Enterprise Signals、BNY事例。トークンの分母、月ごとの企業群、成果を示す証拠。
 - [Anthropicのエージェントチームはどこまで作業を速めたか](../surveys/human-ai-collaboration/2026-anthropic-scaling-agent-teams.ja.md) — Anthropicの技術報告とMETRの比較実験。社内稼働、モデルによる判定、同じ得点までの時間。
 - [Claude ScienceのClaude本体への移行と共有](../surveys/human-ai-collaboration/2026-claude-science-migration-sharing.ja.md) — 公式発表と移行FAQ。単体版の利用期限、コピーと共有、計算環境。
 - [Googleの科学研究におけるAI利用調査が示す範囲](../surveys/human-ai-collaboration/2026-google-ai-in-science-early-insights.ja.md) — Googleの記事と論文第2版。利用の広がり、アンケートの分母、検証の負担。
