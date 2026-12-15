@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-15
+
+- [Sakana Code and Fugu Max v2: release scope and benchmark conditions](2026-sakana-code-fugu-max-v2.md) — Sakana AI release, repository and pricing docs. Public harness, model versions and the scope of the benchmark comparisons.
+
 ## Added 2026-12-14
 
 - [Kaminashi’s AI productivity dashboard and what its PR metrics measure](2026-kaminashi-ai-productivity-dashboard.md) — Engineering blog and metric definitions. PR size, review coverage, and the limits of activity and quality proxies.

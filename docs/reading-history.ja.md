@@ -7,6 +7,7 @@
 
 ## 2026-12-15
 
+- [Sakana CodeとFugu Max v2──公開範囲とベンチマークの条件](../surveys/coding-agents/2026-sakana-code-fugu-max-v2.ja.md)
 - [Tracebitのゲーム型おとり──AWS実験で測った範囲](../surveys/deception-defense/2026-tracebit-agent-games-decoys.ja.md)
 - [AWS AgentCore Continuous Insightsで繰り返す失敗を追う](../surveys/llm-infrastructure/2026-aws-agentcore-continuous-insights.ja.md)
 - [AWS re:Invent 2026──エージェント群の費用観測と制御](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.ja.md)
