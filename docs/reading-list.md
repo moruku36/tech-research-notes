@@ -9,6 +9,7 @@
 
 ## Added 2026-12-17
 
+- [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](../surveys/articles/2026-smbc-2027-technology-industry-outlook.md) — SMBC report and underlying sources. Chip forecast editions, data center power, software lifecycle, and security reporting.
 - [Google Cloud Dedicated in Germany and the Thales handover](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.md) — Google and Thales announcements, Reuters, BSI, and the reference demo. Early access, operating control and audit scope.
 - [Microsoft Agent 365 visibility and controls for third-party agents](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.md) — Microsoft announcement and Learn. Connector coverage, agent identifiers, telemetry and runtime enforcement.
 - [Gemini Titanium and Fairwind Beacon access for cyber defense](../surveys/security-governance/2026-google-gemini-titanium-fairwind-beacon.md) — Google release, Fairwind criteria, CodeMender docs, and Gray Swan’s public comparison. Access, remediation evidence, and SecOps evaluation scope.
