@@ -6,6 +6,8 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-17追加
 
+- [ドイツのGoogle Cloud DedicatedとThalesへの運用移管](2026-google-cloud-dedicated-germany-handover.ja.md) — GoogleとThalesの発表、Reuters、BSI、公式デモ。早期アクセス、運用権限、監査範囲。
+- [Microsoft Agent 365で第三者エージェントをどこまで把握・制御できるか](2026-microsoft-agent-365-connected-platforms.ja.md) — Microsoftの発表とLearn。コネクター対応、識別子、テレメトリ、実行時制御。
 - [サイバー防御向けGemini TitaniumとFairwind Beaconの提供条件](2026-google-gemini-titanium-fairwind-beacon.ja.md) — Googleの発表、Fairwindの審査要件、CodeMender資料、Gray Swanの公開比較。提供範囲、修正支援、SecOps評価。
 
 ## 2026-12-16追加

@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-17
 
+- [Google Cloud Dedicated in Germany and the Thales handover](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.md)
+- [Microsoft Agent 365 visibility and controls for third-party agents](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.md)
 - [Gemini Titanium and Fairwind Beacon access for cyber defense](../surveys/security-governance/2026-google-gemini-titanium-fairwind-beacon.md)
 - [How the Claude Code team maintains shared artifacts](../surveys/coding-agents/2026-claude-code-team-artifacts.md)
 - [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md)

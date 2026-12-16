@@ -9,6 +9,8 @@
 
 ## Added 2026-12-17
 
+- [Google Cloud Dedicated in Germany and the Thales handover](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.md) — Google and Thales announcements, Reuters, BSI, and the reference demo. Early access, operating control and audit scope.
+- [Microsoft Agent 365 visibility and controls for third-party agents](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.md) — Microsoft announcement and Learn. Connector coverage, agent identifiers, telemetry and runtime enforcement.
 - [Gemini Titanium and Fairwind Beacon access for cyber defense](../surveys/security-governance/2026-google-gemini-titanium-fairwind-beacon.md) — Google release, Fairwind criteria, CodeMender docs, and Gray Swan’s public comparison. Access, remediation evidence, and SecOps evaluation scope.
 - [How the Claude Code team maintains shared artifacts](../surveys/coding-agents/2026-claude-code-team-artifacts.md) — Anthropic team examples and product docs. When to retire a brief, who can see live data, and what a scheduled refresh requires.
 - [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md) — RubyWorld keynote reporting and Spinel’s public repository. Contribution volume, automated checks, and maintainer decisions.
