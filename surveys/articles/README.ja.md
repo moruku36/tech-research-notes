@@ -7,6 +7,7 @@
 
 ## 2026-12-17追加
 
+- [PlanetScaleのGoとRust比較で何が測られているか](2026-planetscale-go-vs-rust.ja.md) — PlanetScale、Laravel、移行報告、言語の公式資料。負荷条件、ビルド、GC、並行処理。
 - [三井住友銀行「2026年の回顧と2027年の展望」から読むAI基盤と企業IT](2026-smbc-2027-technology-industry-outlook.ja.md) — SMBCの業界レポートと元資料。半導体予測の版、受電条件、保守期限、事故報告の集計範囲。
 
 ## 2026-12-12追加

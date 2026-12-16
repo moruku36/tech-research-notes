@@ -9,6 +9,7 @@
 
 ## Added 2026-12-17
 
+- [PlanetScale’s Go and Rust comparison and what the benchmarks measure](../surveys/articles/2026-planetscale-go-vs-rust.md) — PlanetScale, Laravel, migration reports, and language docs. Workload conditions, builds, garbage collection, and concurrency.
 - [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](../surveys/articles/2026-smbc-2027-technology-industry-outlook.md) — SMBC report and underlying sources. Chip forecast editions, data center power, software lifecycle, and security reporting.
 - [Google Cloud Dedicated in Germany and the Thales handover](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.md) — Google and Thales announcements, Reuters, BSI, and the reference demo. Early access, operating control and audit scope.
 - [Microsoft Agent 365 visibility and controls for third-party agents](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.md) — Microsoft announcement and Learn. Connector coverage, agent identifiers, telemetry and runtime enforcement.

@@ -7,6 +7,7 @@ Vendor reports, conference recaps and company articles appear alongside a work/l
 
 ## Added 2026-12-17
 
+- [PlanetScale’s Go and Rust comparison and what the benchmarks measure](2026-planetscale-go-vs-rust.md) — PlanetScale, Laravel, migration reports, and language docs. Workload conditions, builds, garbage collection, and concurrency.
 - [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](2026-smbc-2027-technology-industry-outlook.md) — SMBC report and underlying sources. Chip forecast editions, data center power, software lifecycle, and security reporting.
 
 ## Added 2026-12-12

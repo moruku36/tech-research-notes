@@ -9,6 +9,7 @@
 
 ## 2026-12-17追加
 
+- [PlanetScaleのGoとRust比較で何が測られているか](../surveys/articles/2026-planetscale-go-vs-rust.ja.md) — PlanetScale、Laravel、移行報告、言語の公式資料。負荷条件、ビルド、GC、並行処理。
 - [三井住友銀行「2026年の回顧と2027年の展望」から読むAI基盤と企業IT](../surveys/articles/2026-smbc-2027-technology-industry-outlook.ja.md) — SMBCの業界レポートと元資料。半導体予測の版、受電条件、保守期限、事故報告の集計範囲。
 - [ドイツのGoogle Cloud DedicatedとThalesへの運用移管](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.ja.md) — GoogleとThalesの発表、Reuters、BSI、公式デモ。早期アクセス、運用権限、監査範囲。
 - [Microsoft Agent 365で第三者エージェントをどこまで把握・制御できるか](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.ja.md) — Microsoftの発表とLearn。コネクター対応、識別子、テレメトリ、実行時制御。
