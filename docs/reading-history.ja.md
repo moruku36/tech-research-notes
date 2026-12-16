@@ -7,6 +7,8 @@
 
 ## 2026-12-17
 
+- [ドイツのGoogle Cloud DedicatedとThalesへの運用移管](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.ja.md)
+- [Microsoft Agent 365で第三者エージェントをどこまで把握・制御できるか](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.ja.md)
 - [サイバー防御向けGemini TitaniumとFairwind Beaconの提供条件](../surveys/security-governance/2026-google-gemini-titanium-fairwind-beacon.ja.md)
 - [Claude Codeチームは共有アーティファクトをどう維持しているか](../surveys/coding-agents/2026-claude-code-team-artifacts.ja.md)
 - [SpinelのAIによる開発運用とCRubyを使った検証](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.ja.md)

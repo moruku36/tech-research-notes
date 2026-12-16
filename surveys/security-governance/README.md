@@ -6,6 +6,8 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-17
 
+- [Google Cloud Dedicated in Germany and the Thales handover](2026-google-cloud-dedicated-germany-handover.md) — Google and Thales announcements, Reuters, BSI, and the reference demo. Early access, operating control and audit scope.
+- [Microsoft Agent 365 visibility and controls for third-party agents](2026-microsoft-agent-365-connected-platforms.md) — Microsoft announcement and Learn. Connector coverage, agent identifiers, telemetry and runtime enforcement.
 - [Gemini Titanium and Fairwind Beacon access for cyber defense](2026-google-gemini-titanium-fairwind-beacon.md) — Google release, Fairwind criteria, CodeMender docs, and Gray Swan’s public comparison. Access, remediation evidence, and SecOps evaluation scope.
 
 ## Added 2026-12-16
