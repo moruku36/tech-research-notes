@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-17追加
+
+- [SpinelのAIによる開発運用とCRubyを使った検証](2026-spinel-extreme-vibe-coding.ja.md) — RubyWorld基調講演の記事とSpinelの公開リポジトリ。投稿件数、自動検査、保守担当者の判断範囲。
+
 ## 2026-12-15追加
 
 - [Sakana CodeとFugu Max v2──公開範囲とベンチマークの条件](2026-sakana-code-fugu-max-v2.ja.md) — Sakana AIの発表、リポジトリ、料金表。公開ハーネス、モデルの版、評価の比較条件。

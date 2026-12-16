@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-17
+
+- [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md) — RubyWorld keynote reporting and Spinel’s public repository. Contribution volume, automated checks, and maintainer decisions.
+
 ## Added 2026-12-16
 
 - [Proof or Hack? Auditing what Lean’s verifier accepts](../surveys/agent-safety/2026-lean-proof-verifier-audit.md) — arXiv v1 and Lean reference. Contradictory acceptances, transfer-test limits, and independent proof checks.

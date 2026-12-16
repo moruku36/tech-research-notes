@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-17
+
+- [Spinel’s AI-assisted maintenance and the CRuby test oracle](2026-spinel-extreme-vibe-coding.md) — RubyWorld keynote reporting and Spinel’s public repository. Contribution volume, automated checks, and maintainer decisions.
+
 ## Added 2026-12-15
 
 - [Sakana Code and Fugu Max v2: release scope and benchmark conditions](2026-sakana-code-fugu-max-v2.md) — Sakana AI release, repository and pricing docs. Public harness, model versions and the scope of the benchmark comparisons.
