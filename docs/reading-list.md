@@ -9,6 +9,7 @@
 
 ## Added 2026-12-17
 
+- [How the Claude Code team maintains shared artifacts](../surveys/coding-agents/2026-claude-code-team-artifacts.md) — Anthropic team examples and product docs. When to retire a brief, who can see live data, and what a scheduled refresh requires.
 - [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md) — RubyWorld keynote reporting and Spinel’s public repository. Contribution volume, automated checks, and maintainer decisions.
 
 ## Added 2026-12-16

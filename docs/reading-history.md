@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-17
 
+- [How the Claude Code team maintains shared artifacts](../surveys/coding-agents/2026-claude-code-team-artifacts.md)
 - [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md)
 
 ## 2026-12-16

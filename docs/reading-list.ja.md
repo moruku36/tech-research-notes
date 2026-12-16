@@ -9,6 +9,7 @@
 
 ## 2026-12-17追加
 
+- [Claude Codeチームは共有アーティファクトをどう維持しているか](../surveys/coding-agents/2026-claude-code-team-artifacts.ja.md) — Anthropic社内事例と製品資料。資料の利用期限、データの閲覧権限、定期更新の条件。
 - [SpinelのAIによる開発運用とCRubyを使った検証](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.ja.md) — RubyWorld基調講演の記事とSpinelの公開リポジトリ。投稿件数、自動検査、保守担当者の判断範囲。
 
 ## 2026-12-16追加

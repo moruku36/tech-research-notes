@@ -7,6 +7,7 @@
 
 ## 2026-12-17
 
+- [Claude Codeチームは共有アーティファクトをどう維持しているか](../surveys/coding-agents/2026-claude-code-team-artifacts.ja.md)
 - [SpinelのAIによる開発運用とCRubyを使った検証](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.ja.md)
 
 ## 2026-12-16
