@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-17
+
+- [Gemini Titanium and Fairwind Beacon access for cyber defense](2026-google-gemini-titanium-fairwind-beacon.md) — Google release, Fairwind criteria, CodeMender docs, and Gray Swan’s public comparison. Access, remediation evidence, and SecOps evaluation scope.
+
 ## Added 2026-12-16
 
 - [Gartner’s frontier AI vendor comparison and what it covers](2026-gartner-ai-frontier-vendor-landscape.md) — Public release, matrix, and research abstract. Vendor capabilities, assessment limits, and procurement evidence.

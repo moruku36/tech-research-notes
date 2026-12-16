@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-17追加
+
+- [サイバー防御向けGemini TitaniumとFairwind Beaconの提供条件](2026-google-gemini-titanium-fairwind-beacon.ja.md) — Googleの発表、Fairwindの審査要件、CodeMender資料、Gray Swanの公開比較。提供範囲、修正支援、SecOps評価。
+
 ## 2026-12-16追加
 
 - [Gartnerの先端AIベンダー比較で分かること](2026-gartner-ai-frontier-vendor-landscape.ja.md) — 公開発表、比較図と調査要旨。企業単位の能力評価、公開範囲、調達で確認する証拠。
