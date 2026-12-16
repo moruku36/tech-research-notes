@@ -6,6 +6,7 @@ Whether AI agents act outside their authorization, and how they can be attacked 
 
 ## Added 2026-12-16
 
+- [Proof or Hack? Auditing what Lean’s verifier accepts](2026-lean-proof-verifier-audit.md) — arXiv v1 and Lean reference. Contradictory acceptances, transfer-test limits, and independent proof checks.
 - [OpenAI’s NGINX experiment and patch prioritization](2026-openai-dynamic-weird-machine-defense.md) — OpenAI report and NGINX advisory. Scope of the lab comparison and how to verify coverage of a fix.
 - [OpenAI on preserving human understanding in AI research](2026-openai-preserving-human-understanding.md) — Policy essay and Control Room documentation. Research ownership, stop controls, and open questions on measuring understanding.
 
