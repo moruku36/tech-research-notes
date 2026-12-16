@@ -5,6 +5,10 @@
 Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
 
 
+## Added 2026-12-17
+
+- [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](2026-smbc-2027-technology-industry-outlook.md) — SMBC report and underlying sources. Chip forecast editions, data center power, software lifecycle, and security reporting.
+
 ## Added 2026-12-12
 
 - [GPT-6.3 Astra launch, benchmark costs, and persistent reasoning](2026-openai-gpt-6-3-astra-launch.md) — OpenAI launch, API reference, and system card. Rollout, benchmark comparisons, pricing tiers, and permissions.
