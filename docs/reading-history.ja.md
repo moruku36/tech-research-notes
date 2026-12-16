@@ -7,6 +7,7 @@
 
 ## 2026-12-17
 
+- [PlanetScaleのGoとRust比較で何が測られているか](../surveys/articles/2026-planetscale-go-vs-rust.ja.md)
 - [三井住友銀行「2026年の回顧と2027年の展望」から読むAI基盤と企業IT](../surveys/articles/2026-smbc-2027-technology-industry-outlook.ja.md)
 - [ドイツのGoogle Cloud DedicatedとThalesへの運用移管](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.ja.md)
 - [Microsoft Agent 365で第三者エージェントをどこまで把握・制御できるか](../surveys/security-governance/2026-microsoft-agent-365-connected-platforms.ja.md)
