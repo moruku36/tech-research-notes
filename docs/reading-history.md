@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-16
 
+- [Proof or Hack? Auditing what Lean’s verifier accepts](../surveys/agent-safety/2026-lean-proof-verifier-audit.md)
 - [GKE Granular NAT and namespace-level egress](../surveys/cloud-resilience/2026-google-gke-granular-nat.md)
 - [OpenAI’s NGINX experiment and patch prioritization](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.md)
 - [Deep Insight’s production harness and what AWS measured](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.md)

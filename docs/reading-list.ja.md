@@ -9,6 +9,7 @@
 
 ## 2026-12-16追加
 
+- [Proof or Hack? Lean検証器の受理をどう監査するか](../surveys/agent-safety/2026-lean-proof-verifier-audit.ja.md) — arXiv v1とLean公式リファレンス。矛盾する受理、転移検査の限界、独立した証明の確認。
 - [GKE Granular NATによる名前空間単位の送信元IP管理](../surveys/cloud-resilience/2026-google-gke-granular-nat.ja.md) — Google Cloudのプレビューと設定ガイド。送信元IPの割り当て、経路の前提、ノードプールの再作成。
 - [OpenAIのNGINX実験と修正優先度](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.ja.md) — OpenAIの実験報告とNGINXの勧告。実験で確認した範囲と修正の適用確認。
 - [AWS Deep Insightの本番向けハーネスと計測範囲](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.ja.md) — AWSの事例、サンプル、AgentCoreのクォータ。実行環境の分離、成果物の保存、1セッションの計測。

@@ -9,6 +9,7 @@
 
 ## Added 2026-12-16
 
+- [Proof or Hack? Auditing what Lean’s verifier accepts](../surveys/agent-safety/2026-lean-proof-verifier-audit.md) — arXiv v1 and Lean reference. Contradictory acceptances, transfer-test limits, and independent proof checks.
 - [GKE Granular NAT and namespace-level egress](../surveys/cloud-resilience/2026-google-gke-granular-nat.md) — Google Cloud preview and configuration guide. Source IP selection, routing prerequisites, and node-pool recreation.
 - [OpenAI’s NGINX experiment and patch prioritization](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.md) — OpenAI report and NGINX advisory. Scope of the lab comparison and how to verify coverage of a fix.
 - [Deep Insight’s production harness and what AWS measured](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.md) — AWS case, sample repo, and AgentCore quotas. Workload separation, durable artifacts, and one traced session.

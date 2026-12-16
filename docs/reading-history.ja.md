@@ -7,6 +7,7 @@
 
 ## 2026-12-16
 
+- [Proof or Hack? Lean検証器の受理をどう監査するか](../surveys/agent-safety/2026-lean-proof-verifier-audit.ja.md)
 - [GKE Granular NATによる名前空間単位の送信元IP管理](../surveys/cloud-resilience/2026-google-gke-granular-nat.ja.md)
 - [OpenAIのNGINX実験と修正優先度](../surveys/agent-safety/2026-openai-dynamic-weird-machine-defense.ja.md)
 - [AWS Deep Insightの本番向けハーネスと計測範囲](../surveys/llm-infrastructure/2026-aws-deep-insight-production-harness.ja.md)

@@ -6,6 +6,7 @@ AIエージェントが権限外の行動をとるか、実際のワークフロ
 
 ## 2026-12-16追加
 
+- [Proof or Hack? Lean検証器の受理をどう監査するか](2026-lean-proof-verifier-audit.ja.md) — arXiv v1とLean公式リファレンス。矛盾する受理、転移検査の限界、独立した証明の確認。
 - [OpenAIのNGINX実験と修正優先度](2026-openai-dynamic-weird-machine-defense.ja.md) — OpenAIの実験報告とNGINXの勧告。実験で確認した範囲と修正の適用確認。
 - [OpenAIが提案する、AI研究で人間の理解を保つための条件](2026-openai-preserving-human-understanding.ja.md) — OpenAIの論考とControl Roomの技術解説。研究責任者、停止機構、理解度の測り方。
 
