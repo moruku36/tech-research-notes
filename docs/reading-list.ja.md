@@ -9,6 +9,7 @@
 
 ## 2026-12-17追加
 
+- [サイバー防御向けGemini TitaniumとFairwind Beaconの提供条件](../surveys/security-governance/2026-google-gemini-titanium-fairwind-beacon.ja.md) — Googleの発表、Fairwindの審査要件、CodeMender資料、Gray Swanの公開比較。提供範囲、修正支援、SecOps評価。
 - [Claude Codeチームは共有アーティファクトをどう維持しているか](../surveys/coding-agents/2026-claude-code-team-artifacts.ja.md) — Anthropic社内事例と製品資料。資料の利用期限、データの閲覧権限、定期更新の条件。
 - [SpinelのAIによる開発運用とCRubyを使った検証](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.ja.md) — RubyWorld基調講演の記事とSpinelの公開リポジトリ。投稿件数、自動検査、保守担当者の判断範囲。
 

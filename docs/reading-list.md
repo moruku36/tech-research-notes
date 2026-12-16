@@ -9,6 +9,7 @@
 
 ## Added 2026-12-17
 
+- [Gemini Titanium and Fairwind Beacon access for cyber defense](../surveys/security-governance/2026-google-gemini-titanium-fairwind-beacon.md) — Google release, Fairwind criteria, CodeMender docs, and Gray Swan’s public comparison. Access, remediation evidence, and SecOps evaluation scope.
 - [How the Claude Code team maintains shared artifacts](../surveys/coding-agents/2026-claude-code-team-artifacts.md) — Anthropic team examples and product docs. When to retire a brief, who can see live data, and what a scheduled refresh requires.
 - [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md) — RubyWorld keynote reporting and Spinel’s public repository. Contribution volume, automated checks, and maintainer decisions.
 
