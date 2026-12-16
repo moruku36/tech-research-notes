@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-17
+
+- [Spinel’s AI-assisted maintenance and the CRuby test oracle](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.md)
+
 ## 2026-12-16
 
 - [Proof or Hack? Auditing what Lean’s verifier accepts](../surveys/agent-safety/2026-lean-proof-verifier-audit.md)

@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-17追加
+
+- [SpinelのAIによる開発運用とCRubyを使った検証](../surveys/coding-agents/2026-spinel-extreme-vibe-coding.ja.md) — RubyWorld基調講演の記事とSpinelの公開リポジトリ。投稿件数、自動検査、保守担当者の判断範囲。
+
 ## 2026-12-16追加
 
 - [Proof or Hack? Lean検証器の受理をどう監査するか](../surveys/agent-safety/2026-lean-proof-verifier-audit.ja.md) — arXiv v1とLean公式リファレンス。矛盾する受理、転移検査の限界、独立した証明の確認。
