@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-17
+
+- [Anthropic’s Rust SDK public beta and deployment checks](2026-anthropic-rust-sdk-beta.md) — Announcement, v0.1.0 source, and SDK docs. Crate transition, streaming failures, retries, and cloud routes.
+
 ## Added 2026-12-16
 
 - [Deep Insight’s production harness and what AWS measured](2026-aws-deep-insight-production-harness.md) — AWS case, sample repo, and AgentCore quotas. Workload separation, durable artifacts, and one traced session.
