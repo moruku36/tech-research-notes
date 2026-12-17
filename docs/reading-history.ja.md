@@ -7,6 +7,7 @@
 
 ## 2026-12-18
 
+- [ClaudeのQuick Write、音声での作業依頼、対面通訳](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.ja.md)
 - [Meta Muse Image 2・Video 2とVDPの証跡](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.ja.md)
 - [NVIDIA Auto-Ontologyで分析エージェントに業務定義を渡す](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.ja.md)
 - [Anthropic EFSの顧客向けベータとゼロデータ保持の範囲](../surveys/security-governance/2026-anthropic-efs-customer-zdr.ja.md)

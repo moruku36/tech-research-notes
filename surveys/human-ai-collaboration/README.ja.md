@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-18追加
+
+- [ClaudeのQuick Write、音声での作業依頼、対面通訳](2026-claude-quick-write-voice.ja.md) — Claudeの発表とヘルプ。端末・プラン条件、ウィンドウ内のテキスト、機能ごとの保存範囲。
+
 ## 2026-12-16追加
 
 - [Anthropic Economic Indexの月次公開と新しい基準系列](2026-anthropic-economic-index-december-monthly.ja.md) — 12月発表と公開データカード。抽出方法の変更、版管理、職種別のタスクのカバー率。

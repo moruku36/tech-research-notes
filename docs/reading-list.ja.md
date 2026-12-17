@@ -9,6 +9,7 @@
 
 ## 2026-12-18追加
 
+- [ClaudeのQuick Write、音声での作業依頼、対面通訳](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.ja.md) — Claudeの発表とヘルプ。端末・プラン条件、ウィンドウ内のテキスト、機能ごとの保存範囲。
 - [Meta Muse Image 2・Video 2とVDPの証跡](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.ja.md) — Metaの発表、API資料、報告ガイド。生成した説明素材、実測の証跡、保持条件。
 - [NVIDIA Auto-Ontologyで分析エージェントに業務定義を渡す](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.ja.md) — NVIDIAの実装・評価ツール、Apache Ossie、公開順位表。業務定義、SQL検証、評価条件。
 - [Anthropic EFSの顧客向けベータとゼロデータ保持の範囲](../surveys/security-governance/2026-anthropic-efs-customer-zdr.ja.md) — 発表、提供事業者向けガイド、ストレージ資料。適格条件、データの保管主体、対象API。
