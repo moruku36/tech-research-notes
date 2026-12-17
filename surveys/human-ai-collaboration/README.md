@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-18
+
+- [Claude Quick Write, voice tasks, and live translation](2026-claude-quick-write-voice.md) — Claude release and help docs. Desktop and plan requirements, window text, and retention by feature.
+
 ## Added 2026-12-16
 
 - [Anthropic Economic Index: the new monthly baseline](2026-anthropic-economic-index-december-monthly.md) — December release and public data card. Sampling changes, versioned history, and occupation coverage.

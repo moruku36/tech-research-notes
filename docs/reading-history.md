@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-18
 
+- [Claude Quick Write, voice tasks, and live translation](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.md)
 - [Meta’s Muse Image 2 and Muse Video 2 in vulnerability disclosure reporting](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.md)
 - [NVIDIA Auto-Ontology for analytics agents](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.md)
 - [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](../surveys/security-governance/2026-anthropic-efs-customer-zdr.md)
