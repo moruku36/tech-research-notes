@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-18
+
+- [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](../surveys/security-governance/2026-anthropic-efs-customer-zdr.md) — Claude launch, vendor guide and storage docs. Eligibility, who holds the data, and which API traffic is covered.
+- [DeepSeek Flash 1214 on Requesty’s private Go benchmark](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.md) — Requesty’s report and methodology, plus DeepSeek’s release. Paired tasks, possible answer exposure, and cache-dependent cost.
+
 ## Added 2026-12-17
 
 - [Anthropic’s Rust SDK public beta and deployment checks](../surveys/llm-infrastructure/2026-anthropic-rust-sdk-beta.md) — Announcement, v0.1.0 source, and SDK docs. Crate transition, streaming failures, retries, and cloud routes.

@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-18
+
+- [Anthropic EFSの顧客向けベータとゼロデータ保持の範囲](../surveys/security-governance/2026-anthropic-efs-customer-zdr.ja.md)
+- [Requestyの非公開GoベンチマークでDeepSeek Flash 1214が示した結果](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.ja.md)
+
 ## 2026-12-17
 
 - [Anthropic公式Rust SDKの公開ベータと導入時の確認点](../surveys/llm-infrastructure/2026-anthropic-rust-sdk-beta.ja.md)

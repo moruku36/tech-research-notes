@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-18
+
+- [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](2026-anthropic-efs-customer-zdr.md) — Claude launch, vendor guide and storage docs. Eligibility, who holds the data, and which API traffic is covered.
+
 ## Added 2026-12-17
 
 - [Japan’s DS-930 guidebook for AI-assisted government software development](2026-digital-agency-ds930-ai-development.md) — Digital Agency v1.0, DS-920, and the Gennai standard. Contractor conditions, independent verification, and evidence of outcomes.

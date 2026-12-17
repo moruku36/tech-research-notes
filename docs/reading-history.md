@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-18
+
+- [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](../surveys/security-governance/2026-anthropic-efs-customer-zdr.md)
+- [DeepSeek Flash 1214 on Requesty’s private Go benchmark](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.md)
+
 ## 2026-12-17
 
 - [Anthropic’s Rust SDK public beta and deployment checks](../surveys/llm-infrastructure/2026-anthropic-rust-sdk-beta.md)
