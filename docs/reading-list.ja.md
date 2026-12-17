@@ -9,6 +9,7 @@
 
 ## 2026-12-17追加
 
+- [デジタル庁DS-930「AI駆動開発実践ガイドブック」の適用範囲と確認項目](../surveys/security-governance/2026-digital-agency-ds930-ai-development.ja.md) — 初版、DS-920、源内基準。委託条件、独立した検証、導入効果を測る指標。
 - [Linuxのプログラム読み込み高速化で何が測られたか](../surveys/articles/2026-linux-program-loading.ja.md) — arXivプレプリントv1。動的リンク、ページ初回アクセス、ウォームキャッシュでの評価、ELF互換性。
 - [ARTEXの悪用報告で確認できたことと防御側の検証](../surveys/security-governance/2026-artex-defensive-observations.ja.md) — CERT-EU、FBI、Microsoft、Mandiant。事案の根拠、公開資産、IDのログ、封じ込め。
 - [PlanetScaleのGoとRust比較で何が測られているか](../surveys/articles/2026-planetscale-go-vs-rust.ja.md) — PlanetScale、Laravel、移行報告、言語の公式資料。負荷条件、ビルド、GC、並行処理。

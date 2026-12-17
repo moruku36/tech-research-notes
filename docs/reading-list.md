@@ -9,6 +9,7 @@
 
 ## Added 2026-12-17
 
+- [Japan’s DS-930 guidebook for AI-assisted government software development](../surveys/security-governance/2026-digital-agency-ds930-ai-development.md) — Digital Agency v1.0, DS-920, and the Gennai standard. Contractor conditions, independent verification, and evidence of outcomes.
 - [Faster Program Loading on Linux and the scope of its startup benchmark](../surveys/articles/2026-linux-program-loading.md) — arXiv preprint v1. Dynamic linking, first access to pages, warm-cache benchmarks, and ELF compatibility.
 - [ARTEX in reported incidents and what defenders can verify](../surveys/security-governance/2026-artex-defensive-observations.md) — CERT-EU, FBI, Microsoft, and Mandiant. Incident evidence, exposed assets, identity logs, and containment.
 - [PlanetScale’s Go and Rust comparison and what the benchmarks measure](../surveys/articles/2026-planetscale-go-vs-rust.md) — PlanetScale, Laravel, migration reports, and language docs. Workload conditions, builds, garbage collection, and concurrency.
