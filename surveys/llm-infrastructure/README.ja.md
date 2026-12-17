@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-18追加
+
+- [NVIDIA Auto-Ontologyで分析エージェントに業務定義を渡す](2026-nvidia-auto-ontology.ja.md) — NVIDIAの実装・評価ツール、Apache Ossie、公開順位表。業務定義、SQL検証、評価条件。
+
 ## 2026-12-17追加
 
 - [Anthropic公式Rust SDKの公開ベータと導入時の確認点](2026-anthropic-rust-sdk-beta.ja.md) — 公開告知、v0.1.0ソース、公式資料。crateの移管、ストリーミングの失敗、再試行、クラウド接続経路。

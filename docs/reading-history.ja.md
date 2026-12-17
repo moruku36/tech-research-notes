@@ -7,6 +7,8 @@
 
 ## 2026-12-18
 
+- [Meta Muse Image 2・Video 2とVDPの証跡](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.ja.md)
+- [NVIDIA Auto-Ontologyで分析エージェントに業務定義を渡す](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.ja.md)
 - [Anthropic EFSの顧客向けベータとゼロデータ保持の範囲](../surveys/security-governance/2026-anthropic-efs-customer-zdr.ja.md)
 - [Requestyの非公開GoベンチマークでDeepSeek Flash 1214が示した結果](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.ja.md)
 

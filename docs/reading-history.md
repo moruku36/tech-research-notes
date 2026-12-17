@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-18
 
+- [Meta’s Muse Image 2 and Muse Video 2 in vulnerability disclosure reporting](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.md)
+- [NVIDIA Auto-Ontology for analytics agents](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.md)
 - [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](../surveys/security-governance/2026-anthropic-efs-customer-zdr.md)
 - [DeepSeek Flash 1214 on Requesty’s private Go benchmark](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.md)
 

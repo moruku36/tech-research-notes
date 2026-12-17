@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-18
+
+- [NVIDIA Auto-Ontology for analytics agents](2026-nvidia-auto-ontology.md) — NVIDIA implementation and evaluator, Apache Ossie, and public leaderboards. Business definitions, SQL verification, and benchmark settings.
+
 ## Added 2026-12-17
 
 - [Anthropic’s Rust SDK public beta and deployment checks](2026-anthropic-rust-sdk-beta.md) — Announcement, v0.1.0 source, and SDK docs. Crate transition, streaming failures, retries, and cloud routes.
