@@ -2,11 +2,12 @@
 
 # Events, technical articles, and work/labor research
 
-Vendor reports, conference recaps and company articles appear alongside a work/labor academic paper. The paper is labeled and counted separately from articles.
+This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
 ## Added 2026-12-17
 
+- [Faster Program Loading on Linux and the scope of its startup benchmark](2026-linux-program-loading.md) — arXiv preprint v1. Dynamic linking, first access to pages, warm-cache benchmarks, and ELF compatibility.
 - [PlanetScale’s Go and Rust comparison and what the benchmarks measure](2026-planetscale-go-vs-rust.md) — PlanetScale, Laravel, migration reports, and language docs. Workload conditions, builds, garbage collection, and concurrency.
 - [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](2026-smbc-2027-technology-industry-outlook.md) — SMBC report and underlying sources. Chip forecast editions, data center power, software lifecycle, and security reporting.
 
