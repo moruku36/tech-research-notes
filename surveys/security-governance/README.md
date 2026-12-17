@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-17
 
+- [Japan’s DS-930 guidebook for AI-assisted government software development](2026-digital-agency-ds930-ai-development.md) — Digital Agency v1.0, DS-920, and the Gennai standard. Contractor conditions, independent verification, and evidence of outcomes.
 - [ARTEX in reported incidents and what defenders can verify](2026-artex-defensive-observations.md) — CERT-EU, FBI, Microsoft, and Mandiant. Incident evidence, exposed assets, identity logs, and containment.
 - [Google Cloud Dedicated in Germany and the Thales handover](2026-google-cloud-dedicated-germany-handover.md) — Google and Thales announcements, Reuters, BSI, and the reference demo. Early access, operating control and audit scope.
 - [Microsoft Agent 365 visibility and controls for third-party agents](2026-microsoft-agent-365-connected-platforms.md) — Microsoft announcement and Learn. Connector coverage, agent identifiers, telemetry and runtime enforcement.
