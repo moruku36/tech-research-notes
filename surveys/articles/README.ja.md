@@ -7,6 +7,7 @@
 
 ## 2026-12-17追加
 
+- [ビル・ゲイツの2026年末推薦図書](2026-gates-notes-holiday-books.ja.md) — Gates Notesと出版社情報。推薦5冊とComputer History MuseumのNeXT関連資料。
 - [Linuxのプログラム読み込み高速化で何が測られたか](2026-linux-program-loading.ja.md) — arXivプレプリントv1。動的リンク、ページ初回アクセス、ウォームキャッシュでの評価、ELF互換性。
 - [PlanetScaleのGoとRust比較で何が測られているか](2026-planetscale-go-vs-rust.ja.md) — PlanetScale、Laravel、移行報告、言語の公式資料。負荷条件、ビルド、GC、並行処理。
 - [三井住友銀行「2026年の回顧と2027年の展望」から読むAI基盤と企業IT](2026-smbc-2027-technology-industry-outlook.ja.md) — SMBCの業界レポートと元資料。半導体予測の版、受電条件、保守期限、事故報告の集計範囲。

@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-17
 
+- [Bill Gates’s 2026 year-end reading list](2026-gates-notes-holiday-books.md) — Gates Notes and publisher records. Five recommendations and Computer History Museum material on NeXT.
 - [Faster Program Loading on Linux and the scope of its startup benchmark](2026-linux-program-loading.md) — arXiv preprint v1. Dynamic linking, first access to pages, warm-cache benchmarks, and ELF compatibility.
 - [PlanetScale’s Go and Rust comparison and what the benchmarks measure](2026-planetscale-go-vs-rust.md) — PlanetScale, Laravel, migration reports, and language docs. Workload conditions, builds, garbage collection, and concurrency.
 - [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](2026-smbc-2027-technology-industry-outlook.md) — SMBC report and underlying sources. Chip forecast editions, data center power, software lifecycle, and security reporting.

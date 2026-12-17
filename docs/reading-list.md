@@ -9,6 +9,7 @@
 
 ## Added 2026-12-17
 
+- [Bill Gates’s 2026 year-end reading list](../surveys/articles/2026-gates-notes-holiday-books.md) — Gates Notes and publisher records. Five recommendations and Computer History Museum material on NeXT.
 - [Japan’s DS-930 guidebook for AI-assisted government software development](../surveys/security-governance/2026-digital-agency-ds930-ai-development.md) — Digital Agency v1.0, DS-920, and the Gennai standard. Contractor conditions, independent verification, and evidence of outcomes.
 - [Faster Program Loading on Linux and the scope of its startup benchmark](../surveys/articles/2026-linux-program-loading.md) — arXiv preprint v1. Dynamic linking, first access to pages, warm-cache benchmarks, and ELF compatibility.
 - [ARTEX in reported incidents and what defenders can verify](../surveys/security-governance/2026-artex-defensive-observations.md) — CERT-EU, FBI, Microsoft, and Mandiant. Incident evidence, exposed assets, identity logs, and containment.
