@@ -7,6 +7,7 @@
 
 ## 2026-12-17
 
+- [ビル・ゲイツの2026年末推薦図書](../surveys/articles/2026-gates-notes-holiday-books.ja.md)
 - [デジタル庁DS-930「AI駆動開発実践ガイドブック」の適用範囲と確認項目](../surveys/security-governance/2026-digital-agency-ds930-ai-development.ja.md)
 - [Linuxのプログラム読み込み高速化で何が測られたか](../surveys/articles/2026-linux-program-loading.ja.md)
 - [ARTEXの悪用報告で確認できたことと防御側の検証](../surveys/security-governance/2026-artex-defensive-observations.ja.md)
