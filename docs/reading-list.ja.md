@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-18追加
+
+- [Anthropic EFSの顧客向けベータとゼロデータ保持の範囲](../surveys/security-governance/2026-anthropic-efs-customer-zdr.ja.md) — 発表、提供事業者向けガイド、ストレージ資料。適格条件、データの保管主体、対象API。
+- [Requestyの非公開GoベンチマークでDeepSeek Flash 1214が示した結果](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.ja.md) — Requestyの計測と方法、DeepSeekの公式発表。課題ごとの比較、解答参照の疑い、キャッシュ込みの費用。
+
 ## 2026-12-17追加
 
 - [Anthropic公式Rust SDKの公開ベータと導入時の確認点](../surveys/llm-infrastructure/2026-anthropic-rust-sdk-beta.ja.md) — 公開告知、v0.1.0ソース、公式資料。crateの移管、ストリーミングの失敗、再試行、クラウド接続経路。

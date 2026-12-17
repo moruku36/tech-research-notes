@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-18追加
+
+- [Requestyの非公開GoベンチマークでDeepSeek Flash 1214が示した結果](2026-requesty-deepseek-flash-1214-benchmark.ja.md) — Requestyの計測と方法、DeepSeekの公式発表。課題ごとの比較、解答参照の疑い、キャッシュ込みの費用。
+
 ## 2026-12-17追加
 
 - [Claude Codeチームは共有アーティファクトをどう維持しているか](2026-claude-code-team-artifacts.ja.md) — Anthropic社内事例と製品資料。資料の利用期限、データの閲覧権限、定期更新の条件。
