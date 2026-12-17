@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-17
 
+- [ARTEX in reported incidents and what defenders can verify](../surveys/security-governance/2026-artex-defensive-observations.md)
 - [PlanetScale’s Go and Rust comparison and what the benchmarks measure](../surveys/articles/2026-planetscale-go-vs-rust.md)
 - [SMBC’s 2027 industry outlook for AI infrastructure and enterprise IT](../surveys/articles/2026-smbc-2027-technology-industry-outlook.md)
 - [Google Cloud Dedicated in Germany and the Thales handover](../surveys/security-governance/2026-google-cloud-dedicated-germany-handover.md)
