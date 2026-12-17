@@ -4,6 +4,10 @@
 
 Papers and research articles on structured 3D generation, controllable editing, datasets, and evaluation.
 
+## Added 2026-12-18
+
+- [Meta’s Muse Image 2 and Muse Video 2 in vulnerability disclosure reporting](2026-meta-muse-image-video-2-vdp.md) — Meta release and API docs, plus reporting policies. Synthetic illustrations, actual captures, and retention.
+
 ## Added 2026-12-13
 
 - [Metric similarity analysis for neural representations](2026-metric-similarity-neural-representations.md) — arXiv v2. Pullback and Fisher–Rao metrics, controlled network comparisons, and the scope of the SDXL example.

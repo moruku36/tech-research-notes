@@ -9,6 +9,8 @@
 
 ## Added 2026-12-18
 
+- [Meta’s Muse Image 2 and Muse Video 2 in vulnerability disclosure reporting](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.md) — Meta release and API docs, plus reporting policies. Synthetic illustrations, actual captures, and retention.
+- [NVIDIA Auto-Ontology for analytics agents](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.md) — NVIDIA implementation and evaluator, Apache Ossie, and public leaderboards. Business definitions, SQL verification, and benchmark settings.
 - [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](../surveys/security-governance/2026-anthropic-efs-customer-zdr.md) — Claude launch, vendor guide and storage docs. Eligibility, who holds the data, and which API traffic is covered.
 - [DeepSeek Flash 1214 on Requesty’s private Go benchmark](../surveys/coding-agents/2026-requesty-deepseek-flash-1214-benchmark.md) — Requesty’s report and methodology, plus DeepSeek’s release. Paired tasks, possible answer exposure, and cache-dependent cost.
 

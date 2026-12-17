@@ -4,6 +4,10 @@
 
 構造化された3D環境の生成、制御可能な編集、データと評価を扱う論文・研究記事。
 
+## 2026-12-18追加
+
+- [Meta Muse Image 2・Video 2とVDPの証跡](2026-meta-muse-image-video-2-vdp.ja.md) — Metaの発表、API資料、報告ガイド。生成した説明素材、実測の証跡、保持条件。
+
 ## 2026-12-13追加
 
 - [MSAで比べるニューラル表現の内在的な幾何](2026-metric-similarity-neural-representations.ja.md) — arXiv v2。引き戻し計量とFisher–Rao計量、条件を制御したモデル比較、SDXLの実験範囲。
