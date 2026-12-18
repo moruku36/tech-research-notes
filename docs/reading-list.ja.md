@@ -9,6 +9,7 @@
 
 ## 2026-12-18追加
 
+- [Stripe Atlasの10年調査で見るAIとスタートアップ](../surveys/articles/2026-stripe-atlas-ten-year-census.ja.md) — 創業者調査、2021年版、公開統計。初製品のエンジニア関与、採用計画、AI運営費。
 - [竹下昌志のAI研究ワークフロー 2026年版](../surveys/human-ai-collaboration/2026-takeshita-ai-research-workflow.ja.md) — 研究者の実践記録、前年の記事、ACLの引用調査。文献確認、執筆、ツール導入の負担。
 - [Sakana Sawaraの開発計画と「開発費100分の1」の根拠](../surveys/articles/2026-sakana-sawara-rsi-interview.ja.md) — TBSの対談、Sakana AIのロードマップ、研究結果。春のウェイト公開、費用試算の前提、RSIの実証範囲。
 - [ClaudeのQuick Write、音声での作業依頼、対面通訳](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.ja.md) — Claudeの発表とヘルプ。端末・プラン条件、ウィンドウ内のテキスト、機能ごとの保存範囲。
