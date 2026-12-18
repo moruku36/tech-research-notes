@@ -6,6 +6,7 @@ What people expect from AI co-workers, how tools treat waiting time and attentio
 
 ## Added 2026-12-18
 
+- [How Masashi Takeshita uses AI for research in 2026](2026-takeshita-ai-research-workflow.md) — Researcher’s account, prior-year post, and ACL citation study. Literature checks, drafting, and the burden of adopting tools.
 - [Claude Quick Write, voice tasks, and live translation](2026-claude-quick-write-voice.md) — Claude release and help docs. Desktop and plan requirements, window text, and retention by feature.
 
 ## Added 2026-12-16
