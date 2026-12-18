@@ -7,6 +7,14 @@
 
 
 
+## 2026-12-19追加
+
+- [Linux Foundationの2026年12月ニュースレター](../surveys/articles/2026-linux-foundation-december-newsletter.ja.md) — プロジェクト発表、AAIFの活動、OSS費用削減額の集計条件。
+- [OpenAIが測ったAI研究の人間による監督](../surveys/agent-safety/2026-openai-human-oversight-ai-research.ja.md) — 社内Codexログ、理解度テスト、聞き取り。報告率、回答を試みた設問、因果推定の限界。
+- [Anthropicが挙げる防御側の中長期セキュリティ施策7件](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.ja.md) — 防御施策、公開ダッシュボード、NISTのインシデント指針。観測範囲、修正の段階、復旧。
+- [Gemini Heliumの提供条件と費用対効果](../surveys/llm-infrastructure/2026-google-gemini-helium.ja.md) — Googleの発表、APIガイド、価格表、外部評価。思考レベル、キャッシュ、処理費用、提供範囲。
+- [Lean 4入門と認可ロジックの検証](../surveys/coding-agents/2026-karamage-lean-guide-authorization.ja.md) — Zenn書籍とLean公式資料。拒否優先、仕様の不足、証明が保証する範囲。
+
 ## 2026-12-18追加
 
 - [Stripe Atlasの10年調査で見るAIとスタートアップ](../surveys/articles/2026-stripe-atlas-ten-year-census.ja.md) — 創業者調査、2021年版、公開統計。初製品のエンジニア関与、採用計画、AI運営費。

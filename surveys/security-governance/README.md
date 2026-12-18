@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-19
+
+- [Anthropic’s seven longer-term projects for cyber defenders](2026-anthropic-seven-defensive-security-projects.md) — Defensive program, disclosure dashboard, and NIST incident guidance. Coverage, patch stages, and recovery.
+
 ## Added 2026-12-18
 
 - [Anthropic’s customer-facing Enterprise Frontier Safeguards beta](2026-anthropic-efs-customer-zdr.md) — Claude launch, vendor guide and storage docs. Eligibility, who holds the data, and which API traffic is covered.

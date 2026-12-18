@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-19
+
+- [OpenAI’s measurements of human oversight in agent-mediated research](2026-openai-human-oversight-ai-research.md) — Internal Codex logs, comprehension quizzes, and interviews. Disclosure, attempted answers, and limits on causal inference.
+
 ## Added 2026-12-16
 
 - [Proof or Hack? Auditing what Lean’s verifier accepts](2026-lean-proof-verifier-audit.md) — arXiv v1 and Lean reference. Contradictory acceptances, transfer-test limits, and independent proof checks.

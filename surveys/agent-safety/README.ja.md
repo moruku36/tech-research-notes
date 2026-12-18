@@ -4,6 +4,10 @@
 
 AIエージェントが権限外の行動をとるか、実際のワークフローがどう攻撃されうるか。
 
+## 2026-12-19追加
+
+- [OpenAIが測ったAI研究の人間による監督](2026-openai-human-oversight-ai-research.ja.md) — 社内Codexログ、理解度テスト、聞き取り。報告率、回答を試みた設問、因果推定の限界。
+
 ## 2026-12-16追加
 
 - [Proof or Hack? Lean検証器の受理をどう監査するか](2026-lean-proof-verifier-audit.ja.md) — arXiv v1とLean公式リファレンス。矛盾する受理、転移検査の限界、独立した証明の確認。

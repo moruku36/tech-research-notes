@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-19
+
+- [Linux Foundation’s December 2026 newsletter](2026-linux-foundation-december-newsletter.md) — Project announcements, AAIF activity, and the denominators behind OSS cost estimates.
+
 ## Added 2026-12-18
 
 - [Stripe Atlas’s 10-year survey of AI and startups](2026-stripe-atlas-ten-year-census.md) — Founder survey, 2021 comparison, and public data checks. First-product engineering, hiring plans, and AI operating spend.

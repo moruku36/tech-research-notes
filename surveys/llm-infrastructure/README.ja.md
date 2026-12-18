@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-19追加
+
+- [Gemini Heliumの提供条件と費用対効果](2026-google-gemini-helium.ja.md) — Googleの発表、APIガイド、価格表、外部評価。思考レベル、キャッシュ、処理費用、提供範囲。
+
 ## 2026-12-18追加
 
 - [NVIDIA Auto-Ontologyで分析エージェントに業務定義を渡す](2026-nvidia-auto-ontology.ja.md) — NVIDIAの実装・評価ツール、Apache Ossie、公開順位表。業務定義、SQL検証、評価条件。

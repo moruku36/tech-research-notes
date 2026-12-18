@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-19
+
+- [Gemini Helium’s launch, runtime settings, and cost evidence](2026-google-gemini-helium.md) — Google’s launch, API guide, pricing, and external benchmarks. Thinking levels, cache, workload costs, and rollout limits.
+
 ## Added 2026-12-18
 
 - [NVIDIA Auto-Ontology for analytics agents](2026-nvidia-auto-ontology.md) — NVIDIA implementation and evaluator, Apache Ossie, and public leaderboards. Business definitions, SQL verification, and benchmark settings.

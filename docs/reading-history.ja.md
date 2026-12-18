@@ -5,6 +5,14 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-19
+
+- [Linux Foundationの2026年12月ニュースレター](../surveys/articles/2026-linux-foundation-december-newsletter.ja.md)
+- [OpenAIが測ったAI研究の人間による監督](../surveys/agent-safety/2026-openai-human-oversight-ai-research.ja.md)
+- [Anthropicが挙げる防御側の中長期セキュリティ施策7件](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.ja.md)
+- [Gemini Heliumの提供条件と費用対効果](../surveys/llm-infrastructure/2026-google-gemini-helium.ja.md)
+- [Lean 4入門と認可ロジックの検証](../surveys/coding-agents/2026-karamage-lean-guide-authorization.ja.md)
+
 ## 2026-12-18
 
 - [Stripe Atlasの10年調査で見るAIとスタートアップ](../surveys/articles/2026-stripe-atlas-ten-year-census.ja.md)

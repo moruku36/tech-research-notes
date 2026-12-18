@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-19
+
+- [A Lean 4 introduction for checking authorization logic](2026-karamage-lean-guide-authorization.md) — Zenn book and Lean reference. Denial precedence, incomplete specifications, and the scope of proof checks.
+
 ## Added 2026-12-18
 
 - [DeepSeek Flash 1214 on Requesty’s private Go benchmark](2026-requesty-deepseek-flash-1214-benchmark.md) — Requesty’s report and methodology, plus DeepSeek’s release. Paired tasks, possible answer exposure, and cache-dependent cost.
