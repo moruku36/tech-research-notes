@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-19
+
+- [GPT-Live-1.2 and the limits of full-duplex video](2026-openai-gpt-live-1-2.md) — ChatGPT availability, Live API charges, and benchmark and visual reliability limits.
+
 ## Added 2026-12-18
 
 - [How Masashi Takeshita uses AI for research in 2026](2026-takeshita-ai-research-workflow.md) — Researcher’s account, prior-year post, and ACL citation study. Literature checks, drafting, and the burden of adopting tools.

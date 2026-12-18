@@ -7,6 +7,8 @@
 
 ## 2026-12-19
 
+- [GPT-Live-1.2の全二重ビデオと利用上の限界](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.ja.md)
+- [PEK2026のキーノート振り返りとエージェント型開発基盤](../surveys/articles/2026-pek2026-kaspar-keynote-recap.ja.md)
 - [Linux Foundationの2026年12月ニュースレター](../surveys/articles/2026-linux-foundation-december-newsletter.ja.md)
 - [OpenAIが測ったAI研究の人間による監督](../surveys/agent-safety/2026-openai-human-oversight-ai-research.ja.md)
 - [Anthropicが挙げる防御側の中長期セキュリティ施策7件](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.ja.md)

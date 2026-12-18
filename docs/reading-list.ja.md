@@ -9,6 +9,8 @@
 
 ## 2026-12-19追加
 
+- [GPT-Live-1.2の全二重ビデオと利用上の限界](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.ja.md) — OpenAIの発表、音声のヘルプ、API文書とシステムカード。共有条件、セッション料金、評価の範囲。
+- [PEK2026のキーノート振り返りとエージェント型開発基盤](../surveys/articles/2026-pek2026-kaspar-keynote-recap.ja.md) — YouTubeの公開情報、講演本編のスライド、調査と会場実験で示された範囲。
 - [Linux Foundationの2026年12月ニュースレター](../surveys/articles/2026-linux-foundation-december-newsletter.ja.md) — プロジェクト発表、AAIFの活動、OSS費用削減額の集計条件。
 - [OpenAIが測ったAI研究の人間による監督](../surveys/agent-safety/2026-openai-human-oversight-ai-research.ja.md) — 社内Codexログ、理解度テスト、聞き取り。報告率、回答を試みた設問、因果推定の限界。
 - [Anthropicが挙げる防御側の中長期セキュリティ施策7件](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.ja.md) — 防御施策、公開ダッシュボード、NISTのインシデント指針。観測範囲、修正の段階、復旧。

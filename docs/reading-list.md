@@ -9,6 +9,8 @@
 
 ## Added 2026-12-19
 
+- [GPT-Live-1.2 and the limits of full-duplex video](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.md) — OpenAI release, Voice help, API docs and system card. Sharing eligibility, session charges, and benchmark scope.
+- [PEK2026 keynote retrospective and agentic development platforms](../surveys/articles/2026-pek2026-kaspar-keynote-recap.md) — YouTube metadata, original keynote slides, and evidence from a survey and conference trial.
 - [Linux Foundation’s December 2026 newsletter](../surveys/articles/2026-linux-foundation-december-newsletter.md) — Project announcements, AAIF activity, and the denominators behind OSS cost estimates.
 - [OpenAI’s measurements of human oversight in agent-mediated research](../surveys/agent-safety/2026-openai-human-oversight-ai-research.md) — Internal Codex logs, comprehension quizzes, and interviews. Disclosure, attempted answers, and limits on causal inference.
 - [Anthropic’s seven longer-term projects for cyber defenders](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.md) — Defensive program, disclosure dashboard, and NIST incident guidance. Coverage, patch stages, and recovery.
