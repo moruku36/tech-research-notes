@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-19
 
+- [PEK2026 keynote retrospective and agentic development platforms](2026-pek2026-kaspar-keynote-recap.md) — Retrospective metadata, original keynote slides, and the scope of the throughput survey and conference trial.
 - [Linux Foundation’s December 2026 newsletter](2026-linux-foundation-december-newsletter.md) — Project announcements, AAIF activity, and the denominators behind OSS cost estimates.
 
 ## Added 2026-12-18

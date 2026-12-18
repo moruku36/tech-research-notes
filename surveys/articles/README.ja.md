@@ -7,6 +7,7 @@
 
 ## 2026-12-19追加
 
+- [PEK2026のキーノート振り返りとエージェント型開発基盤](2026-pek2026-kaspar-keynote-recap.ja.md) — 振り返り配信の公開情報、講演本編の資料、処理量調査と会場実験の範囲。
 - [Linux Foundationの2026年12月ニュースレター](2026-linux-foundation-december-newsletter.ja.md) — プロジェクト発表、AAIFの活動、OSS費用削減額の集計条件。
 
 ## 2026-12-18追加
