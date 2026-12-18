@@ -5,6 +5,10 @@
 企業レポート、学会イベント記事、会社の調査記事、研究論文を収録する。学術論文とプレプリントは種別を明記する。
 
 
+## 2026-12-18追加
+
+- [Sakana Sawaraの開発計画と「開発費100分の1」の根拠](2026-sakana-sawara-rsi-interview.ja.md) — TBSの対談、Sakana AIのロードマップ、研究結果。春のウェイト公開、費用試算の前提、RSIの実証範囲。
+
 ## 2026-12-17追加
 
 - [ビル・ゲイツの2026年末推薦図書](2026-gates-notes-holiday-books.ja.md) — Gates Notesと出版社情報。推薦5冊とComputer History MuseumのNeXT関連資料。

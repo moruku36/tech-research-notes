@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-18
+
+- [Sakana Sawara and the 100-fold development cost claim](2026-sakana-sawara-rsi-interview.md) — TBS interview, Sakana AI roadmap, and research results. Spring weight release, development cost assumptions, and what RSI has shown.
+
 ## Added 2026-12-17
 
 - [Bill Gates’s 2026 year-end reading list](2026-gates-notes-holiday-books.md) — Gates Notes and publisher records. Five recommendations and Computer History Museum material on NeXT.

@@ -9,6 +9,7 @@
 
 ## 2026-12-18追加
 
+- [Sakana Sawaraの開発計画と「開発費100分の1」の根拠](../surveys/articles/2026-sakana-sawara-rsi-interview.ja.md) — TBSの対談、Sakana AIのロードマップ、研究結果。春のウェイト公開、費用試算の前提、RSIの実証範囲。
 - [ClaudeのQuick Write、音声での作業依頼、対面通訳](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.ja.md) — Claudeの発表とヘルプ。端末・プラン条件、ウィンドウ内のテキスト、機能ごとの保存範囲。
 - [Meta Muse Image 2・Video 2とVDPの証跡](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.ja.md) — Metaの発表、API資料、報告ガイド。生成した説明素材、実測の証跡、保持条件。
 - [NVIDIA Auto-Ontologyで分析エージェントに業務定義を渡す](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.ja.md) — NVIDIAの実装・評価ツール、Apache Ossie、公開順位表。業務定義、SQL検証、評価条件。
