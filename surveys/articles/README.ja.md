@@ -7,6 +7,7 @@
 
 ## 2026-12-18追加
 
+- [Stripe Atlasの10年調査で見るAIとスタートアップ](2026-stripe-atlas-ten-year-census.ja.md) — 創業者調査、2021年版、公開統計。初製品のエンジニア関与、採用計画、AI運営費。
 - [Sakana Sawaraの開発計画と「開発費100分の1」の根拠](2026-sakana-sawara-rsi-interview.ja.md) — TBSの対談、Sakana AIのロードマップ、研究結果。春のウェイト公開、費用試算の前提、RSIの実証範囲。
 
 ## 2026-12-17追加

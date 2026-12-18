@@ -7,6 +7,7 @@
 
 ## 2026-12-18
 
+- [Stripe Atlasの10年調査で見るAIとスタートアップ](../surveys/articles/2026-stripe-atlas-ten-year-census.ja.md)
 - [竹下昌志のAI研究ワークフロー 2026年版](../surveys/human-ai-collaboration/2026-takeshita-ai-research-workflow.ja.md)
 - [Sakana Sawaraの開発計画と「開発費100分の1」の根拠](../surveys/articles/2026-sakana-sawara-rsi-interview.ja.md)
 - [ClaudeのQuick Write、音声での作業依頼、対面通訳](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.ja.md)

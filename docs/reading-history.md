@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-18
 
+- [Stripe Atlas’s 10-year survey of AI and startups](../surveys/articles/2026-stripe-atlas-ten-year-census.md)
 - [How Masashi Takeshita uses AI for research in 2026](../surveys/human-ai-collaboration/2026-takeshita-ai-research-workflow.md)
 - [Sakana Sawara and the 100-fold development cost claim](../surveys/articles/2026-sakana-sawara-rsi-interview.md)
 - [Claude Quick Write, voice tasks, and live translation](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.md)
