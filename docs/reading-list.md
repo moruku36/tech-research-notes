@@ -9,6 +9,7 @@
 
 ## Added 2026-12-18
 
+- [Sakana Sawara and the 100-fold development cost claim](../surveys/articles/2026-sakana-sawara-rsi-interview.md) — TBS interview, Sakana AI roadmap, and research results. Spring weight release, development cost assumptions, and what RSI has shown.
 - [Claude Quick Write, voice tasks, and live translation](../surveys/human-ai-collaboration/2026-claude-quick-write-voice.md) — Claude release and help docs. Desktop and plan requirements, window text, and retention by feature.
 - [Meta’s Muse Image 2 and Muse Video 2 in vulnerability disclosure reporting](../surveys/generative-modeling/2026-meta-muse-image-video-2-vdp.md) — Meta release and API docs, plus reporting policies. Synthetic illustrations, actual captures, and retention.
 - [NVIDIA Auto-Ontology for analytics agents](../surveys/llm-infrastructure/2026-nvidia-auto-ontology.md) — NVIDIA implementation and evaluator, Apache Ossie, and public leaderboards. Business definitions, SQL verification, and benchmark settings.
