@@ -5,6 +5,10 @@
 企業レポート、学会イベント記事、会社の調査記事、研究論文を収録する。学術論文とプレプリントは種別を明記する。
 
 
+## 2026-12-19追加
+
+- [Linux Foundationの2026年12月ニュースレター](2026-linux-foundation-december-newsletter.ja.md) — プロジェクト発表、AAIFの活動、OSS費用削減額の集計条件。
+
 ## 2026-12-18追加
 
 - [Stripe Atlasの10年調査で見るAIとスタートアップ](2026-stripe-atlas-ten-year-census.ja.md) — 創業者調査、2021年版、公開統計。初製品のエンジニア関与、採用計画、AI運営費。

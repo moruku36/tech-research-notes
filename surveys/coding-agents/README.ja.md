@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-19追加
+
+- [Lean 4入門と認可ロジックの検証](2026-karamage-lean-guide-authorization.ja.md) — Zenn書籍とLean公式資料。拒否優先、仕様の不足、証明が保証する範囲。
+
 ## 2026-12-18追加
 
 - [Requestyの非公開GoベンチマークでDeepSeek Flash 1214が示した結果](2026-requesty-deepseek-flash-1214-benchmark.ja.md) — Requestyの計測と方法、DeepSeekの公式発表。課題ごとの比較、解答参照の疑い、キャッシュ込みの費用。

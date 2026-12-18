@@ -5,6 +5,14 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-19
+
+- [Linux Foundation’s December 2026 newsletter](../surveys/articles/2026-linux-foundation-december-newsletter.md)
+- [OpenAI’s measurements of human oversight in agent-mediated research](../surveys/agent-safety/2026-openai-human-oversight-ai-research.md)
+- [Anthropic’s seven longer-term projects for cyber defenders](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.md)
+- [Gemini Helium’s launch, runtime settings, and cost evidence](../surveys/llm-infrastructure/2026-google-gemini-helium.md)
+- [A Lean 4 introduction for checking authorization logic](../surveys/coding-agents/2026-karamage-lean-guide-authorization.md)
+
 ## 2026-12-18
 
 - [Stripe Atlas’s 10-year survey of AI and startups](../surveys/articles/2026-stripe-atlas-ten-year-census.md)

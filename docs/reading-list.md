@@ -7,6 +7,14 @@
 
 
 
+## Added 2026-12-19
+
+- [Linux Foundation’s December 2026 newsletter](../surveys/articles/2026-linux-foundation-december-newsletter.md) — Project announcements, AAIF activity, and the denominators behind OSS cost estimates.
+- [OpenAI’s measurements of human oversight in agent-mediated research](../surveys/agent-safety/2026-openai-human-oversight-ai-research.md) — Internal Codex logs, comprehension quizzes, and interviews. Disclosure, attempted answers, and limits on causal inference.
+- [Anthropic’s seven longer-term projects for cyber defenders](../surveys/security-governance/2026-anthropic-seven-defensive-security-projects.md) — Defensive program, disclosure dashboard, and NIST incident guidance. Coverage, patch stages, and recovery.
+- [Gemini Helium’s launch, runtime settings, and cost evidence](../surveys/llm-infrastructure/2026-google-gemini-helium.md) — Google’s launch, API guide, pricing, and external benchmarks. Thinking levels, cache, workload costs, and rollout limits.
+- [A Lean 4 introduction for checking authorization logic](../surveys/coding-agents/2026-karamage-lean-guide-authorization.md) — Zenn book and Lean reference. Denial precedence, incomplete specifications, and the scope of proof checks.
+
 ## Added 2026-12-18
 
 - [Stripe Atlas’s 10-year survey of AI and startups](../surveys/articles/2026-stripe-atlas-ten-year-census.md) — Founder survey, 2021 comparison, and public data checks. First-product engineering, hiring plans, and AI operating spend.

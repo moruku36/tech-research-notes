@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-19追加
+
+- [Anthropicが挙げる防御側の中長期セキュリティ施策7件](2026-anthropic-seven-defensive-security-projects.ja.md) — 防御施策、公開ダッシュボード、NISTのインシデント指針。観測範囲、修正の段階、復旧。
+
 ## 2026-12-18追加
 
 - [Anthropic EFSの顧客向けベータとゼロデータ保持の範囲](2026-anthropic-efs-customer-zdr.ja.md) — 発表、提供事業者向けガイド、ストレージ資料。適格条件、データの保管主体、対象API。
