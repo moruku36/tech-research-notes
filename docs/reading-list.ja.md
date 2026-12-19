@@ -9,6 +9,7 @@
 
 ## 2026-12-19追加
 
+- [Elad Gilの2027年予測とAIの理解・導入の遅れ](../surveys/articles/2026-elad-gil-ai-10x-2027.ja.md) — AIの普及予測を企業の利用統計、売上の年換算値、複数エージェントの研究事例と照合。
 - [Sakana CodeとClaude Codeを家計簿アプリの4課題で比べる](../surveys/coding-agents/2026-qiita-sakana-code-claude-code.ja.md) — Qiitaの24試行を再集計。推定費用と所要時間、隠しテストでは差が出なかった変更範囲と例外処理。
 - [G-genのWiz解説とSecurity Command Centerの移行](../surveys/security-governance/2026-g-gen-wiz-cnapp-scc-transition.ja.md) — G-genの記事、Google Cloudのティア仕様、Wiz資料。マルチクラウド移行、スキャン権限、実行時の観測範囲。
 - [GPT-Live-1.2の全二重ビデオと利用上の限界](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.ja.md) — OpenAIの発表、音声のヘルプ、API文書とシステムカード。共有条件、セッション料金、評価の範囲。

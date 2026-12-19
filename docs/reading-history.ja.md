@@ -7,6 +7,7 @@
 
 ## 2026-12-19
 
+- [Elad Gilの2027年予測とAIの理解・導入の遅れ](../surveys/articles/2026-elad-gil-ai-10x-2027.ja.md)
 - [Sakana CodeとClaude Codeを家計簿アプリの4課題で比べる](../surveys/coding-agents/2026-qiita-sakana-code-claude-code.ja.md)
 - [G-genのWiz解説とSecurity Command Centerの移行](../surveys/security-governance/2026-g-gen-wiz-cnapp-scc-transition.ja.md)
 - [GPT-Live-1.2の全二重ビデオと利用上の限界](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.ja.md)

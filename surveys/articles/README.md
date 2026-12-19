@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-19
 
+- [Elad Gil’s 2027 outlook and the gaps in AI understanding and deployment](2026-elad-gil-ai-10x-2027.md) — Adoption forecasts checked against enterprise usage, revenue run rate, and evidence from multi-agent research.
 - [PEK2026 keynote retrospective and agentic development platforms](2026-pek2026-kaspar-keynote-recap.md) — Retrospective metadata, original keynote slides, and the scope of the throughput survey and conference trial.
 - [Linux Foundation’s December 2026 newsletter](2026-linux-foundation-december-newsletter.md) — Project announcements, AAIF activity, and the denominators behind OSS cost estimates.
 
