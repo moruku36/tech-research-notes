@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-20追加
+
+- [Skydive・OpenSky・Freefallで見る画面操作の待ち時間](2026-skydive-opensky-freefall-latency.ja.md) — Zennの実装比較と公式測定。画面の先読み、完了判定と次の計画の並行処理、操作の保留。
+
 ## 2026-12-19追加
 
 - [GPT-Live-1.2の全二重ビデオと利用上の限界](2026-openai-gpt-live-1-2.ja.md) — ChatGPTでの提供条件、Live API料金、評価比較と映像認識の限界。
@@ -23,7 +27,7 @@ AIの同僚への期待、待ち時間・注意の扱い、AI利用による業�
 
 ## 2026-12-15追加
 
-- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSでの提供、操作とタスクの時間、停止の挙動。
+- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSとWindowsでの提供、操作とタスクの時間、停止の挙動。
 
 ## 2026-12-14追加
 

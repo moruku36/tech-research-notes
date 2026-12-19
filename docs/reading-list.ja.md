@@ -9,6 +9,8 @@
 
 ## 2026-12-20追加
 
+- [MITNC-1.0のAnthropic除外条項と第三者のツール利用](../surveys/security-governance/2026-the-shop-mitnc-license.ja.md) — The Shopの独自ライセンス。再配布条件、第三者の利用、EUのデータマイニング規定。
+- [Skydive・OpenSky・Freefallで見る画面操作の待ち時間](../surveys/human-ai-collaboration/2026-skydive-opensky-freefall-latency.ja.md) — Zennの実装比較と公式測定。画面の先読み、完了判定と次の計画の並行処理、操作の保留。
 - [JAWS-UG AI Builders Day 2026で見るエージェントの設計と運用](../surveys/articles/2026-jaws-ug-ai-builders-day.ja.md) — Qiita参加記と登壇資料5件。手順の改善権限、SaaS操作の承認、事前回答の費用とデモの評価範囲。
 
 ## 2026-12-19追加
@@ -75,7 +77,7 @@
 - [AWS re:Invent 2026──エージェント群の費用観測と制御](../surveys/llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.ja.md) — AWS総括と個別発表。予算による遮断、費用推計、隔離の適用範囲。
 - [MicrosoftのMCRA 12月版──AIとエージェントを含むセキュリティ設計](../surveys/security-governance/2026-microsoft-mcra-december.ja.md) — Microsoftの発表と変更一覧。優先施策、ゼロトラスト、人とエージェントの運用。
 - [DeepSeek V4.1 Flash 1214──API名を維持したモデル更新](../surveys/llm-infrastructure/2026-deepseek-flash-1214.ja.md) — DeepSeekの更新ログとモデルカード。API名、ベンチマークの条件、コンピューター操作。
-- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](../surveys/human-ai-collaboration/2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSでの提供、操作とタスクの時間、停止の挙動。
+- [OpenAI Skydive──操作の応答速度、タスク時間、利用者の制御](../surveys/human-ai-collaboration/2026-openai-skydive.ja.md) — OpenAIの発表とヘルプ。macOSとWindowsでの提供、操作とタスクの時間、停止の挙動。
 - [NVIDIAが提案する、モデルが進化しても残る投資先](../surveys/llm-infrastructure/2026-nvidia-specialized-model-investment.ja.md) — NVIDIA・Shopify・Glean。業務評価、特化モデルへの振り分け、推論提供費の比較。
 
 ## 2026-12-14追加
