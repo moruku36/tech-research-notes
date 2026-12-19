@@ -22,4 +22,6 @@ rindo_610さんが、2026年12月19日にAWS Japan麻布台オフィスで開か
 
 関連ノートは[AgentCoreで繰り返す失敗を調べる仕組み](../llm-infrastructure/2026-aws-agentcore-continuous-insights.ja.md)と[エージェント群の費用観測と制御](../llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.ja.md)。
 
+同じイベントの[登壇資料集を扱ったノート](2026-ai-builders-day-slide-collection.ja.md)では、別の6件から問い合わせの振り分け、記憶の訂正、評価、監査を取り上げた。
+
 [テーマ索引](README.ja.md)

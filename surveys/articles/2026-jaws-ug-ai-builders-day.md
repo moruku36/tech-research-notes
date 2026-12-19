@@ -22,4 +22,6 @@ Qiita author rindo_610 described nine sessions attended at the JAWS-UG event hel
 
 Related notes cover [AgentCore Continuous Insights](../llm-infrastructure/2026-aws-agentcore-continuous-insights.md) and [agent fleet costs](../llm-infrastructure/2026-aws-reinvent-agent-fleet-cost-controls.md).
 
+The [slide collection from the same event](2026-ai-builders-day-slide-collection.md) covers six additional talks on routing, memory correction, evaluation, and auditing.
+
 [Theme index](README.md)

@@ -7,6 +7,7 @@
 
 ## 2026-12-20追加
 
+- [AI Builders Day 2026登壇資料集から読むエージェントの判断と記憶の訂正](2026-ai-builders-day-slide-collection.ja.md) — くらっちさんのリンク集22件。既出5件を分け、振り分けの費用、記憶の訂正、評価と監査など6件を確認。
 - [JAWS-UG AI Builders Day 2026で見るエージェントの設計と運用](2026-jaws-ug-ai-builders-day.ja.md) — Qiita参加記と登壇資料5件。手順の改善権限、SaaS操作の承認、事前回答の費用とデモの評価範囲。
 
 ## 2026-12-19追加

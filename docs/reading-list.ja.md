@@ -9,6 +9,7 @@
 
 ## 2026-12-20追加
 
+- [AI Builders Day 2026登壇資料集から読むエージェントの判断と記憶の訂正](../surveys/articles/2026-ai-builders-day-slide-collection.ja.md) — くらっちさんのリンク集22件。既出5件を分け、振り分けの費用、記憶の訂正、評価と監査など6件を確認。
 - [LePallasによるTPUカーネルの実行安全性とJAXとの等価性の検証](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.ja.md) — arXiv v1。Lean 4による2種類の検証、判定保留、数値精度と単一チップでの保証範囲。
 - [AWS Patchyの変更承認とパッチ適用後の確認](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.ja.md) — AWSの構成例と公開コード。対象台数、承認の有効期限、健全性と再スキャン、復旧範囲。
 - [MITNC-1.0のAnthropic除外条項と第三者のツール利用](../surveys/security-governance/2026-the-shop-mitnc-license.ja.md) — The Shopの独自ライセンス。再配布条件、第三者の利用、EUのデータマイニング規定。
