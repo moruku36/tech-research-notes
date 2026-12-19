@@ -5,6 +5,10 @@
 AIコーディング支援・自動修復・自動レビューのベンチマークと企業での実証研究。
 
 
+## 2026-12-20追加
+
+- [LePallasによるTPUカーネルの実行安全性とJAXとの等価性の検証](2026-lepallas-tpu-kernel-verification.ja.md) — arXiv v1。Lean 4による2種類の検証、判定保留、数値精度と単一チップでの保証範囲。
+
 ## 2026-12-19追加
 
 - [Sakana CodeとClaude Codeを家計簿アプリの4課題で比べる](2026-qiita-sakana-code-claude-code.ja.md) — Qiitaの24試行を再集計。推定費用と所要時間、隠しテストでは差が出なかった変更範囲と例外処理。
