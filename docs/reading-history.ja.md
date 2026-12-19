@@ -7,6 +7,7 @@
 
 ## 2026-12-19
 
+- [TypeScript 7.1の新APIと移行時に確認する型検査・出力の変更](../surveys/articles/2026-microsoft-typescript-7-1.ja.md)
 - [AnthropicのAI研究向け安全策と次期Opusの事前学習研究制限](../surveys/security-governance/2026-anthropic-ai-research-safeguards.ja.md)
 - [Elad Gilの2027年予測とAIの理解・導入の遅れ](../surveys/articles/2026-elad-gil-ai-10x-2027.ja.md)
 - [Sakana CodeとClaude Codeを家計簿アプリの4課題で比べる](../surveys/coding-agents/2026-qiita-sakana-code-claude-code.ja.md)
