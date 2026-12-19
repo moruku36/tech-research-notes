@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-19
 
+- [Anthropic’s AI research safeguards and planned pretraining restrictions for the next Opus](2026-anthropic-ai-research-safeguards.md) — Announcement, API docs, evaluations, and risk report. Request blocking, model fallback, and changes during training.
 - [G-gen’s Wiz guide and the Security Command Center transition](2026-g-gen-wiz-cnapp-scc-transition.md) — SCC tier sunset, scanner permissions, runtime coverage, and pricing scope.
 - [Anthropic’s seven longer-term projects for cyber defenders](2026-anthropic-seven-defensive-security-projects.md) — Defensive program, disclosure dashboard, and NIST incident guidance. Coverage, patch stages, and recovery.
 
