@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-20
+
+- [LePallas checks TPU kernel execution safety and equivalence to JAX](2026-lepallas-tpu-kernel-verification.md) — arXiv v1. Two Lean 4 workflows, inconclusive cases, mixed precision, and single-chip assumptions.
+
 ## Added 2026-12-19
 
 - [Sakana Code and Claude Code on four household budget app tasks](2026-qiita-sakana-code-claude-code.md) — Recalculation of 24 Qiita runs. Estimated cost, elapsed time, and differences in edit scope and invalid input handling despite perfect scores.

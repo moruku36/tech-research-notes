@@ -1,0 +1,23 @@
+**English** | [日本語](2026-aws-patchy-agentcore-systems-manager.ja.md)
+
+# Change approval and post-patch verification in AWS Patchy
+
+## Overview
+
+AWS introduced Patchy on December 18, 2026 as a sample for planning EC2 patching across accounts. An agent on Amazon Bedrock AgentCore checks Inspector findings against maintenance windows, patch baselines, and deadlines. After an operator approves the plan in the console, Systems Manager Automation handles installation. In the walkthrough, four affected development instances had received the fix while the findings remained open pending an Inspector rescan. [AWS walkthrough](https://aws.amazon.com/jp/blogs/mt/agentic-patch-management-with-amazon-bedrock-agentcore-and-systems-manager/) · [Automation overview](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-automation.html)
+
+## Six practical points
+
+1. Compare affected instances with planned targets. Four of five development instances had findings. An environment plan covered all five and updated the specified packages wherever installed. Use instance IDs to narrow the scope. Review who may change the `PatchAutomation` and `Environment` tags that influence eligibility and rollout limits. [Test fleet](https://aws.amazon.com/jp/blogs/mt/agentic-patch-management-with-amazon-bedrock-agentcore-and-systems-manager/)
+2. Inspect what the maintenance window actually does. The daily window in the example had no installation task. Check baseline approval, any required reboot, and whether installation can finish before the deadline. [Operations guide](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/docs/operations.md#reviewing-and-approving-a-change)
+3. Separate approval from chat. The runtime records the plan and execution claim in S3. The UI records approval or cancellation. The runtime checks the 15-minute plan lifetime, 10-minute approval lifetime, session, plan hash, and operator role. A conditional write prevents a second claim. Requiring a different approver is optional. [Claim logic](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/agent/helper/plans.py#L139-L188) · [Approval chain](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/docs/security.md#the-approval-chain)
+4. Identify where approval is enforced. The sample runtime role itself can start dedicated runbooks. For production systems requiring independent authorization, separate the execution principal and protect audit records against administrative overwrites. [Threat model](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/docs/security.md#threat-model)
+5. Record completion, health, and finding closure separately. Promotion checks use execution outcomes, SSM connectivity, and CloudWatch alarms. Missing verification of a prior stage triggers a warning by default and blocks the plan with `REQUIRE_STAGED_ROLLOUT=true`. Check separately for pending reboots, rescans, and missing fixes. [Finding classification](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/agent/helper/verification.py#L86-L126) · [Staging controls](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/agent/helper/change_controls.py#L131-L168)
+6. Check recovery scope in advance. Commands already running may finish after cancellation. Rollback covers yum and dnf and can undo unrelated transactions started in the same interval. The sample excludes Windows from CVE plans and Ubuntu and Debian from severity plans. [Recovery](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/docs/operations.md#after-a-run) · [OS limitations](https://aws.amazon.com/jp/blogs/mt/agentic-patch-management-with-amazon-bedrock-agentcore-and-systems-manager/)
+
+## Sources and verification scope
+
+- On December 20, 2026 JST, we checked [Praveen Bhat and Justin Thomas’s article](https://aws.amazon.com/jp/blogs/mt/agentic-patch-management-with-amazon-bedrock-agentcore-and-systems-manager/), AWS documentation, and the relevant operations guide, security notes, and code in the [sample](https://github.com/aws-samples/sample-agentic-patch-management/blob/c0102c65013a011f59bf7154ff45e31739ff8f9a/README.md) at `c0102c6`.
+- The instance counts and rescan status come from AWS’s test fleet. We did not deploy the sample, patch or roll back instances, or verify effective IAM permissions.
+
+[Theme index](README.md)

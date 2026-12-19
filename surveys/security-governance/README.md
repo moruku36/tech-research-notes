@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-20
 
+- [Change approval and post-patch verification in AWS Patchy](2026-aws-patchy-agentcore-systems-manager.md) — AWS walkthrough and source. Target selection, approval expiry, health checks, rescanning, and rollback scope.
 - [MITNC-1.0, the Anthropic exclusion, and independent tool use](2026-the-shop-mitnc-license.md) — The Shop’s custom license. Redistribution, independent users, and EU text and data mining provisions.
 
 ## Added 2026-12-19

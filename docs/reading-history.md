@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-20
 
+- [LePallas checks TPU kernel execution safety and equivalence to JAX](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.md)
+- [Change approval and post-patch verification in AWS Patchy](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.md)
 - [MITNC-1.0, the Anthropic exclusion, and independent tool use](../surveys/security-governance/2026-the-shop-mitnc-license.md)
 - [Where Skydive, OpenSky, and Freefall reduce desktop action latency](../surveys/human-ai-collaboration/2026-skydive-opensky-freefall-latency.md)
 - [Agent design and operations at JAWS-UG AI Builders Day 2026](../surveys/articles/2026-jaws-ug-ai-builders-day.md)

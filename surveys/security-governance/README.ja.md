@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-20追加
 
+- [AWS Patchyの変更承認とパッチ適用後の確認](2026-aws-patchy-agentcore-systems-manager.ja.md) — AWSの構成例と公開コード。対象台数、承認の有効期限、健全性と再スキャン、復旧範囲。
 - [MITNC-1.0のAnthropic除外条項と第三者のツール利用](2026-the-shop-mitnc-license.ja.md) — The Shopの独自ライセンス。再配布条件、第三者の利用、EUのデータマイニング規定。
 
 ## 2026-12-19追加

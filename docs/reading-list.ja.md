@@ -9,6 +9,8 @@
 
 ## 2026-12-20追加
 
+- [LePallasによるTPUカーネルの実行安全性とJAXとの等価性の検証](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.ja.md) — arXiv v1。Lean 4による2種類の検証、判定保留、数値精度と単一チップでの保証範囲。
+- [AWS Patchyの変更承認とパッチ適用後の確認](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.ja.md) — AWSの構成例と公開コード。対象台数、承認の有効期限、健全性と再スキャン、復旧範囲。
 - [MITNC-1.0のAnthropic除外条項と第三者のツール利用](../surveys/security-governance/2026-the-shop-mitnc-license.ja.md) — The Shopの独自ライセンス。再配布条件、第三者の利用、EUのデータマイニング規定。
 - [Skydive・OpenSky・Freefallで見る画面操作の待ち時間](../surveys/human-ai-collaboration/2026-skydive-opensky-freefall-latency.ja.md) — Zennの実装比較と公式測定。画面の先読み、完了判定と次の計画の並行処理、操作の保留。
 - [JAWS-UG AI Builders Day 2026で見るエージェントの設計と運用](../surveys/articles/2026-jaws-ug-ai-builders-day.ja.md) — Qiita参加記と登壇資料5件。手順の改善権限、SaaS操作の承認、事前回答の費用とデモの評価範囲。
