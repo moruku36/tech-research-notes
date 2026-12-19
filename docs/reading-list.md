@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-20
+
+- [Agent design and operations at JAWS-UG AI Builders Day 2026](../surveys/articles/2026-jaws-ug-ai-builders-day.md) — Qiita attendee report and five slide decks. Procedure changes, SaaS approvals, precomputed answers, and the scope of demo results.
+
 ## Added 2026-12-19
 
 - [TypeScript 7.1 APIs, type checks, and emitted imports during upgrades](../surveys/articles/2026-microsoft-typescript-7-1.md) — Microsoft release and local Windows checks. Distributive conditional types, dynamic imports, and content mapper permissions.
