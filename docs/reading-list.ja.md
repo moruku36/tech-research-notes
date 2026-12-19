@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-20追加
+
+- [JAWS-UG AI Builders Day 2026で見るエージェントの設計と運用](../surveys/articles/2026-jaws-ug-ai-builders-day.ja.md) — Qiita参加記と登壇資料5件。手順の改善権限、SaaS操作の承認、事前回答の費用とデモの評価範囲。
+
 ## 2026-12-19追加
 
 - [TypeScript 7.1の新APIと移行時に確認する型検査・出力の変更](../surveys/articles/2026-microsoft-typescript-7-1.ja.md) — Microsoftの正式版発表とWindowsでの検証。分配条件型、動的インポート、コンテンツマッパーの実行権限。

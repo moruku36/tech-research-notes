@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-20
+
+- [Agent design and operations at JAWS-UG AI Builders Day 2026](../surveys/articles/2026-jaws-ug-ai-builders-day.md)
+
 ## 2026-12-19
 
 - [TypeScript 7.1 APIs, type checks, and emitted imports during upgrades](../surveys/articles/2026-microsoft-typescript-7-1.md)

@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-20
+
+- [JAWS-UG AI Builders Day 2026で見るエージェントの設計と運用](../surveys/articles/2026-jaws-ug-ai-builders-day.ja.md)
+
 ## 2026-12-19
 
 - [TypeScript 7.1の新APIと移行時に確認する型検査・出力の変更](../surveys/articles/2026-microsoft-typescript-7-1.ja.md)
