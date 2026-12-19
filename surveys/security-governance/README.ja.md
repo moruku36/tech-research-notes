@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-19追加
 
+- [AnthropicのAI研究向け安全策と次期Opusの事前学習研究制限](2026-anthropic-ai-research-safeguards.ja.md) — 公式発表、API文書、社内評価とリスク報告。リクエストのブロック、旧モデルへの切り替え、訓練段階の変更。
 - [G-genのWiz解説とSecurity Command Centerの移行](2026-g-gen-wiz-cnapp-scc-transition.ja.md) — SCCの提供終了、スキャン権限、実行時の観測範囲、料金の確認点。
 - [Anthropicが挙げる防御側の中長期セキュリティ施策7件](2026-anthropic-seven-defensive-security-projects.ja.md) — 防御施策、公開ダッシュボード、NISTのインシデント指針。観測範囲、修正の段階、復旧。
 
