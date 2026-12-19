@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-19
 
+- [TypeScript 7.1 APIs, type checks, and emitted imports during upgrades](../surveys/articles/2026-microsoft-typescript-7-1.md)
 - [Anthropic’s AI research safeguards and planned pretraining restrictions for the next Opus](../surveys/security-governance/2026-anthropic-ai-research-safeguards.md)
 - [Elad Gil’s 2027 outlook and the gaps in AI understanding and deployment](../surveys/articles/2026-elad-gil-ai-10x-2027.md)
 - [Sakana Code and Claude Code on four household budget app tasks](../surveys/coding-agents/2026-qiita-sakana-code-claude-code.md)

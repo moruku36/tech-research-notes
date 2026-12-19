@@ -7,6 +7,7 @@
 
 ## 2026-12-19追加
 
+- [TypeScript 7.1の新APIと移行時に確認する型検査・出力の変更](2026-microsoft-typescript-7-1.ja.md) — Microsoftの正式版発表とWindowsでの検証。分配条件型、動的インポート、コンテンツマッパーの実行権限。
 - [Elad Gilの2027年予測とAIの理解・導入の遅れ](2026-elad-gil-ai-10x-2027.ja.md) — AIの普及予測を企業の利用統計、売上の年換算値、複数エージェントの研究事例と照合。
 - [PEK2026のキーノート振り返りとエージェント型開発基盤](2026-pek2026-kaspar-keynote-recap.ja.md) — 振り返り配信の公開情報、講演本編の資料、処理量調査と会場実験の範囲。
 - [Linux Foundationの2026年12月ニュースレター](2026-linux-foundation-december-newsletter.ja.md) — プロジェクト発表、AAIFの活動、OSS費用削減額の集計条件。
