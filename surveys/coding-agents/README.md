@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-19
 
+- [Sakana Code and Claude Code on four household budget app tasks](2026-qiita-sakana-code-claude-code.md) — Recalculation of 24 Qiita runs. Estimated cost, elapsed time, and differences in edit scope and invalid input handling despite perfect scores.
 - [A Lean 4 introduction for checking authorization logic](2026-karamage-lean-guide-authorization.md) — Zenn book and Lean reference. Denial precedence, incomplete specifications, and the scope of proof checks.
 
 ## Added 2026-12-18
