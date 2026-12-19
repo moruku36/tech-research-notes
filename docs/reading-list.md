@@ -9,6 +9,7 @@
 
 ## Added 2026-12-20
 
+- [Agent decisions and memory corrections in the AI Builders Day 2026 slide collection](../surveys/articles/2026-ai-builders-day-slide-collection.md) — A directory of 22 decks. Six cases beyond the five previously covered, including routing costs, memory corrections, evaluation, and auditing.
 - [LePallas checks TPU kernel execution safety and equivalence to JAX](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.md) — arXiv v1. Two Lean 4 workflows, inconclusive cases, mixed precision, and single-chip assumptions.
 - [Change approval and post-patch verification in AWS Patchy](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.md) — AWS walkthrough and source. Target selection, approval expiry, health checks, rescanning, and rollback scope.
 - [MITNC-1.0, the Anthropic exclusion, and independent tool use](../surveys/security-governance/2026-the-shop-mitnc-license.md) — The Shop’s custom license. Redistribution, independent users, and EU text and data mining provisions.

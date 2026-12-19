@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-20
 
+- [Agent decisions and memory corrections in the AI Builders Day 2026 slide collection](2026-ai-builders-day-slide-collection.md) — A directory of 22 decks. Six cases beyond the five previously covered, including routing costs, memory corrections, evaluation, and auditing.
 - [Agent design and operations at JAWS-UG AI Builders Day 2026](2026-jaws-ug-ai-builders-day.md) — Qiita attendee report and five slide decks. Procedure changes, SaaS approvals, precomputed answers, and the scope of demo results.
 
 ## Added 2026-12-19
