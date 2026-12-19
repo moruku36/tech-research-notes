@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-20
+
+- [MITNC-1.0, the Anthropic exclusion, and independent tool use](2026-the-shop-mitnc-license.md) — The Shop’s custom license. Redistribution, independent users, and EU text and data mining provisions.
+
 ## Added 2026-12-19
 
 - [Anthropic’s AI research safeguards and planned pretraining restrictions for the next Opus](2026-anthropic-ai-research-safeguards.md) — Announcement, API docs, evaluations, and risk report. Request blocking, model fallback, and changes during training.

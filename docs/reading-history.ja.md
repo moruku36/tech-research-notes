@@ -7,6 +7,8 @@
 
 ## 2026-12-20
 
+- [MITNC-1.0のAnthropic除外条項と第三者のツール利用](../surveys/security-governance/2026-the-shop-mitnc-license.ja.md)
+- [Skydive・OpenSky・Freefallで見る画面操作の待ち時間](../surveys/human-ai-collaboration/2026-skydive-opensky-freefall-latency.ja.md)
 - [JAWS-UG AI Builders Day 2026で見るエージェントの設計と運用](../surveys/articles/2026-jaws-ug-ai-builders-day.ja.md)
 
 ## 2026-12-19

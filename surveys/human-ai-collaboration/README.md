@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-20
+
+- [Where Skydive, OpenSky, and Freefall reduce desktop action latency](2026-skydive-opensky-freefall-latency.md) — Zenn analysis and primary sources. Screen capture during speech, overlapping plans with completion checks, and holding actions.
+
 ## Added 2026-12-19
 
 - [GPT-Live-1.2 and the limits of full-duplex video](2026-openai-gpt-live-1-2.md) — ChatGPT availability, Live API charges, and benchmark and visual reliability limits.
@@ -23,7 +27,7 @@ What people expect from AI co-workers, how tools treat waiting time and attentio
 
 ## Added 2026-12-15
 
-- [OpenAI Skydive: action latency, task time, and user control](2026-openai-skydive.md) — OpenAI launch and Help Center. macOS rollout, action latency, task time, and stop behavior.
+- [OpenAI Skydive: action latency, task time, and user control](2026-openai-skydive.md) — OpenAI launch and Help Center. Mac and Windows availability, action latency, task time, and stop behavior.
 
 ## Added 2026-12-14
 
