@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-19
 
+- [Elad Gil’s 2027 outlook and the gaps in AI understanding and deployment](../surveys/articles/2026-elad-gil-ai-10x-2027.md)
 - [Sakana Code and Claude Code on four household budget app tasks](../surveys/coding-agents/2026-qiita-sakana-code-claude-code.md)
 - [G-gen’s Wiz guide and the Security Command Center transition](../surveys/security-governance/2026-g-gen-wiz-cnapp-scc-transition.md)
 - [GPT-Live-1.2 and the limits of full-duplex video](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.md)
