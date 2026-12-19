@@ -9,6 +9,7 @@
 
 ## Added 2026-12-19
 
+- [G-gen’s Wiz guide and the Security Command Center transition](../surveys/security-governance/2026-g-gen-wiz-cnapp-scc-transition.md) — G-gen guide, Google Cloud service tiers, and Wiz materials. Multicloud migration, scanner permissions, and runtime coverage.
 - [GPT-Live-1.2 and the limits of full-duplex video](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.md) — OpenAI release, Voice help, API docs and system card. Sharing eligibility, session charges, and benchmark scope.
 - [PEK2026 keynote retrospective and agentic development platforms](../surveys/articles/2026-pek2026-kaspar-keynote-recap.md) — YouTube metadata, original keynote slides, and evidence from a survey and conference trial.
 - [Linux Foundation’s December 2026 newsletter](../surveys/articles/2026-linux-foundation-december-newsletter.md) — Project announcements, AAIF activity, and the denominators behind OSS cost estimates.

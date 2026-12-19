@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-19
 
+- [G-gen’s Wiz guide and the Security Command Center transition](../surveys/security-governance/2026-g-gen-wiz-cnapp-scc-transition.md)
 - [GPT-Live-1.2 and the limits of full-duplex video](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.md)
 - [PEK2026 keynote retrospective and agentic development platforms](../surveys/articles/2026-pek2026-kaspar-keynote-recap.md)
 - [Linux Foundation’s December 2026 newsletter](../surveys/articles/2026-linux-foundation-december-newsletter.md)

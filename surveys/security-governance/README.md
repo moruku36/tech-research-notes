@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-19
 
+- [G-gen’s Wiz guide and the Security Command Center transition](2026-g-gen-wiz-cnapp-scc-transition.md) — SCC tier sunset, scanner permissions, runtime coverage, and pricing scope.
 - [Anthropic’s seven longer-term projects for cyber defenders](2026-anthropic-seven-defensive-security-projects.md) — Defensive program, disclosure dashboard, and NIST incident guidance. Coverage, patch stages, and recovery.
 
 ## Added 2026-12-18

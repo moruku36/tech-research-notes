@@ -9,6 +9,7 @@
 
 ## 2026-12-19追加
 
+- [G-genのWiz解説とSecurity Command Centerの移行](../surveys/security-governance/2026-g-gen-wiz-cnapp-scc-transition.ja.md) — G-genの記事、Google Cloudのティア仕様、Wiz資料。マルチクラウド移行、スキャン権限、実行時の観測範囲。
 - [GPT-Live-1.2の全二重ビデオと利用上の限界](../surveys/human-ai-collaboration/2026-openai-gpt-live-1-2.ja.md) — OpenAIの発表、音声のヘルプ、API文書とシステムカード。共有条件、セッション料金、評価の範囲。
 - [PEK2026のキーノート振り返りとエージェント型開発基盤](../surveys/articles/2026-pek2026-kaspar-keynote-recap.ja.md) — YouTubeの公開情報、講演本編のスライド、調査と会場実験で示された範囲。
 - [Linux Foundationの2026年12月ニュースレター](../surveys/articles/2026-linux-foundation-december-newsletter.ja.md) — プロジェクト発表、AAIFの活動、OSS費用削減額の集計条件。
