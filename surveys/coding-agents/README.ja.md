@@ -7,6 +7,7 @@ AIコーディング支援・自動修復・自動レビューのベンチマー
 
 ## 2026-12-19追加
 
+- [Sakana CodeとClaude Codeを家計簿アプリの4課題で比べる](2026-qiita-sakana-code-claude-code.ja.md) — Qiitaの24試行を再集計。推定費用と所要時間、隠しテストでは差が出なかった変更範囲と例外処理。
 - [Lean 4入門と認可ロジックの検証](2026-karamage-lean-guide-authorization.ja.md) — Zenn書籍とLean公式資料。拒否優先、仕様の不足、証明が保証する範囲。
 
 ## 2026-12-18追加
