@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-21追加
+
+- [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.ja.md) — Microsoftのアルファ版紹介と公開実装。ダッシュボードと通知の対象、閲覧権限、更新と撤去。
+- [AFTDがLean 4で検証する証明と研究の進捗](../surveys/coding-agents/2026-aftd-lean-research-agent.ja.md) — arXiv予備報告。73日間の定理数、未解決問題の集計、形式化の忠実性、自己変更の採否。
+
 ## 2026-12-20追加
 
 - [Nemotron-Labs Cascade-3のコーディング評価と推論時のメモリ見積もり](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.ja.md) — NVIDIAのモデル公開。SWEの課題セット、端末評価の採点器、重み全体の容量と長い会話の設定。

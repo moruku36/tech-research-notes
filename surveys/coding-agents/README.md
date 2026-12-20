@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-21
+
+- [How AFTD uses Lean 4 to check proofs and research progress](2026-aftd-lean-research-agent.md) — Preliminary report on 73 days of proofs, open problems, statement fidelity, and tests for changes to the prover.
+
 ## Added 2026-12-20
 
 - [Coding benchmarks and inference memory planning for Nemotron-Labs Cascade-3](2026-nvidia-nemotron-labs-cascade-3.md) — NVIDIA model release. SWE task revisions, terminal verifiers, weight storage, and conversation history settings.
