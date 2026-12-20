@@ -23,11 +23,18 @@
 
 運用への応用案は、現行業務の基準値、未使用ケースとシャドー運用の結果、残る失敗、承認者、差し戻し条件を短い判断記録にまとめること。データを複製する前にアクセスと取扱いを合意する。具体的なしきい値、許容されるデータ保存、人によるレビューをどこまで減らせるかは業務ごとの判断であり、記事は一律の値を示していない。
 
+## エージェントの判断と評価用の正解が食い違ったら
+
+記事の例では、保険金請求の審査担当者が「承認」と記録した案件でも、前四半期の規程改定を反映するとエージェントの「却下」が正しい可能性がある。評価結果が食い違ったら、専門家と一緒に、どの版の規程を適用すべきか確認する。正解を修正した場合は、根拠と変更履歴を残すと、次の評価でエージェントの改善と採点基準の変更を区別できる。[手順7〜8の評価と改善](https://claude.com/ja/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#3)
+
+シャドー運用で見つけた誤りは、次の変更でも試せるように改善用の評価セットへ戻す。正式な業務手順が変わったときは、エージェントへの指示も同時に更新する。[手順10のシャドー運用](https://claude.com/ja/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#3)・[手順13の保守](https://claude.com/ja/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents#5)
+
 ## 出典・確認範囲
 
-- Abby Sticha、Anthropic、2026-12-07公開。2026-12-08 JSTに5段階の流れと評価、シャドー運用、展開・保守の各節を確認した。日本語ロケールのページも、確認箇所の本文は英語版と同じだった。
+- Abby Sticha、Anthropic、2026-12-07公開。2026-12-08 JSTの初回確認時は、日本語URLでも確認箇所の本文は英語だった。
+- 2026-12-20 JSTに日本語の本文を確認し、英語版と5段階・13ステップの構成、受け入れ基準、評価、シャドー運用、承認、展開・保守の記述を照合した。保険金請求は記事の説明例で、規程の版と正解の変更履歴を残す方法は本ノートの提案。
 - 提案された手順は試行していない。顧客ごとの成果や、本番導入までの期間を短縮する因果効果は未検証。
-- [Anthropic公式記事](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) · [日本語ロケールのページ](https://claude.com/ja/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+- [Anthropic公式記事（日本語）](https://claude.com/ja/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) · [英語原文](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 
 ## 関連ノート
 
