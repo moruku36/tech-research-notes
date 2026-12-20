@@ -7,6 +7,7 @@ AIコーディング支援・自動修復・自動レビューのベンチマー
 
 ## 2026-12-20追加
 
+- [Nemotron-Labs Cascade-3のコーディング評価と推論時のメモリ見積もり](2026-nvidia-nemotron-labs-cascade-3.ja.md) — NVIDIAのモデル公開。SWEの課題セット、端末評価の採点器、重み全体の容量と長い会話の設定。
 - [LePallasによるTPUカーネルの実行安全性とJAXとの等価性の検証](2026-lepallas-tpu-kernel-verification.ja.md) — arXiv v1。Lean 4による2種類の検証、判定保留、数値精度と単一チップでの保証範囲。
 
 ## 2026-12-19追加

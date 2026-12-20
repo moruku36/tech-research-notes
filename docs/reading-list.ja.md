@@ -9,6 +9,7 @@
 
 ## 2026-12-20追加
 
+- [Nemotron-Labs Cascade-3のコーディング評価と推論時のメモリ見積もり](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.ja.md) — NVIDIAのモデル公開。SWEの課題セット、端末評価の採点器、重み全体の容量と長い会話の設定。
 - [AI Builders Day 2026登壇資料集から読むエージェントの判断と記憶の訂正](../surveys/articles/2026-ai-builders-day-slide-collection.ja.md) — くらっちさんのリンク集22件。既出5件を分け、振り分けの費用、記憶の訂正、評価と監査など6件を確認。
 - [LePallasによるTPUカーネルの実行安全性とJAXとの等価性の検証](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.ja.md) — arXiv v1。Lean 4による2種類の検証、判定保留、数値精度と単一チップでの保証範囲。
 - [AWS Patchyの変更承認とパッチ適用後の確認](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.ja.md) — AWSの構成例と公開コード。対象台数、承認の有効期限、健全性と再スキャン、復旧範囲。

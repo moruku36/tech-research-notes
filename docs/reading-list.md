@@ -9,6 +9,7 @@
 
 ## Added 2026-12-20
 
+- [Coding benchmarks and inference memory planning for Nemotron-Labs Cascade-3](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.md) — NVIDIA model release. SWE task revisions, terminal verifiers, weight storage, and conversation history settings.
 - [Agent decisions and memory corrections in the AI Builders Day 2026 slide collection](../surveys/articles/2026-ai-builders-day-slide-collection.md) — A directory of 22 decks. Six cases beyond the five previously covered, including routing costs, memory corrections, evaluation, and auditing.
 - [LePallas checks TPU kernel execution safety and equivalence to JAX](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.md) — arXiv v1. Two Lean 4 workflows, inconclusive cases, mixed precision, and single-chip assumptions.
 - [Change approval and post-patch verification in AWS Patchy](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.md) — AWS walkthrough and source. Target selection, approval expiry, health checks, rescanning, and rollback scope.
