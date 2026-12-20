@@ -7,6 +7,7 @@
 
 ## 2026-12-20
 
+- [Nemotron-Labs Cascade-3のコーディング評価と推論時のメモリ見積もり](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.ja.md)
 - [AI Builders Day 2026登壇資料集から読むエージェントの判断と記憶の訂正](../surveys/articles/2026-ai-builders-day-slide-collection.ja.md)
 - [LePallasによるTPUカーネルの実行安全性とJAXとの等価性の検証](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.ja.md)
 - [AWS Patchyの変更承認とパッチ適用後の確認](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.ja.md)

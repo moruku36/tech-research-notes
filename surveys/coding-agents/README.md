@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-20
 
+- [Coding benchmarks and inference memory planning for Nemotron-Labs Cascade-3](2026-nvidia-nemotron-labs-cascade-3.md) — NVIDIA model release. SWE task revisions, terminal verifiers, weight storage, and conversation history settings.
 - [LePallas checks TPU kernel execution safety and equivalence to JAX](2026-lepallas-tpu-kernel-verification.md) — arXiv v1. Two Lean 4 workflows, inconclusive cases, mixed precision, and single-chip assumptions.
 
 ## Added 2026-12-19

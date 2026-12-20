@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-20
 
+- [Coding benchmarks and inference memory planning for Nemotron-Labs Cascade-3](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.md)
 - [Agent decisions and memory corrections in the AI Builders Day 2026 slide collection](../surveys/articles/2026-ai-builders-day-slide-collection.md)
 - [LePallas checks TPU kernel execution safety and equivalence to JAX](../surveys/coding-agents/2026-lepallas-tpu-kernel-verification.md)
 - [Change approval and post-patch verification in AWS Patchy](../surveys/security-governance/2026-aws-patchy-agentcore-systems-manager.md)
