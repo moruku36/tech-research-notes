@@ -4,6 +4,10 @@
 
 障害注入、復旧判定、実験の安全・協調を扱う論文。
 
+## 2026-12-21追加
+
+- [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](2026-azure-sre-agent-finops-plugin.ja.md) — Microsoftのアルファ版紹介と公開実装。ダッシュボードと通知の対象、閲覧権限、更新と撤去。
+
 ## 2026-12-16追加
 
 - [GKE Granular NATによる名前空間単位の送信元IP管理](2026-google-gke-granular-nat.ja.md) — Google Cloudのプレビューと設定ガイド。送信元IPの割り当て、経路の前提、ノードプールの再作成。

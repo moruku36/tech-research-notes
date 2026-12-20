@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-21
+
+- [Cost visibility and permissions in the Azure SRE Agent FinOps plugin](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.md) — Microsoft alpha and public implementation. Dashboard and alert scope, viewer access, updates, and cleanup.
+- [How AFTD uses Lean 4 to check proofs and research progress](../surveys/coding-agents/2026-aftd-lean-research-agent.md) — Preliminary report on 73 days of proofs, open problems, statement fidelity, and tests for changes to the prover.
+
 ## Added 2026-12-20
 
 - [Coding benchmarks and inference memory planning for Nemotron-Labs Cascade-3](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.md) — NVIDIA model release. SWE task revisions, terminal verifiers, weight storage, and conversation history settings.

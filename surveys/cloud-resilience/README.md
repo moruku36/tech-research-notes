@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-21
+
+- [Cost visibility and permissions in the Azure SRE Agent FinOps plugin](2026-azure-sre-agent-finops-plugin.md) — Microsoft alpha and public implementation. Dashboard and alert scope, viewer access, updates, and cleanup.
+
 ## Added 2026-12-16
 
 - [GKE Granular NAT and namespace-level egress](2026-google-gke-granular-nat.md) — Google Cloud preview and configuration guide. Source IP selection, routing prerequisites, and node-pool recreation.

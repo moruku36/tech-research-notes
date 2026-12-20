@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-21
+
+- [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.ja.md)
+- [AFTDがLean 4で検証する証明と研究の進捗](../surveys/coding-agents/2026-aftd-lean-research-agent.ja.md)
+
 ## 2026-12-20
 
 - [Nemotron-Labs Cascade-3のコーディング評価と推論時のメモリ見積もり](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.ja.md)

@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-21
+
+- [Cost visibility and permissions in the Azure SRE Agent FinOps plugin](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.md)
+- [How AFTD uses Lean 4 to check proofs and research progress](../surveys/coding-agents/2026-aftd-lean-research-agent.md)
+
 ## 2026-12-20
 
 - [Coding benchmarks and inference memory planning for Nemotron-Labs Cascade-3](../surveys/coding-agents/2026-nvidia-nemotron-labs-cascade-3.md)
