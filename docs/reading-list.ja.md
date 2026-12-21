@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-22追加
+
+- [Claude Opus 5.6とSonnet 5.6の移行条件と実行費用](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.ja.md) — 思考設定と会話履歴の互換性を確認し、トークン単価と作業完了までの費用を分ける。
+- [OpenAI VoyagerとGPT-Adaで見る並列開発の評価条件](../surveys/articles/2026-openai-voyager-gpt-ada.ja.md) — 招待制プレビューの条件と、JavaScriptエンジン開発での経過時間、総計算量、テスト範囲を確認。
+
 ## 2026-12-21追加
 
 - [KubernetesでのOpenShellの隔離と通信許可の確認](../surveys/security-governance/2026-openshell-kubernetes-runtime-controls.ja.md) — NVIDIAの実践記事とv0.1.11の実装。制御接続の方向、NetworkPolicyの適用、認証情報、通信承認の範囲。

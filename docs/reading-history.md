@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-22
+
+- [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.md)
+- [Evaluating parallel development with OpenAI Voyager and GPT-Ada](../surveys/articles/2026-openai-voyager-gpt-ada.md)
+
 ## 2026-12-21
 
 - [Checking isolation and network approvals in OpenShell on Kubernetes](../surveys/security-governance/2026-openshell-kubernetes-runtime-controls.md)

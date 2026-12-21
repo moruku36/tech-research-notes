@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-22
+
+- [Claude Opus 5.6とSonnet 5.6の移行条件と実行費用](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.ja.md)
+- [OpenAI VoyagerとGPT-Adaで見る並列開発の評価条件](../surveys/articles/2026-openai-voyager-gpt-ada.ja.md)
+
 ## 2026-12-21
 
 - [KubernetesでのOpenShellの隔離と通信許可の確認](../surveys/security-governance/2026-openshell-kubernetes-runtime-controls.ja.md)
