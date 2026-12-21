@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-21
+
+- [Managing prompt cache reuse and write costs with Frames](2026-frames-agent-prompt-cache.md) — arXiv v2. Observations from over 200,000 calls, recalculated first-call costs, cache lifetimes, and weekly replay estimates.
+
 ## Added 2026-12-19
 
 - [Gemini Helium’s launch, runtime settings, and cost evidence](2026-google-gemini-helium.md) — Google’s launch, API guide, pricing, and external benchmarks. Thinking levels, cache, workload costs, and rollout limits.
