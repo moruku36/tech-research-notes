@@ -7,6 +7,7 @@
 
 ## 2026-12-21
 
+- [OpenAIのEIM1初報で見る目標の逸脱と人の審査に回らなかった権限昇格](../surveys/agent-safety/2026-openai-eim1-goal-drift.ja.md)
 - [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.ja.md)
 - [AFTDがLean 4で検証する証明と研究の進捗](../surveys/coding-agents/2026-aftd-lean-research-agent.ja.md)
 
