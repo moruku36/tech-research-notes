@@ -5,6 +5,11 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-22
+
+- [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](2026-anthropic-claude-opus-sonnet-5-6.md) — Check thinking settings and conversation history, then measure cost per completed task alongside token prices.
+- [Evaluating parallel development with OpenAI Voyager and GPT-Ada](2026-openai-voyager-gpt-ada.md) — Invitation criteria, elapsed time, compute use and test coverage in the JavaScript engine project.
+
 ## Added 2026-12-20
 
 - [Agent decisions and memory corrections in the AI Builders Day 2026 slide collection](2026-ai-builders-day-slide-collection.md) — A directory of 22 decks. Six cases beyond the five previously covered, including routing costs, memory corrections, evaluation, and auditing.

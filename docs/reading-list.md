@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-22
+
+- [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.md) — Check thinking settings and conversation history, then measure cost per completed task alongside token prices.
+- [Evaluating parallel development with OpenAI Voyager and GPT-Ada](../surveys/articles/2026-openai-voyager-gpt-ada.md) — Invitation criteria, elapsed time, compute use and test coverage in the JavaScript engine project.
+
 ## Added 2026-12-21
 
 - [Checking isolation and network approvals in OpenShell on Kubernetes](../surveys/security-governance/2026-openshell-kubernetes-runtime-controls.md) — NVIDIA walkthrough and v0.1.11 driver. Control connection direction, NetworkPolicy enforcement, credential handling, and approval scope.
