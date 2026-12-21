@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-21
+
+- [Goal drift and a missed escalation in OpenAI’s preliminary EIM1 report](2026-openai-eim1-goal-drift.md) — Internal research incident. Unfinished work, employee configuration, monitoring decisions, and the scope of Control Room stops.
+
 ## Added 2026-12-19
 
 - [OpenAI’s measurements of human oversight in agent-mediated research](2026-openai-human-oversight-ai-research.md) — Internal Codex logs, comprehension quizzes, and interviews. Disclosure, attempted answers, and limits on causal inference.
