@@ -9,6 +9,7 @@
 
 ## Added 2026-12-22
 
+- [Kubernetes Meetup Tokyo #75 at 37:11 and related KubeCon NA sources](../surveys/articles/2026-kubernetes-meetup-tokyo-75.md) — The remarks remain unverified. Separate notes cover the organizer’s schedule and Agent Substrate architecture.
 - [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.md) — Check thinking settings and conversation history, then measure cost per completed task alongside token prices.
 - [Evaluating parallel development with OpenAI Voyager and GPT-Ada](../surveys/articles/2026-openai-voyager-gpt-ada.md) — Invitation criteria, elapsed time, compute use and test coverage in the JavaScript engine project.
 
