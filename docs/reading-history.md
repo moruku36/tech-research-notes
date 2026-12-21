@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-21
 
+- [Checking isolation and network approvals in OpenShell on Kubernetes](../surveys/security-governance/2026-openshell-kubernetes-runtime-controls.md)
 - [Managing prompt cache reuse and write costs with Frames](../surveys/llm-infrastructure/2026-frames-agent-prompt-cache.md)
 - [Goal drift and a missed escalation in OpenAI’s preliminary EIM1 report](../surveys/agent-safety/2026-openai-eim1-goal-drift.md)
 - [Cost visibility and permissions in the Azure SRE Agent FinOps plugin](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.md)

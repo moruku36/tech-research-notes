@@ -7,6 +7,7 @@
 
 ## 2026-12-21
 
+- [KubernetesでのOpenShellの隔離と通信許可の確認](../surveys/security-governance/2026-openshell-kubernetes-runtime-controls.ja.md)
 - [Framesで管理するプロンプトキャッシュの再利用と書き込み費](../surveys/llm-infrastructure/2026-frames-agent-prompt-cache.ja.md)
 - [OpenAIのEIM1初報で見る目標の逸脱と人の審査に回らなかった権限昇格](../surveys/agent-safety/2026-openai-eim1-goal-drift.ja.md)
 - [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.ja.md)
