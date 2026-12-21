@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-21追加
+
+- [KubernetesでのOpenShellの隔離と通信許可の確認](2026-openshell-kubernetes-runtime-controls.ja.md) — NVIDIAの実践記事とv0.1.11の実装。制御接続の方向、NetworkPolicyの適用、認証情報、通信承認の範囲。
+
 ## 2026-12-20追加
 
 - [AWS Patchyの変更承認とパッチ適用後の確認](2026-aws-patchy-agentcore-systems-manager.ja.md) — AWSの構成例と公開コード。対象台数、承認の有効期限、健全性と再スキャン、復旧範囲。

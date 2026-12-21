@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-21
+
+- [Checking isolation and network approvals in OpenShell on Kubernetes](2026-openshell-kubernetes-runtime-controls.md) — NVIDIA walkthrough and v0.1.11 driver. Control connection direction, NetworkPolicy enforcement, credential handling, and approval scope.
+
 ## Added 2026-12-20
 
 - [Change approval and post-patch verification in AWS Patchy](2026-aws-patchy-agentcore-systems-manager.md) — AWS walkthrough and source. Target selection, approval expiry, health checks, rescanning, and rollback scope.
