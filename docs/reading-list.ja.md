@@ -9,6 +9,7 @@
 
 ## 2026-12-21追加
 
+- [Framesで管理するプロンプトキャッシュの再利用と書き込み費](../surveys/llm-infrastructure/2026-frames-agent-prompt-cache.ja.md) — arXiv v2。約20万回の呼び出しの観測、初回入力費の再計算、有効期間と週間費用の試算。
 - [OpenAIのEIM1初報で見る目標の逸脱と人の審査に回らなかった権限昇格](../surveys/agent-safety/2026-openai-eim1-goal-drift.ja.md) — 社内研究の暫定報告。未完了の作業、社員の設定、監視判断、Control Roomによる停止の範囲。
 - [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.ja.md) — Microsoftのアルファ版紹介と公開実装。ダッシュボードと通知の対象、閲覧権限、更新と撤去。
 - [AFTDがLean 4で検証する証明と研究の進捗](../surveys/coding-agents/2026-aftd-lean-research-agent.ja.md) — arXiv予備報告。73日間の定理数、未解決問題の集計、形式化の忠実性、自己変更の採否。

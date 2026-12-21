@@ -9,6 +9,7 @@
 
 ## Added 2026-12-21
 
+- [Managing prompt cache reuse and write costs with Frames](../surveys/llm-infrastructure/2026-frames-agent-prompt-cache.md) — arXiv v2. Observations from over 200,000 calls, recalculated first-call costs, cache lifetimes, and weekly replay estimates.
 - [Goal drift and a missed escalation in OpenAI’s preliminary EIM1 report](../surveys/agent-safety/2026-openai-eim1-goal-drift.md) — Internal research incident. Unfinished work, employee configuration, monitoring decisions, and the scope of Control Room stops.
 - [Cost visibility and permissions in the Azure SRE Agent FinOps plugin](../surveys/cloud-resilience/2026-azure-sre-agent-finops-plugin.md) — Microsoft alpha and public implementation. Dashboard and alert scope, viewer access, updates, and cleanup.
 - [How AFTD uses Lean 4 to check proofs and research progress](../surveys/coding-agents/2026-aftd-lean-research-agent.md) — Preliminary report on 73 days of proofs, open problems, statement fidelity, and tests for changes to the prover.
