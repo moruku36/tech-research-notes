@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-23
+
+- [How Buffett Code used QD-Rec to compare acquisition targets and rationales](../surveys/articles/2026-buffett-code-qd-rec.md) — A test of how candidate selection affects the number and diversity of hypotheses across roughly 1.6 million company profiles.
+
 ## Added 2026-12-22
 
 - [Independent acceptance checks for an in-house coding agent’s PR](../surveys/coding-agents/2026-xtm-agent-acceptance.md) — A second check found five partial matches in a sample faculty directory after all pipeline checks passed.

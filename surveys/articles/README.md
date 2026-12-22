@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-23
+
+- [How Buffett Code used QD-Rec to compare acquisition targets and rationales](2026-buffett-code-qd-rec.md) — A test of how candidate selection affects the number and diversity of hypotheses across roughly 1.6 million company profiles.
+
 ## Added 2026-12-22
 
 - [Sharing and action permissions in Meta Muse Network and Shared Spaces](2026-meta-muse-network-shared-spaces.md) — Separate the authority to propose dates, grant lasting access and send email as a Space owner.

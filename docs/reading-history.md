@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-23
+
+- [How Buffett Code used QD-Rec to compare acquisition targets and rationales](../surveys/articles/2026-buffett-code-qd-rec.md)
+
 ## 2026-12-22
 
 - [Independent acceptance checks for an in-house coding agent’s PR](../surveys/coding-agents/2026-xtm-agent-acceptance.md)
