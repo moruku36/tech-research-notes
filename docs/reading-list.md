@@ -9,6 +9,7 @@
 
 ## Added 2026-12-22
 
+- [Learning efficiency and search diversity at Sakana AI’s Frontier Intelligence Group](../surveys/articles/2026-sakana-frontier-intelligence-group.md) — What the 1,000-layer local learning experiment measured and why Picbreeder diversity scores need visual checks.
 - [Scoring tasks and setting stopping rules for Claude Opus 5.6](../surveys/articles/2026-claude-opus-5-6-playbook.md) — Python-Markdown and a board redesign illustrate what the timings measure and how revised checks affect pass counts.
 - [Kubernetes Meetup Tokyo #75 at 37:11 and related KubeCon NA sources](../surveys/articles/2026-kubernetes-meetup-tokyo-75.md) — The remarks remain unverified. Separate notes cover the organizer’s schedule and Agent Substrate architecture.
 - [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.md) — Check thinking settings and conversation history, then measure cost per completed task alongside token prices.
