@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-22
 
+- [Independent acceptance checks for an in-house coding agent’s PR](2026-xtm-agent-acceptance.md) — A second check found five partial matches in a sample faculty directory after all pipeline checks passed.
 - [Bitwise validation of a Fortran-to-C++ CFD port](2026-cfd-fortran-cpp-bitwise.md) — Outputs matched for 1,000 steps, then a different grid and MPI process count exposed a discrepancy after 25 steps.
 
 ## Added 2026-12-21

@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-22
 
+- [Independent acceptance checks for an in-house coding agent’s PR](../surveys/coding-agents/2026-xtm-agent-acceptance.md)
 - [Bitwise validation of a Fortran-to-C++ CFD port](../surveys/coding-agents/2026-cfd-fortran-cpp-bitwise.md)
 - [GPT-6.2 Cyber access and pre-release patch verification](../surveys/security-governance/2026-openai-gpt-6-2-cyber.md)
 - [Post-quantum migration for web developers and certificate deadlines](../surveys/security-governance/2026-qiita-pqc-web-migration.md)
