@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-22
+
+- [Three lessons from Google Cloud’s 2026 CISO review](2026-google-cloud-ciso-security-lessons.md) — The population behind the 83% identity figure, existing credentials and limits on automated response.
+
 ## Added 2026-12-21
 
 - [Checking isolation and network approvals in OpenShell on Kubernetes](2026-openshell-kubernetes-runtime-controls.md) — NVIDIA walkthrough and v0.1.11 driver. Control connection direction, NetworkPolicy enforcement, credential handling, and approval scope.

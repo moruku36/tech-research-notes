@@ -9,6 +9,7 @@
 
 ## 2026-12-22追加
 
+- [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.ja.md) — ID関連の初期侵入が83%だった調査の対象、既存の認証情報の整理、自動対応の範囲。
 - [Meta Muse NetworkとShared Spacesの共有・実行権限](../surveys/articles/2026-meta-muse-network-shared-spaces.ja.md) — 日程の提案、継続的なアクセス、所有者名義でのメール送信に必要な承認を区別する。
 - [松尾研究所・太田氏が選んだLLM論文5選と事後学習の設計](../surveys/articles/2026-mkj-llm-post-training-five.ja.md) — 端末の応答、生成長、教師の分布、検索の履歴を学習に使う方法と、生成した問題の検証条件。
 - [Sakana AIのFrontier Intelligence Groupが探る学習効率と探索の多様性](../surveys/articles/2026-sakana-frontier-intelligence-group.ja.md) — 局所学習で1,000層を訓練した条件と、Picbreederで画像の多様性を評価する際の注意点。
