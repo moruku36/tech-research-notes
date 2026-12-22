@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-22
 
+- [Scoring tasks and setting stopping rules for Claude Opus 5.6](2026-claude-opus-5-6-playbook.md) — Python-Markdown and a board redesign illustrate what the timings measure and how revised checks affect pass counts.
 - [Kubernetes Meetup Tokyo #75 at 37:11 and related KubeCon NA sources](2026-kubernetes-meetup-tokyo-75.md) — The remarks remain unverified. Separate notes cover the organizer’s schedule and Agent Substrate architecture.
 - [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](2026-anthropic-claude-opus-sonnet-5-6.md) — Check thinking settings and conversation history, then measure cost per completed task alongside token prices.
 - [Evaluating parallel development with OpenAI Voyager and GPT-Ada](2026-openai-voyager-gpt-ada.md) — Invitation criteria, elapsed time, compute use and test coverage in the JavaScript engine project.
