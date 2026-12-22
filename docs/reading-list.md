@@ -9,6 +9,7 @@
 
 ## Added 2026-12-23
 
+- [Company screening and financial analysis evaluations in ChatGPT for Financial Services](../surveys/articles/2026-openai-chatgpt-financial-services.md) — Separate 56 tasks with supplied inputs from search index tests, and check plan access and data delays.
 - [Reporting vulnerability severity for AI agents with OWASP AIVSS v1.0](../surveys/security-governance/2026-owasp-aivss-v1.md) — Retaining CVSS, interpreting the informational U value and handling incomplete evidence before release.
 - [How Buffett Code used QD-Rec to compare acquisition targets and rationales](../surveys/articles/2026-buffett-code-qd-rec.md) — A test of how candidate selection affects the number and diversity of hypotheses across roughly 1.6 million company profiles.
 

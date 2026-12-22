@@ -7,6 +7,7 @@
 
 ## 2026-12-23
 
+- [ChatGPT for Financial Servicesの企業検索と金融分析の評価](../surveys/articles/2026-openai-chatgpt-financial-services.ja.md)
 - [OWASP AIVSS v1.0で記録するAIエージェントの脆弱性の深刻度](../surveys/security-governance/2026-owasp-aivss-v1.ja.md)
 - [バフェットコードがQD-Recで比較した買収候補と買収理由](../surveys/articles/2026-buffett-code-qd-rec.ja.md)
 

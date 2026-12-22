@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-23
 
+- [Company screening and financial analysis evaluations in ChatGPT for Financial Services](2026-openai-chatgpt-financial-services.md) — Separate 56 tasks with supplied inputs from search index tests, and check plan access and data delays.
 - [How Buffett Code used QD-Rec to compare acquisition targets and rationales](2026-buffett-code-qd-rec.md) — A test of how candidate selection affects the number and diversity of hypotheses across roughly 1.6 million company profiles.
 
 ## Added 2026-12-22

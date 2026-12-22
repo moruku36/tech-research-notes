@@ -7,6 +7,7 @@
 
 ## 2026-12-23追加
 
+- [ChatGPT for Financial Servicesの企業検索と金融分析の評価](2026-openai-chatgpt-financial-services.ja.md) — 資料を渡した56課題と検索索引の比較を分け、専用プランの権限とデータの遅延を確認する。
 - [バフェットコードがQD-Recで比較した買収候補と買収理由](2026-buffett-code-qd-rec.ja.md) — 約160万社の事業内容を使い、候補の選び方が仮説の件数と多様性にどう影響するかを検証。
 
 ## 2026-12-22追加
