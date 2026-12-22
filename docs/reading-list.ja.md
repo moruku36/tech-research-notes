@@ -9,6 +9,7 @@
 
 ## 2026-12-23追加
 
+- [OWASP AIVSS v1.0で記録するAIエージェントの脆弱性の深刻度](../surveys/security-governance/2026-owasp-aivss-v1.ja.md) — CVSSとの併記、参考値Uの役割、証拠が不足した場合のリリース判断。
 - [バフェットコードがQD-Recで比較した買収候補と買収理由](../surveys/articles/2026-buffett-code-qd-rec.ja.md) — 約160万社の事業内容を使い、候補の選び方が仮説の件数と多様性にどう影響するかを検証。
 
 ## 2026-12-22追加
