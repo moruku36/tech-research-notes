@@ -9,6 +9,7 @@
 
 ## Added 2026-12-22
 
+- [Post-quantum migration for web developers and certificate deadlines](../surveys/security-governance/2026-qiita-pqc-web-migration.md) — Windows and browser trust changes, ALB policy defaults and negotiated SSH key exchange.
 - [Three lessons from Google Cloud’s 2026 CISO review](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.md) — The population behind the 83% identity figure, existing credentials and limits on automated response.
 - [Sharing and action permissions in Meta Muse Network and Shared Spaces](../surveys/articles/2026-meta-muse-network-shared-spaces.md) — Separate the authority to propose dates, grant lasting access and send email as a Space owner.
 - [Five LLM post-training papers selected by Ota at Matsuo Institute](../surveys/articles/2026-mkj-llm-post-training-five.md) — How terminal feedback, response length, teacher distributions and search histories inform training and question validation.
