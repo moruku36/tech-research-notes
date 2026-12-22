@@ -7,6 +7,7 @@
 
 ## 2026-12-22追加
 
+- [Meta Muse NetworkとShared Spacesの共有・実行権限](2026-meta-muse-network-shared-spaces.ja.md) — 日程の提案、継続的なアクセス、所有者名義でのメール送信に必要な承認を区別する。
 - [松尾研究所・太田氏が選んだLLM論文5選と事後学習の設計](2026-mkj-llm-post-training-five.ja.md) — 端末の応答、生成長、教師の分布、検索の履歴を学習に使う方法と、生成した問題の検証条件。
 - [Sakana AIのFrontier Intelligence Groupが探る学習効率と探索の多様性](2026-sakana-frontier-intelligence-group.ja.md) — 局所学習で1,000層を訓練した条件と、Picbreederで画像の多様性を評価する際の注意点。
 - [Claude Opus 5.6に渡す採点基準と検証の止めどき](2026-claude-opus-5-6-playbook.ja.md) — Python-Markdownの性能改善と基板の設計変更から、実行時間の読み方と判定項目の変更が合格数に与える影響を整理。

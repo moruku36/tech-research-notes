@@ -9,6 +9,7 @@
 
 ## Added 2026-12-22
 
+- [Sharing and action permissions in Meta Muse Network and Shared Spaces](../surveys/articles/2026-meta-muse-network-shared-spaces.md) — Separate the authority to propose dates, grant lasting access and send email as a Space owner.
 - [Five LLM post-training papers selected by Ota at Matsuo Institute](../surveys/articles/2026-mkj-llm-post-training-five.md) — How terminal feedback, response length, teacher distributions and search histories inform training and question validation.
 - [Learning efficiency and search diversity at Sakana AI’s Frontier Intelligence Group](../surveys/articles/2026-sakana-frontier-intelligence-group.md) — What the 1,000-layer local learning experiment measured and why Picbreeder diversity scores need visual checks.
 - [Scoring tasks and setting stopping rules for Claude Opus 5.6](../surveys/articles/2026-claude-opus-5-6-playbook.md) — Python-Markdown and a board redesign illustrate what the timings measure and how revised checks affect pass counts.
