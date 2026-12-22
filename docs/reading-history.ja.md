@@ -7,6 +7,7 @@
 
 ## 2026-12-22
 
+- [内製コーディングエージェントのPRを別工程で受け入れ検証する](../surveys/coding-agents/2026-xtm-agent-acceptance.ja.md)
 - [流体解析コードのFortranからC++への移植とビット単位の検証](../surveys/coding-agents/2026-cfd-fortran-cpp-bitwise.ja.md)
 - [GPT-6.2 Cyberの提供範囲と配布前の修正確認](../surveys/security-governance/2026-openai-gpt-6-2-cyber.ja.md)
 - [Web開発者の耐量子暗号移行と証明書の期限](../surveys/security-governance/2026-qiita-pqc-web-migration.ja.md)

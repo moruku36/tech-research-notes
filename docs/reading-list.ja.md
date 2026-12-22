@@ -9,6 +9,7 @@
 
 ## 2026-12-22追加
 
+- [内製コーディングエージェントのPRを別工程で受け入れ検証する](../surveys/coding-agents/2026-xtm-agent-acceptance.ja.md) — 架空の教員名簿アプリで、開発工程の検査を通った後に見つかった5件の部分一致。
 - [流体解析コードのFortranからC++への移植とビット単位の検証](../surveys/coding-agents/2026-cfd-fortran-cpp-bitwise.ja.md) — 同じ条件で1,000ステップまで一致した出力が、格子とMPIプロセス数を変えると25ステップ後にずれた。
 - [GPT-6.2 Cyberの提供範囲と配布前の修正確認](../surveys/security-governance/2026-openai-gpt-6-2-cyber.ja.md) — Daybreakの対象モデル、実機での確認範囲、顧客側の安全記録の保管条件。
 - [Web開発者の耐量子暗号移行と証明書の期限](../surveys/security-governance/2026-qiita-pqc-web-migration.ja.md) — Windowsとブラウザの信頼変更、ALBの既定値、SSHで実際に使われる鍵交換を確認する。
