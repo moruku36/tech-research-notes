@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-22
 
+- [Five LLM post-training papers selected by Ota at Matsuo Institute](2026-mkj-llm-post-training-five.md) — How terminal feedback, response length, teacher distributions and search histories inform training and question validation.
 - [Learning efficiency and search diversity at Sakana AI’s Frontier Intelligence Group](2026-sakana-frontier-intelligence-group.md) — What the 1,000-layer local learning experiment measured and why Picbreeder diversity scores need visual checks.
 - [Scoring tasks and setting stopping rules for Claude Opus 5.6](2026-claude-opus-5-6-playbook.md) — Python-Markdown and a board redesign illustrate what the timings measure and how revised checks affect pass counts.
 - [Kubernetes Meetup Tokyo #75 at 37:11 and related KubeCon NA sources](2026-kubernetes-meetup-tokyo-75.md) — The remarks remain unverified. Separate notes cover the organizer’s schedule and Agent Substrate architecture.
