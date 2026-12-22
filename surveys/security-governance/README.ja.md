@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-22追加
 
+- [Web開発者の耐量子暗号移行と証明書の期限](2026-qiita-pqc-web-migration.ja.md) — Windowsとブラウザの信頼変更、ALBの既定値、SSHで実際に使われる鍵交換を確認する。
 - [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](2026-google-cloud-ciso-security-lessons.ja.md) — ID関連の初期侵入が83%だった調査の対象、既存の認証情報の整理、自動対応の範囲。
 
 ## 2026-12-21追加
