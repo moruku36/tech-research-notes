@@ -9,6 +9,7 @@
 
 ## Added 2026-12-23
 
+- [Reporting vulnerability severity for AI agents with OWASP AIVSS v1.0](../surveys/security-governance/2026-owasp-aivss-v1.md) — Retaining CVSS, interpreting the informational U value and handling incomplete evidence before release.
 - [How Buffett Code used QD-Rec to compare acquisition targets and rationales](../surveys/articles/2026-buffett-code-qd-rec.md) — A test of how candidate selection affects the number and diversity of hypotheses across roughly 1.6 million company profiles.
 
 ## Added 2026-12-22

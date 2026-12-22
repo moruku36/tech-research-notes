@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-23
+
+- [Reporting vulnerability severity for AI agents with OWASP AIVSS v1.0](2026-owasp-aivss-v1.md) — Retaining CVSS, interpreting the informational U value and handling incomplete evidence before release.
+
 ## Added 2026-12-22
 
 - [GPT-6.2 Cyber access and pre-release patch verification](2026-openai-gpt-6-2-cyber.md) — Daybreak eligibility, the limits of a device test and customer retention of safety records.
