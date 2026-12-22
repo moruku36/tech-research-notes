@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-22
 
+- [GPT-6.2 Cyber access and pre-release patch verification](2026-openai-gpt-6-2-cyber.md) — Daybreak eligibility, the limits of a device test and customer retention of safety records.
 - [Post-quantum migration for web developers and certificate deadlines](2026-qiita-pqc-web-migration.md) — Windows and browser trust changes, ALB policy defaults and negotiated SSH key exchange.
 - [Three lessons from Google Cloud’s 2026 CISO review](2026-google-cloud-ciso-security-lessons.md) — The population behind the 83% identity figure, existing credentials and limits on automated response.
 

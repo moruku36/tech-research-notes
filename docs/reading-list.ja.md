@@ -9,6 +9,7 @@
 
 ## 2026-12-22追加
 
+- [GPT-6.2 Cyberの提供範囲と配布前の修正確認](../surveys/security-governance/2026-openai-gpt-6-2-cyber.ja.md) — Daybreakの対象モデル、実機での確認範囲、顧客側の安全記録の保管条件。
 - [Web開発者の耐量子暗号移行と証明書の期限](../surveys/security-governance/2026-qiita-pqc-web-migration.ja.md) — Windowsとブラウザの信頼変更、ALBの既定値、SSHで実際に使われる鍵交換を確認する。
 - [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.ja.md) — ID関連の初期侵入が83%だった調査の対象、既存の認証情報の整理、自動対応の範囲。
 - [Meta Muse NetworkとShared Spacesの共有・実行権限](../surveys/articles/2026-meta-muse-network-shared-spaces.ja.md) — 日程の提案、継続的なアクセス、所有者名義でのメール送信に必要な承認を区別する。
