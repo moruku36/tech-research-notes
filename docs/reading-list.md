@@ -9,6 +9,7 @@
 
 ## Added 2026-12-22
 
+- [Bitwise validation of a Fortran-to-C++ CFD port](../surveys/coding-agents/2026-cfd-fortran-cpp-bitwise.md) — Outputs matched for 1,000 steps, then a different grid and MPI process count exposed a discrepancy after 25 steps.
 - [GPT-6.2 Cyber access and pre-release patch verification](../surveys/security-governance/2026-openai-gpt-6-2-cyber.md) — Daybreak eligibility, the limits of a device test and customer retention of safety records.
 - [Post-quantum migration for web developers and certificate deadlines](../surveys/security-governance/2026-qiita-pqc-web-migration.md) — Windows and browser trust changes, ALB policy defaults and negotiated SSH key exchange.
 - [Three lessons from Google Cloud’s 2026 CISO review](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.md) — The population behind the 83% identity figure, existing credentials and limits on automated response.
