@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-22追加
+
+- [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](2026-google-cloud-ciso-security-lessons.ja.md) — ID関連の初期侵入が83%だった調査の対象、既存の認証情報の整理、自動対応の範囲。
+
 ## 2026-12-21追加
 
 - [KubernetesでのOpenShellの隔離と通信許可の確認](2026-openshell-kubernetes-runtime-controls.ja.md) — NVIDIAの実践記事とv0.1.11の実装。制御接続の方向、NetworkPolicyの適用、認証情報、通信承認の範囲。

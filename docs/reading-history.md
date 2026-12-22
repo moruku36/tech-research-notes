@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-22
 
+- [Three lessons from Google Cloud’s 2026 CISO review](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.md)
 - [Sharing and action permissions in Meta Muse Network and Shared Spaces](../surveys/articles/2026-meta-muse-network-shared-spaces.md)
 - [Five LLM post-training papers selected by Ota at Matsuo Institute](../surveys/articles/2026-mkj-llm-post-training-five.md)
 - [Learning efficiency and search diversity at Sakana AI’s Frontier Intelligence Group](../surveys/articles/2026-sakana-frontier-intelligence-group.md)

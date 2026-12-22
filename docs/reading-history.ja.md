@@ -7,6 +7,7 @@
 
 ## 2026-12-22
 
+- [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.ja.md)
 - [Meta Muse NetworkとShared Spacesの共有・実行権限](../surveys/articles/2026-meta-muse-network-shared-spaces.ja.md)
 - [松尾研究所・太田氏が選んだLLM論文5選と事後学習の設計](../surveys/articles/2026-mkj-llm-post-training-five.ja.md)
 - [Sakana AIのFrontier Intelligence Groupが探る学習効率と探索の多様性](../surveys/articles/2026-sakana-frontier-intelligence-group.ja.md)
