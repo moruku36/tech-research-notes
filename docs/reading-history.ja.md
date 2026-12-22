@@ -7,6 +7,7 @@
 
 ## 2026-12-22
 
+- [Sakana AIのFrontier Intelligence Groupが探る学習効率と探索の多様性](../surveys/articles/2026-sakana-frontier-intelligence-group.ja.md)
 - [Claude Opus 5.6に渡す採点基準と検証の止めどき](../surveys/articles/2026-claude-opus-5-6-playbook.ja.md)
 - [Kubernetes Meetup Tokyo #75の37分11秒とKubeCon北米の関連資料](../surveys/articles/2026-kubernetes-meetup-tokyo-75.ja.md)
 - [Claude Opus 5.6とSonnet 5.6の移行条件と実行費用](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.ja.md)
