@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-22
+
+- [Bitwise validation of a Fortran-to-C++ CFD port](2026-cfd-fortran-cpp-bitwise.md) — Outputs matched for 1,000 steps, then a different grid and MPI process count exposed a discrepancy after 25 steps.
+
 ## Added 2026-12-21
 
 - [How AFTD uses Lean 4 to check proofs and research progress](2026-aftd-lean-research-agent.md) — Preliminary report on 73 days of proofs, open problems, statement fidelity, and tests for changes to the prover.

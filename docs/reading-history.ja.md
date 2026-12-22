@@ -7,6 +7,7 @@
 
 ## 2026-12-22
 
+- [流体解析コードのFortranからC++への移植とビット単位の検証](../surveys/coding-agents/2026-cfd-fortran-cpp-bitwise.ja.md)
 - [GPT-6.2 Cyberの提供範囲と配布前の修正確認](../surveys/security-governance/2026-openai-gpt-6-2-cyber.ja.md)
 - [Web開発者の耐量子暗号移行と証明書の期限](../surveys/security-governance/2026-qiita-pqc-web-migration.ja.md)
 - [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.ja.md)
