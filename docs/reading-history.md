@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-22
 
+- [GPT-6.2 Cyber access and pre-release patch verification](../surveys/security-governance/2026-openai-gpt-6-2-cyber.md)
 - [Post-quantum migration for web developers and certificate deadlines](../surveys/security-governance/2026-qiita-pqc-web-migration.md)
 - [Three lessons from Google Cloud’s 2026 CISO review](../surveys/security-governance/2026-google-cloud-ciso-security-lessons.md)
 - [Sharing and action permissions in Meta Muse Network and Shared Spaces](../surveys/articles/2026-meta-muse-network-shared-spaces.md)

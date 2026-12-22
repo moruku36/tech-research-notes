@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-22追加
 
+- [GPT-6.2 Cyberの提供範囲と配布前の修正確認](2026-openai-gpt-6-2-cyber.ja.md) — Daybreakの対象モデル、実機での確認範囲、顧客側の安全記録の保管条件。
 - [Web開発者の耐量子暗号移行と証明書の期限](2026-qiita-pqc-web-migration.ja.md) — Windowsとブラウザの信頼変更、ALBの既定値、SSHで実際に使われる鍵交換を確認する。
 - [Google Cloud CISOが振り返る2026年のクラウド防御の教訓](2026-google-cloud-ciso-security-lessons.ja.md) — ID関連の初期侵入が83%だった調査の対象、既存の認証情報の整理、自動対応の範囲。
 
