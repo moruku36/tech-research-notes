@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-23
+
+- [Google Cloud’s December AI infrastructure update and the million-sandbox GKE test](2026-google-cloud-december-ai-infrastructure.md) — Separate burst launches with ephemeral storage from latency under simulated reinforcement learning with durable state.
+
 ## Added 2026-12-21
 
 - [Managing prompt cache reuse and write costs with Frames](2026-frames-agent-prompt-cache.md) — arXiv v2. Observations from over 200,000 calls, recalculated first-call costs, cache lifetimes, and weekly replay estimates.

@@ -7,6 +7,10 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-23
 
+- [How AWS assessed the precision of Continuum reports](../surveys/security-governance/2026-aws-continuum-report-precision.md)
+- [How maintainers responded to Anthropic OSS Scanner reports](../surveys/security-governance/2026-anthropic-oss-scanner-december.md)
+- [Google Cloud’s December AI infrastructure update and the million-sandbox GKE test](../surveys/llm-infrastructure/2026-google-cloud-december-ai-infrastructure.md)
+- [How SMAT agents revise team assignments and shared context](../surveys/coding-agents/2026-smat-agent-teams.md)
 - [Company screening and financial analysis evaluations in ChatGPT for Financial Services](../surveys/articles/2026-openai-chatgpt-financial-services.md)
 - [Reporting vulnerability severity for AI agents with OWASP AIVSS v1.0](../surveys/security-governance/2026-owasp-aivss-v1.md)
 - [How Buffett Code used QD-Rec to compare acquisition targets and rationales](../surveys/articles/2026-buffett-code-qd-rec.md)

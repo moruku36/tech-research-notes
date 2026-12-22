@@ -6,6 +6,8 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-23
 
+- [How AWS assessed the precision of Continuum reports](2026-aws-continuum-report-precision.md) — Separate internal application reviews from a benchmark with a known set of issues.
+- [How maintainers responded to Anthropic OSS Scanner reports](2026-anthropic-oss-scanner-december.md) — Reported issues and merged fixes provide different denominators for patch rates and adoption.
 - [Reporting vulnerability severity for AI agents with OWASP AIVSS v1.0](2026-owasp-aivss-v1.md) — Retaining CVSS, interpreting the informational U value and handling incomplete evidence before release.
 
 ## Added 2026-12-22

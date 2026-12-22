@@ -7,6 +7,10 @@
 
 ## 2026-12-23
 
+- [AWS Continuumの社内評価で報告の妥当性をどう判断したか](../surveys/security-governance/2026-aws-continuum-report-precision.ja.md)
+- [OSS Scannerの報告後に保守担当者が修正した割合](../surveys/security-governance/2026-anthropic-oss-scanner-december.ja.md)
+- [Google Cloudの12月のAI基盤更新とGKEの100万環境起動試験](../surveys/llm-infrastructure/2026-google-cloud-december-ai-infrastructure.ja.md)
+- [SMATでエージェントが自ら分担と共有情報を更新する](../surveys/coding-agents/2026-smat-agent-teams.ja.md)
 - [ChatGPT for Financial Servicesの企業検索と金融分析の評価](../surveys/articles/2026-openai-chatgpt-financial-services.ja.md)
 - [OWASP AIVSS v1.0で記録するAIエージェントの脆弱性の深刻度](../surveys/security-governance/2026-owasp-aivss-v1.ja.md)
 - [バフェットコードがQD-Recで比較した買収候補と買収理由](../surveys/articles/2026-buffett-code-qd-rec.ja.md)
