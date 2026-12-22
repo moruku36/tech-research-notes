@@ -9,6 +9,7 @@
 
 ## 2026-12-22追加
 
+- [Claude Opus 5.6に渡す採点基準と検証の止めどき](../surveys/articles/2026-claude-opus-5-6-playbook.ja.md) — Python-Markdownの性能改善と基板の設計変更から、実行時間の読み方と判定項目の変更が合格数に与える影響を整理。
 - [Kubernetes Meetup Tokyo #75の37分11秒とKubeCon北米の関連資料](../surveys/articles/2026-kubernetes-meetup-tokyo-75.ja.md) — 指定位置の発言は未確認。主催者の時間割と、別資料で確認したAgent Substrateの実行方式を区別。
 - [Claude Opus 5.6とSonnet 5.6の移行条件と実行費用](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.ja.md) — 思考設定と会話履歴の互換性を確認し、トークン単価と作業完了までの費用を分ける。
 - [OpenAI VoyagerとGPT-Adaで見る並列開発の評価条件](../surveys/articles/2026-openai-voyager-gpt-ada.ja.md) — 招待制プレビューの条件と、JavaScriptエンジン開発での経過時間、総計算量、テスト範囲を確認。

@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-22
 
+- [Scoring tasks and setting stopping rules for Claude Opus 5.6](../surveys/articles/2026-claude-opus-5-6-playbook.md)
 - [Kubernetes Meetup Tokyo #75 at 37:11 and related KubeCon NA sources](../surveys/articles/2026-kubernetes-meetup-tokyo-75.md)
 - [Migrating to Claude Opus 5.6 and Sonnet 5.6 and measuring task costs](../surveys/articles/2026-anthropic-claude-opus-sonnet-5-6.md)
 - [Evaluating parallel development with OpenAI Voyager and GPT-Ada](../surveys/articles/2026-openai-voyager-gpt-ada.md)
