@@ -9,6 +9,10 @@
 
 ## Added 2026-12-23
 
+- [How AWS assessed the precision of Continuum reports](../surveys/security-governance/2026-aws-continuum-report-precision.md) — Separate internal application reviews from a benchmark with a known set of issues.
+- [How maintainers responded to Anthropic OSS Scanner reports](../surveys/security-governance/2026-anthropic-oss-scanner-december.md) — Reported issues and merged fixes provide different denominators for patch rates and adoption.
+- [Google Cloud’s December AI infrastructure update and the million-sandbox GKE test](../surveys/llm-infrastructure/2026-google-cloud-december-ai-infrastructure.md) — Separate burst launches with ephemeral storage from latency under simulated reinforcement learning with durable state.
+- [How SMAT agents revise team assignments and shared context](../surveys/coding-agents/2026-smat-agent-teams.md) — Five ProgramBench tasks compare a self-managed team with 32 fixed agents under a three-hour limit.
 - [Company screening and financial analysis evaluations in ChatGPT for Financial Services](../surveys/articles/2026-openai-chatgpt-financial-services.md) — Separate 56 tasks with supplied inputs from search index tests, and check plan access and data delays.
 - [Reporting vulnerability severity for AI agents with OWASP AIVSS v1.0](../surveys/security-governance/2026-owasp-aivss-v1.md) — Retaining CVSS, interpreting the informational U value and handling incomplete evidence before release.
 - [How Buffett Code used QD-Rec to compare acquisition targets and rationales](../surveys/articles/2026-buffett-code-qd-rec.md) — A test of how candidate selection affects the number and diversity of hypotheses across roughly 1.6 million company profiles.

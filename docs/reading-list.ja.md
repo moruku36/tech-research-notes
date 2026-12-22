@@ -9,6 +9,10 @@
 
 ## 2026-12-23追加
 
+- [AWS Continuumの社内評価で報告の妥当性をどう判断したか](../surveys/security-governance/2026-aws-continuum-report-precision.ja.md) — 社内アプリでの適合率と、既知の問題を含む別の評価の分母を区別する。
+- [OSS Scannerの報告後に保守担当者が修正した割合](../surveys/security-governance/2026-anthropic-oss-scanner-december.ja.md) — 報告全体の修正率とマージ済みの修正に占める原案採用率を分ける。
+- [Google Cloudの12月のAI基盤更新とGKEの100万環境起動試験](../surveys/llm-infrastructure/2026-google-cloud-december-ai-infrastructure.ja.md) — 一時DBでの一斉起動と、状態を永続化する模擬強化学習の待ち時間を区別する。
+- [SMATでエージェントが自ら分担と共有情報を更新する](../surveys/coding-agents/2026-smat-agent-teams.ja.md) — ProgramBenchの5課題で固定32人のチームと比較。共有メモの訂正と作業の引き継ぎを追う。
 - [ChatGPT for Financial Servicesの企業検索と金融分析の評価](../surveys/articles/2026-openai-chatgpt-financial-services.ja.md) — 資料を渡した56課題と検索索引の比較を分け、専用プランの権限とデータの遅延を確認する。
 - [OWASP AIVSS v1.0で記録するAIエージェントの脆弱性の深刻度](../surveys/security-governance/2026-owasp-aivss-v1.ja.md) — CVSSとの併記、参考値Uの役割、証拠が不足した場合のリリース判断。
 - [バフェットコードがQD-Recで比較した買収候補と買収理由](../surveys/articles/2026-buffett-code-qd-rec.ja.md) — 約160万社の事業内容を使い、候補の選び方が仮説の件数と多様性にどう影響するかを検証。

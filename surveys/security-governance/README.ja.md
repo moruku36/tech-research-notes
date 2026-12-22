@@ -6,6 +6,8 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-23追加
 
+- [AWS Continuumの社内評価で報告の妥当性をどう判断したか](2026-aws-continuum-report-precision.ja.md) — 社内アプリでの適合率と、既知の問題を含む別の評価の分母を区別する。
+- [OSS Scannerの報告後に保守担当者が修正した割合](2026-anthropic-oss-scanner-december.ja.md) — 報告全体の修正率とマージ済みの修正に占める原案採用率を分ける。
 - [OWASP AIVSS v1.0で記録するAIエージェントの脆弱性の深刻度](2026-owasp-aivss-v1.ja.md) — CVSSとの併記、参考値Uの役割、証拠が不足した場合のリリース判断。
 
 ## 2026-12-22追加
