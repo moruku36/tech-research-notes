@@ -4,6 +4,10 @@
 
 Papers and research articles on structured 3D generation, controllable editing, datasets, and evaluation.
 
+## Added 2026-12-24
+
+- [Teaching Japanese TTS to read difficult kanji with ruby-guided synthetic speech](2026-japanese-tts-ruby-htr.md) — Separate 2,136 targeted sentences from the full 15,150-sentence SpeechFreq-Yomi evaluation and check training conditions.
+
 ## Added 2026-12-18
 
 - [Meta’s Muse Image 2 and Muse Video 2 in vulnerability disclosure reporting](2026-meta-muse-image-video-2-vdp.md) — Meta release and API docs, plus reporting policies. Synthetic illustrations, actual captures, and retention.
