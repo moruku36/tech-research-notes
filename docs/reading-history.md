@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-24
 
+- [Teaching Japanese TTS to read difficult kanji with ruby-guided synthetic speech](../surveys/generative-modeling/2026-japanese-tts-ruby-htr.md)
 - [How Google Cloud Japan FDEs hand over evaluations and contribute product fixes](../surveys/articles/2026-google-cloud-japan-fde.md)
 - [How OpenAI approves research workloads and pauses model output](../surveys/agent-safety/2026-openai-safety-cases-update.md)
 - [Checking Lean definitions against the literature in a quantum topology library](../surveys/coding-agents/2026-lean-golden-library.md)

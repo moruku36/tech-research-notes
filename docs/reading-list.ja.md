@@ -9,6 +9,7 @@
 
 ## 2026-12-24追加
 
+- [日本語音声合成の漢字の読み誤りをルビ付きの教師音声で減らす](../surveys/generative-modeling/2026-japanese-tts-ruby-htr.ja.md) — SpeechFreq-Yomiの全15,150文と合成対象の2,136文で、読みの正解率と学習条件を比較する。
 - [Google Cloud JapanのFDEが顧客に引き継ぐ評価基盤と製品への改善提案](../surveys/articles/2026-google-cloud-japan-fde.ja.md) — 本番導入を支援した半年間の報告。ゲートウェイ経由で失われるキャッシュを複数ターンで検証する例。
 - [OpenAIの研究実験を始める条件と出力を止める条件](../surveys/agent-safety/2026-openai-safety-cases-update.ja.md) — 大規模エージェント実験の段階的な再開と、IM2の強化学習で定めた停止範囲を整理する。
 - [Leanで量子トポロジーを形式化するとき、原典とのずれをどう見つけるか](../surveys/coding-agents/2026-lean-golden-library.ja.md) — 証明の検査と定義の照合を分け、421の主要テーマの進捗と公開監査表を読む。
