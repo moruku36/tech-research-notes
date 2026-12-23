@@ -5,6 +5,10 @@
 企業レポート、学会イベント記事、会社の調査記事、研究論文を収録する。学術論文とプレプリントは種別を明記する。
 
 
+## 2026-12-24追加
+
+- [Starship Flight 16で両段を回収するために変えた搭載計画](2026-spacex-starship-flight-16.ja.md) — Super Heavy V3とShip 43の回収を追い、推進剤の増量と衛星数の関係を整理する。
+
 ## 2026-12-23追加
 
 - [ChatGPT for Financial Servicesの企業検索と金融分析の評価](2026-openai-chatgpt-financial-services.ja.md) — 資料を渡した56課題と検索索引の比較を分け、専用プランの権限とデータの遅延を確認する。

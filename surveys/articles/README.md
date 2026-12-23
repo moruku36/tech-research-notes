@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-24
+
+- [How SpaceX adjusted the Starship Flight 16 payload for two tower catches](2026-spacex-starship-flight-16.md) — Follow Super Heavy V3 and Ship 43 through recovery and examine the trade between propellant and satellite count.
+
 ## Added 2026-12-23
 
 - [Company screening and financial analysis evaluations in ChatGPT for Financial Services](2026-openai-chatgpt-financial-services.md) — Separate 56 tasks with supplied inputs from search index tests, and check plan access and data delays.
