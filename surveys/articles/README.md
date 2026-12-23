@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-24
 
+- [How Google Cloud Japan FDEs hand over evaluations and contribute product fixes](2026-google-cloud-japan-fde.md) — A six-month field account and a multi-turn test of cache reuse through an AI gateway.
 - [How SpaceX adjusted the Starship Flight 16 payload for two tower catches](2026-spacex-starship-flight-16.md) — Follow Super Heavy V3 and Ship 43 through recovery and examine the trade between propellant and satellite count.
 
 ## Added 2026-12-23

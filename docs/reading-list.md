@@ -9,6 +9,7 @@
 
 ## Added 2026-12-24
 
+- [How Google Cloud Japan FDEs hand over evaluations and contribute product fixes](../surveys/articles/2026-google-cloud-japan-fde.md) — A six-month field account and a multi-turn test of cache reuse through an AI gateway.
 - [How OpenAI approves research workloads and pauses model output](../surveys/agent-safety/2026-openai-safety-cases-update.md) — Track staged resumption of agent teams and the limits of inference pauses in the IM2 training case.
 - [Checking Lean definitions against the literature in a quantum topology library](../surveys/coding-agents/2026-lean-golden-library.md) — Separate proof checking from source fidelity across 421 landmarks and examine a documented mismatch.
 - [How SpaceX adjusted the Starship Flight 16 payload for two tower catches](../surveys/articles/2026-spacex-starship-flight-16.md) — Follow Super Heavy V3 and Ship 43 through recovery and examine the trade between propellant and satellite count.
