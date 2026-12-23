@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-24
+
+- [Checking Lean definitions against the literature in a quantum topology library](2026-lean-golden-library.md) — Separate proof checking from source fidelity across 421 landmarks and examine a documented mismatch.
+
 ## Added 2026-12-23
 
 - [How SMAT agents revise team assignments and shared context](2026-smat-agent-teams.md) — Five ProgramBench tasks compare a self-managed team with 32 fixed agents under a three-hour limit.

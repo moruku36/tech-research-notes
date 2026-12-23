@@ -7,6 +7,8 @@
 
 ## 2026-12-24
 
+- [OpenAIの研究実験を始める条件と出力を止める条件](../surveys/agent-safety/2026-openai-safety-cases-update.ja.md)
+- [Leanで量子トポロジーを形式化するとき、原典とのずれをどう見つけるか](../surveys/coding-agents/2026-lean-golden-library.ja.md)
 - [Starship Flight 16で両段を回収するために変えた搭載計画](../surveys/articles/2026-spacex-starship-flight-16.ja.md)
 
 ## 2026-12-23
