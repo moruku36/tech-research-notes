@@ -7,6 +7,7 @@
 
 ## 2026-12-24追加
 
+- [Google Cloud JapanのFDEが顧客に引き継ぐ評価基盤と製品への改善提案](2026-google-cloud-japan-fde.ja.md) — 本番導入を支援した半年間の報告。ゲートウェイ経由で失われるキャッシュを複数ターンで検証する例。
 - [Starship Flight 16で両段を回収するために変えた搭載計画](2026-spacex-starship-flight-16.ja.md) — Super Heavy V3とShip 43の回収を追い、推進剤の増量と衛星数の関係を整理する。
 
 ## 2026-12-23追加
