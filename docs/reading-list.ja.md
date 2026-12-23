@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-24追加
+
+- [Starship Flight 16で両段を回収するために変えた搭載計画](../surveys/articles/2026-spacex-starship-flight-16.ja.md) — Super Heavy V3とShip 43の回収を追い、推進剤の増量と衛星数の関係を整理する。
+
 ## 2026-12-23追加
 
 - [AWS Continuumの社内評価で報告の妥当性をどう判断したか](../surveys/security-governance/2026-aws-continuum-report-precision.ja.md) — 社内アプリでの適合率と、既知の問題を含む別の評価の分母を区別する。

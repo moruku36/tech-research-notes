@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-24
+
+- [How SpaceX adjusted the Starship Flight 16 payload for two tower catches](../surveys/articles/2026-spacex-starship-flight-16.md)
+
 ## 2026-12-23
 
 - [How AWS assessed the precision of Continuum reports](../surveys/security-governance/2026-aws-continuum-report-precision.md)

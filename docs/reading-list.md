@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-24
+
+- [How SpaceX adjusted the Starship Flight 16 payload for two tower catches](../surveys/articles/2026-spacex-starship-flight-16.md) — Follow Super Heavy V3 and Ship 43 through recovery and examine the trade between propellant and satellite count.
+
 ## Added 2026-12-23
 
 - [How AWS assessed the precision of Continuum reports](../surveys/security-governance/2026-aws-continuum-report-precision.md) — Separate internal application reviews from a benchmark with a known set of issues.

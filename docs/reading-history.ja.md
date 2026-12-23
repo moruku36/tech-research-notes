@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-24
+
+- [Starship Flight 16で両段を回収するために変えた搭載計画](../surveys/articles/2026-spacex-starship-flight-16.ja.md)
+
 ## 2026-12-23
 
 - [AWS Continuumの社内評価で報告の妥当性をどう判断したか](../surveys/security-governance/2026-aws-continuum-report-precision.ja.md)
