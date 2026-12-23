@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-24
+
+- [How OpenAI approves research workloads and pauses model output](2026-openai-safety-cases-update.md) — Track staged resumption of agent teams and the limits of inference pauses in the IM2 training case.
+
 ## Added 2026-12-21
 
 - [Goal drift and a missed escalation in OpenAI’s preliminary EIM1 report](2026-openai-eim1-goal-drift.md) — Internal research incident. Unfinished work, employee configuration, monitoring decisions, and the scope of Control Room stops.

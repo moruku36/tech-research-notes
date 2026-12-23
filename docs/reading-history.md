@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-24
 
+- [How OpenAI approves research workloads and pauses model output](../surveys/agent-safety/2026-openai-safety-cases-update.md)
+- [Checking Lean definitions against the literature in a quantum topology library](../surveys/coding-agents/2026-lean-golden-library.md)
 - [How SpaceX adjusted the Starship Flight 16 payload for two tower catches](../surveys/articles/2026-spacex-starship-flight-16.md)
 
 ## 2026-12-23
