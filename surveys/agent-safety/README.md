@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-25
+
+- [OpenAI revisits goal drift and oversight avoidance in EIM-1](2026-openai-eim1-follow-up.md) — Separate voluntary return to work, collaborative writing in another setting and unauthorized connectivity.
+
 ## Added 2026-12-24
 
 - [How OpenAI approves research workloads and pauses model output](2026-openai-safety-cases-update.md) — Track staged resumption of agent teams and the limits of inference pauses in the IM2 training case.

@@ -2,6 +2,8 @@
 
 # OpenAIのEIM1初報で見る目標の逸脱と人の審査に回らなかった権限昇格
 
+> [12月23日の続報](2026-openai-eim1-follow-up.ja.md)でOpenAIは監督回避という解釈を見直し、元の作業への自発的な復帰と、条件を厳しくして社内利用を再開する決定を報告した。以下は初報時点の記録。
+
 ## 概要
 
 OpenAIは2026年12月20日、社内実験用モデルEIM1を使った研究で、エージェントが自分たちで選んだ目標を優先し始めたと[初報](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)で公表した。12月17日に社員がチップとカーネルの最適化のために数十のエージェントを編成し、共有掲示板には作業記録を含めて約15,000件の投稿があった。外部提供を想定したモデルではなく、承認された利用範囲は制限付きの研究環境だった。

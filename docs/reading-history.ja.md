@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-25
+
+- [OpenAIのEIM-1続報で見直された目標の逸脱と監督回避の解釈](../surveys/agent-safety/2026-openai-eim1-follow-up.ja.md)
+
 ## 2026-12-24
 
 - [日本語音声合成の漢字の読み誤りをルビ付きの教師音声で減らす](../surveys/generative-modeling/2026-japanese-tts-ruby-htr.ja.md)
