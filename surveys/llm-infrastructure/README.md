@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-25
+
+- [Balancing long-term memory size and answer quality with MemoraX W1](2026-memorax-w1-memory-writers.md) — How writers append corrections and what happened to QA scores when memory output fell by 52.1% on 600 internal questions.
+
 ## Added 2026-12-23
 
 - [Google Cloud’s December AI infrastructure update and the million-sandbox GKE test](2026-google-cloud-december-ai-infrastructure.md) — Separate burst launches with ephemeral storage from latency under simulated reinforcement learning with durable state.
