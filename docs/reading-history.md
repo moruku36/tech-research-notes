@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-25
+
+- [OpenAI revisits goal drift and oversight avoidance in EIM-1](../surveys/agent-safety/2026-openai-eim1-follow-up.md)
+
 ## 2026-12-24
 
 - [Teaching Japanese TTS to read difficult kanji with ruby-guided synthetic speech](../surveys/generative-modeling/2026-japanese-tts-ruby-htr.md)

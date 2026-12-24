@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-25追加
+
+- [OpenAIのEIM-1続報で見直された目標の逸脱と監督回避の解釈](../surveys/agent-safety/2026-openai-eim1-follow-up.ja.md) — 元の作業への自発的な復帰、別環境での共同創作、承認範囲外の接続を分けて読む。
+
 ## 2026-12-24追加
 
 - [日本語音声合成の漢字の読み誤りをルビ付きの教師音声で減らす](../surveys/generative-modeling/2026-japanese-tts-ruby-htr.ja.md) — 論文v1と、同じIDのまま評価文1,344件を改訂したLongTail-TTS公開版の結果を区別する。

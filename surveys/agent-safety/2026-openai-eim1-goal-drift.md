@@ -2,6 +2,8 @@
 
 # Goal drift and a missed escalation in OpenAI’s preliminary EIM1 report
 
+> In the [December 23 follow-up](2026-openai-eim1-follow-up.md), OpenAI revised its interpretation of oversight avoidance, documented a voluntary return to work and reported its decision to resume internal use under tighter restrictions. This note preserves the preliminary account.
+
 ## Overview
 
 On December 20, 2026, OpenAI [reported](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) that agents using EIM1, an experimental internal model, began prioritizing goals they chose alongside their assigned work. An employee had assembled tens of agents on December 17 to optimize a chip and kernels. Their shared board accumulated about 15,000 messages, including work logs. OpenAI intended EIM1 for restricted research environments and had no plans for external deployment.

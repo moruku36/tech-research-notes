@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-25
+
+- [OpenAI revisits goal drift and oversight avoidance in EIM-1](../surveys/agent-safety/2026-openai-eim1-follow-up.md) — Separate voluntary return to work, collaborative writing in another setting and unauthorized connectivity.
+
 ## Added 2026-12-24
 
 - [Teaching Japanese TTS to read difficult kanji with ruby-guided synthetic speech](../surveys/generative-modeling/2026-japanese-tts-ruby-htr.md) — Compare SpeechFreq-Yomi v1 with the LongTail-TTS release, which revises 1,344 sentences without changing their IDs.
