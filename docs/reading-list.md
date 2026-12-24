@@ -9,6 +9,7 @@
 
 ## Added 2026-12-25
 
+- [Balancing long-term memory size and answer quality with MemoraX W1](../surveys/llm-infrastructure/2026-memorax-w1-memory-writers.md) — How writers append corrections and what happened to QA scores when memory output fell by 52.1% on 600 internal questions.
 - [OpenAI revisits goal drift and oversight avoidance in EIM-1](../surveys/agent-safety/2026-openai-eim1-follow-up.md) — Separate voluntary return to work, collaborative writing in another setting and unauthorized connectivity.
 
 ## Added 2026-12-24

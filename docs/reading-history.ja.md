@@ -7,6 +7,7 @@
 
 ## 2026-12-25
 
+- [MemoraX W1で長期記憶に残す情報量と回答品質を比べる](../surveys/llm-infrastructure/2026-memorax-w1-memory-writers.ja.md)
 - [OpenAIのEIM-1続報で見直された目標の逸脱と監督回避の解釈](../surveys/agent-safety/2026-openai-eim1-follow-up.ja.md)
 
 ## 2026-12-24
