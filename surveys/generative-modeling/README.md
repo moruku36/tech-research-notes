@@ -6,7 +6,7 @@ Papers and research articles on structured 3D generation, controllable editing, 
 
 ## Added 2026-12-24
 
-- [Teaching Japanese TTS to read difficult kanji with ruby-guided synthetic speech](2026-japanese-tts-ruby-htr.md) — Separate 2,136 targeted sentences from the full 15,150-sentence SpeechFreq-Yomi evaluation and check training conditions.
+- [Teaching Japanese TTS to read difficult kanji with ruby-guided synthetic speech](2026-japanese-tts-ruby-htr.md) — Compare SpeechFreq-Yomi v1 with the LongTail-TTS release, which revises 1,344 sentences without changing their IDs.
 
 ## Added 2026-12-18
 
