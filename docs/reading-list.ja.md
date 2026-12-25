@@ -9,6 +9,8 @@
 
 ## 2026-12-26追加
 
+- [RSIBenchでエージェント自身によるハーネス改修を評価する](../surveys/coding-agents/2026-rsibench.ja.md) — 改修の選定に使わなかった50課題で、全体の改善と分野別の悪化を見比べる。
+- [要約や引き継ぎの後も元資料の利用制限を守る](../surveys/agent-safety/2026-authorization-preserving-context.ja.md) — 元資料の許可が取り消されたとき、保存済みの要約を再利用できるかを考える。
 - [オープンウェイトモデルを外部APIと手元のPCで試すときの比較軸](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.ja.md) — abalashovの入門記事。OpenCodeの役割、OpenRouterの接続先、LM Studioでオフラインにできる範囲を整理する。
 
 ## 2026-12-25追加

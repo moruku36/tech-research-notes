@@ -9,6 +9,8 @@
 
 ## Added 2026-12-26
 
+- [RSIBench tests whether agents can improve their own harnesses](../surveys/coding-agents/2026-rsibench.md) — Compare overall gains with domain regressions on 50 tasks held out from revision selection.
+- [Preserving source permissions across summaries and handoffs](../surveys/agent-safety/2026-authorization-preserving-context.md) — What happens to a saved summary when access to its source is revoked?
 - [Comparing open-weight models on hosted APIs and local hardware](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.md) — A reading of abalashov’s primer covering OpenCode, OpenRouter routing and the scope of offline inference in LM Studio.
 
 ## Added 2026-12-25

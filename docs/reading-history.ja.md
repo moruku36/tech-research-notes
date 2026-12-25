@@ -7,6 +7,8 @@
 
 ## 2026-12-26
 
+- [RSIBenchでエージェント自身によるハーネス改修を評価する](../surveys/coding-agents/2026-rsibench.ja.md)
+- [要約や引き継ぎの後も元資料の利用制限を守る](../surveys/agent-safety/2026-authorization-preserving-context.ja.md)
 - [オープンウェイトモデルを外部APIと手元のPCで試すときの比較軸](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.ja.md)
 
 ## 2026-12-25

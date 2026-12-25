@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-26
+
+- [RSIBench tests whether agents can improve their own harnesses](2026-rsibench.md) — Compare overall gains with domain regressions on 50 tasks held out from revision selection.
+
 ## Added 2026-12-24
 
 - [Checking Lean definitions against the literature in a quantum topology library](2026-lean-golden-library.md) — Separate proof checking from source fidelity across 421 landmarks and examine a documented mismatch.

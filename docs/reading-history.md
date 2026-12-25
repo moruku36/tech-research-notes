@@ -7,6 +7,8 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-26
 
+- [RSIBench tests whether agents can improve their own harnesses](../surveys/coding-agents/2026-rsibench.md)
+- [Preserving source permissions across summaries and handoffs](../surveys/agent-safety/2026-authorization-preserving-context.md)
 - [Comparing open-weight models on hosted APIs and local hardware](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.md)
 
 ## 2026-12-25
