@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-25
+
+- [Using third-party guardrail detections to govern Amazon Bedrock AgentCore actions](2026-aws-agentcore-third-party-guardrails.md) — Review what leaves the gateway, how to test decisions in log-only mode and what stops on provider failure.
+
 ## Added 2026-12-23
 
 - [How AWS assessed the precision of Continuum reports](2026-aws-continuum-report-precision.md) — Separate internal application reviews from a benchmark with a known set of issues.

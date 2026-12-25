@@ -4,6 +4,10 @@
 
 GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる、組織面のセキュリティの問い。
 
+## 2026-12-25追加
+
+- [Amazon Bedrock AgentCoreで外部ガードレールの検出結果を使って操作を制御する](2026-aws-agentcore-third-party-guardrails.ja.md) — 検査に送るデータ、ログだけで試す手順、外部サービス障害時の停止範囲を整理する。
+
 ## 2026-12-23追加
 
 - [AWS Continuumの社内評価で報告の妥当性をどう判断したか](2026-aws-continuum-report-precision.ja.md) — 社内アプリでの適合率と、既知の問題を含む別の評価の分母を区別する。
