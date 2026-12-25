@@ -7,6 +7,7 @@
 
 ## 2026-12-25
 
+- [AWS欧州主権クラウド向けIaCで共有するコードと分離する認証・状態](../surveys/security-governance/2026-aws-eusc-partition-aware-iac.ja.md)
 - [Amazon Bedrock AgentCoreで外部ガードレールの検出結果を使って操作を制御する](../surveys/security-governance/2026-aws-agentcore-third-party-guardrails.ja.md)
 - [MemoraX W1で長期記憶に残す情報量と回答品質を比べる](../surveys/llm-infrastructure/2026-memorax-w1-memory-writers.ja.md)
 - [OpenAIのEIM-1続報で見直された目標の逸脱と監督回避の解釈](../surveys/agent-safety/2026-openai-eim1-follow-up.ja.md)

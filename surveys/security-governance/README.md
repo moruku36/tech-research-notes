@@ -6,6 +6,7 @@ Organizational security questions around GenAI, cryptographic migration, and mul
 
 ## Added 2026-12-25
 
+- [Sharing IaC while separating identity and state for AWS European Sovereign Cloud](2026-aws-eusc-partition-aware-iac.md) — Resolve ARNs and endpoints, account for feature differences, isolate deployment roles and copy images by digest.
 - [Using third-party guardrail detections to govern Amazon Bedrock AgentCore actions](2026-aws-agentcore-third-party-guardrails.md) — Review what leaves the gateway, how to test decisions in log-only mode and what stops on provider failure.
 
 ## Added 2026-12-23

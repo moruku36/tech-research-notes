@@ -6,6 +6,7 @@ GenAI利用・暗号移行・マルチクラウド統制の一貫性をめぐる
 
 ## 2026-12-25追加
 
+- [AWS欧州主権クラウド向けIaCで共有するコードと分離する認証・状態](2026-aws-eusc-partition-aware-iac.ja.md) — ARNと接続先の解決、サービス差の判定、独立したデプロイ権限、イメージ移送を整理する。
 - [Amazon Bedrock AgentCoreで外部ガードレールの検出結果を使って操作を制御する](2026-aws-agentcore-third-party-guardrails.ja.md) — 検査に送るデータ、ログだけで試す手順、外部サービス障害時の停止範囲を整理する。
 
 ## 2026-12-23追加
