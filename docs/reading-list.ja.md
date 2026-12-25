@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-26追加
+
+- [オープンウェイトモデルを外部APIと手元のPCで試すときの比較軸](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.ja.md) — abalashovの入門記事。OpenCodeの役割、OpenRouterの接続先、LM Studioでオフラインにできる範囲を整理する。
+
 ## 2026-12-25追加
 
 - [AWS欧州主権クラウド向けIaCで共有するコードと分離する認証・状態](../surveys/security-governance/2026-aws-eusc-partition-aware-iac.ja.md) — ARNと接続先の解決、サービス差の判定、独立したデプロイ権限、イメージ移送を整理する。

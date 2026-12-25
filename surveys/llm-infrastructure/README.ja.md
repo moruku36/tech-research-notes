@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-26追加
+
+- [オープンウェイトモデルを外部APIと手元のPCで試すときの比較軸](2026-abalashov-open-models-intro.ja.md) — abalashovの入門記事。OpenCodeの役割、OpenRouterの接続先、LM Studioでオフラインにできる範囲を整理する。
+
 ## 2026-12-25追加
 
 - [MemoraX W1で長期記憶に残す情報量と回答品質を比べる](2026-memorax-w1-memory-writers.ja.md) — 訂正を追記する設計と、内部600問で記憶の出力を52.1%減らしたときの回答品質を確認する。

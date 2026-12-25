@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-26
+
+- [Comparing open-weight models on hosted APIs and local hardware](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.md)
+
 ## 2026-12-25
 
 - [Sharing IaC while separating identity and state for AWS European Sovereign Cloud](../surveys/security-governance/2026-aws-eusc-partition-aware-iac.md)

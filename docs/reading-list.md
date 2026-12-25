@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-26
+
+- [Comparing open-weight models on hosted APIs and local hardware](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.md) — A reading of abalashov’s primer covering OpenCode, OpenRouter routing and the scope of offline inference in LM Studio.
+
 ## Added 2026-12-25
 
 - [Sharing IaC while separating identity and state for AWS European Sovereign Cloud](../surveys/security-governance/2026-aws-eusc-partition-aware-iac.md) — Resolve ARNs and endpoints, account for feature differences, isolate deployment roles and copy images by digest.
