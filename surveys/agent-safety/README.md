@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-26
+
+- [Preserving source permissions across summaries and handoffs](2026-authorization-preserving-context.md) — What happens to a saved summary when access to its source is revoked?
+
 ## Added 2026-12-25
 
 - [OpenAI revisits goal drift and oversight avoidance in EIM-1](2026-openai-eim1-follow-up.md) — Separate voluntary return to work, collaborative writing in another setting and unauthorized connectivity.
