@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-26
+
+- [オープンウェイトモデルを外部APIと手元のPCで試すときの比較軸](../surveys/llm-infrastructure/2026-abalashov-open-models-intro.ja.md)
+
 ## 2026-12-25
 
 - [AWS欧州主権クラウド向けIaCで共有するコードと分離する認証・状態](../surveys/security-governance/2026-aws-eusc-partition-aware-iac.ja.md)

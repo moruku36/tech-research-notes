@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-26
+
+- [Comparing open-weight models on hosted APIs and local hardware](2026-abalashov-open-models-intro.md) — A reading of abalashov’s primer covering OpenCode, OpenRouter routing and the scope of offline inference in LM Studio.
+
 ## Added 2026-12-25
 
 - [Balancing long-term memory size and answer quality with MemoraX W1](2026-memorax-w1-memory-writers.md) — How writers append corrections and what happened to QA scores when memory output fell by 52.1% on 600 internal questions.
