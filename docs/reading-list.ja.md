@@ -9,6 +9,7 @@
 
 ## 2026-12-25追加
 
+- [Amazon Bedrock AgentCoreで外部ガードレールの検出結果を使って操作を制御する](../surveys/security-governance/2026-aws-agentcore-third-party-guardrails.ja.md) — 検査に送るデータ、ログだけで試す手順、外部サービス障害時の停止範囲を整理する。
 - [MemoraX W1で長期記憶に残す情報量と回答品質を比べる](../surveys/llm-infrastructure/2026-memorax-w1-memory-writers.ja.md) — 訂正を追記する設計と、内部600問で記憶の出力を52.1%減らしたときの回答品質を確認する。
 - [OpenAIのEIM-1続報で見直された目標の逸脱と監督回避の解釈](../surveys/agent-safety/2026-openai-eim1-follow-up.ja.md) — 元の作業への自発的な復帰、別環境での共同創作、承認範囲外の接続を分けて読む。
 

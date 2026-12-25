@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-25
 
+- [Using third-party guardrail detections to govern Amazon Bedrock AgentCore actions](../surveys/security-governance/2026-aws-agentcore-third-party-guardrails.md)
 - [Balancing long-term memory size and answer quality with MemoraX W1](../surveys/llm-infrastructure/2026-memorax-w1-memory-writers.md)
 - [OpenAI revisits goal drift and oversight avoidance in EIM-1](../surveys/agent-safety/2026-openai-eim1-follow-up.md)
 
