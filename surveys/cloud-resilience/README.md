@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-27
+
+- [Where Azure SRE Agent sends incident context for inference](2026-azure-sre-agent-inference.md) — Check Anthropic EU settings, European routing for OpenAI Direct and the scope of the token surcharge.
+
 ## Added 2026-12-21
 
 - [Cost visibility and permissions in the Azure SRE Agent FinOps plugin](2026-azure-sre-agent-finops-plugin.md) — Microsoft alpha and public implementation. Dashboard and alert scope, viewer access, updates, and cleanup.
