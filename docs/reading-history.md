@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-27
+
+- [Where Azure SRE Agent sends incident context for inference](../surveys/cloud-resilience/2026-azure-sre-agent-inference.md)
+- [Comparing harness edits and weight updates in Multivac-RSI](../surveys/coding-agents/2026-multivac-rsi.md)
+
 ## 2026-12-26
 
 - [RSIBench tests whether agents can improve their own harnesses](../surveys/coding-agents/2026-rsibench.md)

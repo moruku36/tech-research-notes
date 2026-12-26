@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-27
+
+- [Azure SRE Agentの配置先と障害調査データの推論先を確認する](../surveys/cloud-resilience/2026-azure-sre-agent-inference.ja.md)
+- [Multivac-RSIでエージェントの実行手順とモデルの重みを別々に改善する](../surveys/coding-agents/2026-multivac-rsi.ja.md)
+
 ## 2026-12-26
 
 - [RSIBenchでエージェント自身によるハーネス改修を評価する](../surveys/coding-agents/2026-rsibench.ja.md)

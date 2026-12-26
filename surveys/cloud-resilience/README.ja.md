@@ -4,6 +4,10 @@
 
 障害注入、復旧判定、実験の安全・協調を扱う論文。
 
+## 2026-12-27追加
+
+- [Azure SRE Agentの配置先と障害調査データの推論先を確認する](2026-azure-sre-agent-inference.ja.md) — AnthropicのEU処理を指定する方法、OpenAI Directの欧州経路、課金対象を整理する。
+
 ## 2026-12-21追加
 
 - [Azure SRE AgentのFinOpsプラグインで見る費用の範囲と権限](2026-azure-sre-agent-finops-plugin.ja.md) — Microsoftのアルファ版紹介と公開実装。ダッシュボードと通知の対象、閲覧権限、更新と撤去。

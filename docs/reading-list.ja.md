@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-27追加
+
+- [Azure SRE Agentの配置先と障害調査データの推論先を確認する](../surveys/cloud-resilience/2026-azure-sre-agent-inference.ja.md) — AnthropicのEU処理を指定する方法、OpenAI Directの欧州経路、課金対象を整理する。
+- [Multivac-RSIでエージェントの実行手順とモデルの重みを別々に改善する](../surveys/coding-agents/2026-multivac-rsi.ja.md) — 化学の予測4例とデスクトップ操作30課題で、変更対象と探索予算の違いを読む。
+
 ## 2026-12-26追加
 
 - [RSIBenchでエージェント自身によるハーネス改修を評価する](../surveys/coding-agents/2026-rsibench.ja.md) — 改修の選定に使わなかった50課題で、全体の改善と分野別の悪化を見比べる。

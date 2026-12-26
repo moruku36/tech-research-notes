@@ -7,6 +7,11 @@
 
 
 
+## Added 2026-12-27
+
+- [Where Azure SRE Agent sends incident context for inference](../surveys/cloud-resilience/2026-azure-sre-agent-inference.md) — Check Anthropic EU settings, European routing for OpenAI Direct and the scope of the token surcharge.
+- [Comparing harness edits and weight updates in Multivac-RSI](../surveys/coding-agents/2026-multivac-rsi.md) — Read four chemistry cases and 30 desktop tasks alongside the search budgets for each approach.
+
 ## Added 2026-12-26
 
 - [RSIBench tests whether agents can improve their own harnesses](../surveys/coding-agents/2026-rsibench.md) — Compare overall gains with domain regressions on 50 tasks held out from revision selection.
