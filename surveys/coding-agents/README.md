@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-28
+
+- [How MetaEDA-Bench evaluates chip design tools written by agents](2026-metaeda-bench.md) — Compare routing a fixed RV32IM implementation with choosing the circuit and layout together.
+
 ## Added 2026-12-27
 
 - [What to remove from personal Copilot setups and what to check as a team](2026-makabe-copilot-harness.md) — Toru Makabe describes trimming personal plugins and sharing issue reproduction and test coverage checks.

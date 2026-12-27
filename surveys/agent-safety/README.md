@@ -4,6 +4,11 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2026-12-28
+
+- [Evaluating confidentiality across skills, memory and MCP tools](2026-cross-carrier-composition.md) — Separate component task completion from confidentiality checks on the deployed combination.
+- [How ATLAS-Scope checks permission to use remembered tool arguments](2026-atlas-scope-memory.md) — Trace a remembered value back to a delegation and check its current scope before dispatch.
+
 ## Added 2026-12-26
 
 - [Preserving source permissions across summaries and handoffs](2026-authorization-preserving-context.md) — What happens to a saved summary when access to its source is revoked?
