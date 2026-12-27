@@ -9,6 +9,7 @@
 
 ## Added 2026-12-27
 
+- [How an always-on agent can keep working while it waits for approval](../surveys/llm-infrastructure/2026-anthropic-always-on-agents.md) — Trace event intake, memory, approval and delivery through Anthropic’s design for short runs.
 - [What to remove from personal Copilot setups and what to check as a team](../surveys/coding-agents/2026-makabe-copilot-harness.md) — Toru Makabe describes trimming personal plugins and sharing issue reproduction and test coverage checks.
 - [Infrastructure engineering with AI from design review to incident response](../surveys/articles/2026-atmarkit-infrastructure-engineers-ai.md) — Examine Cisco’s design choice, a survey on reviewing generated infrastructure code and an outage that cut off monitoring.
 - [Where Azure SRE Agent sends incident context for inference](../surveys/cloud-resilience/2026-azure-sre-agent-inference.md) — Check Anthropic EU settings, European routing for OpenAI Direct and the scope of the token surcharge.

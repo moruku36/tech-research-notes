@@ -7,6 +7,7 @@
 
 ## 2026-12-27
 
+- [常時稼働エージェントが承認を待つ間に別の仕事を進める仕組み](../surveys/llm-infrastructure/2026-anthropic-always-on-agents.ja.md)
 - [GitHub Copilotの個人設定を減らし、チームの検証をどこに置くか](../surveys/coding-agents/2026-makabe-copilot-harness.ja.md)
 - [AI時代のインフラエンジニアが担う設計判断と障害対応](../surveys/articles/2026-atmarkit-infrastructure-engineers-ai.ja.md)
 - [Azure SRE Agentの配置先と障害調査データの推論先を確認する](../surveys/cloud-resilience/2026-azure-sre-agent-inference.ja.md)

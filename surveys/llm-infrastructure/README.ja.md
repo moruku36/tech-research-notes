@@ -5,6 +5,10 @@
 LLM推論のハードウェア選択、スケジューリング、KVキャッシュ制御、長期記憶検索。
 
 
+## 2026-12-27追加
+
+- [常時稼働エージェントが承認を待つ間に別の仕事を進める仕組み](2026-anthropic-always-on-agents.ja.md) — Anthropicの設計例から、イベントの受け付け、記憶、承認後の再開、通知の分担を読む。
+
 ## 2026-12-26追加
 
 - [オープンウェイトモデルを外部APIと手元のPCで試すときの比較軸](2026-abalashov-open-models-intro.ja.md) — abalashovの入門記事。OpenCodeの役割、OpenRouterの接続先、LM Studioでオフラインにできる範囲を整理する。
