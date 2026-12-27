@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-27
 
+- [Infrastructure engineering with AI from design review to incident response](../surveys/articles/2026-atmarkit-infrastructure-engineers-ai.md)
 - [Where Azure SRE Agent sends incident context for inference](../surveys/cloud-resilience/2026-azure-sre-agent-inference.md)
 - [Comparing harness edits and weight updates in Multivac-RSI](../surveys/coding-agents/2026-multivac-rsi.md)
 
