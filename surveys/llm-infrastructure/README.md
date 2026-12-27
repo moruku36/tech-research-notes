@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-27
+
+- [How an always-on agent can keep working while it waits for approval](2026-anthropic-always-on-agents.md) — Trace event intake, memory, approval and delivery through Anthropic’s design for short runs.
+
 ## Added 2026-12-26
 
 - [Comparing open-weight models on hosted APIs and local hardware](2026-abalashov-open-models-intro.md) — A reading of abalashov’s primer covering OpenCode, OpenRouter routing and the scope of offline inference in LM Studio.
