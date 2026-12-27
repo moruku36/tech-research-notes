@@ -7,6 +7,7 @@
 
 ## 2026-12-28
 
+- [ノートPCで動く公開モデルと最先端の差は平均11.2カ月、直近では16.2カ月](../surveys/llm-infrastructure/2026-epoch-laptop-eci-gap.ja.md)
 - [Caleで同じ規模のモデルに異なる得意分野を持たせる](../surveys/llm-infrastructure/2026-cale-specialists.ja.md)
 - [Caleの初期3B推論モデルを配布ファイルから確認する](../surveys/llm-infrastructure/2026-cale-3b-core.ja.md)
 

@@ -9,6 +9,7 @@
 
 ## Added 2026-12-28
 
+- [Laptop-sized open models trail by 11.2 months on average and 16.2 months at the end of 2026](../surveys/llm-infrastructure/2026-epoch-laptop-eci-gap.md) — Refit Epoch AI’s published trends and examine how coding and offline recall differ.
 - [How Cale selects different specialists at the same model size](../surveys/llm-infrastructure/2026-cale-specialists.md) — Compare math and regex/SQL performance when different traces determine which neurons survive.
 - [Inspecting Cale’s early 3B reasoning checkpoint](../surveys/llm-infrastructure/2026-cale-3b-core.md) — Check tensor types and counts at the supplied revision and distinguish M5 throughput from coding results.
 

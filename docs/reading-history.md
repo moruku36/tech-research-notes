@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-28
 
+- [Laptop-sized open models trail by 11.2 months on average and 16.2 months at the end of 2026](../surveys/llm-infrastructure/2026-epoch-laptop-eci-gap.md)
 - [How Cale selects different specialists at the same model size](../surveys/llm-infrastructure/2026-cale-specialists.md)
 - [Inspecting Cale’s early 3B reasoning checkpoint](../surveys/llm-infrastructure/2026-cale-3b-core.md)
 
