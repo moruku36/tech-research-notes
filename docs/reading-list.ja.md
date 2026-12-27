@@ -7,6 +7,11 @@
 
 
 
+## 2026-12-28追加
+
+- [Caleで同じ規模のモデルに異なる得意分野を持たせる](../surveys/llm-infrastructure/2026-cale-specialists.ja.md) — 数学と正規表現・SQLの実験から、残すニューロンの選び方と他分野への影響を読む。
+- [Caleの初期3B推論モデルを配布ファイルから確認する](../surveys/llm-infrastructure/2026-cale-3b-core.ja.md) — 指定コミットの重みの型と要素数を確認し、Apple M5での速度とコード課題の成績を区別する。
+
 ## 2026-12-27追加
 
 - [常時稼働エージェントが承認を待つ間に別の仕事を進める仕組み](../surveys/llm-infrastructure/2026-anthropic-always-on-agents.ja.md) — Anthropicの設計例から、イベントの受け付け、記憶、承認後の再開、通知の分担を読む。

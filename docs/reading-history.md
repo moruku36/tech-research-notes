@@ -5,6 +5,11 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-28
+
+- [How Cale selects different specialists at the same model size](../surveys/llm-infrastructure/2026-cale-specialists.md)
+- [Inspecting Cale’s early 3B reasoning checkpoint](../surveys/llm-infrastructure/2026-cale-3b-core.md)
+
 ## 2026-12-27
 
 - [How an always-on agent can keep working while it waits for approval](../surveys/llm-infrastructure/2026-anthropic-always-on-agents.md)
