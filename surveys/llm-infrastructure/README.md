@@ -5,6 +5,11 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-28
+
+- [How Cale selects different specialists at the same model size](2026-cale-specialists.md) — Compare math and regex/SQL performance when different traces determine which neurons survive.
+- [Inspecting Cale’s early 3B reasoning checkpoint](2026-cale-3b-core.md) — Check tensor types and counts at the supplied revision and distinguish M5 throughput from coding results.
+
 ## Added 2026-12-27
 
 - [How an always-on agent can keep working while it waits for approval](2026-anthropic-always-on-agents.md) — Trace event intake, memory, approval and delivery through Anthropic’s design for short runs.

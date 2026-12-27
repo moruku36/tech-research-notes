@@ -5,6 +5,11 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-28
+
+- [Caleで同じ規模のモデルに異なる得意分野を持たせる](../surveys/llm-infrastructure/2026-cale-specialists.ja.md)
+- [Caleの初期3B推論モデルを配布ファイルから確認する](../surveys/llm-infrastructure/2026-cale-3b-core.ja.md)
+
 ## 2026-12-27
 
 - [常時稼働エージェントが承認を待つ間に別の仕事を進める仕組み](../surveys/llm-infrastructure/2026-anthropic-always-on-agents.ja.md)
