@@ -7,6 +7,9 @@
 
 ## 2026-12-28
 
+- [MetaEDA-BenchでAIが作った半導体設計ツールを評価する](../surveys/coding-agents/2026-metaeda-bench.ja.md)
+- [スキル・記憶・MCPを併用するエージェントの機密保持をどう評価するか](../surveys/agent-safety/2026-cross-carrier-composition.ja.md)
+- [長期記憶から取り出した情報をツールで使う権限をどう確かめるか](../surveys/agent-safety/2026-atlas-scope-memory.ja.md)
 - [ノートPCで動く公開モデルと最先端の差は平均11.2カ月、直近では16.2カ月](../surveys/llm-infrastructure/2026-epoch-laptop-eci-gap.ja.md)
 - [Caleで同じ規模のモデルに異なる得意分野を持たせる](../surveys/llm-infrastructure/2026-cale-specialists.ja.md)
 - [Caleの初期3B推論モデルを配布ファイルから確認する](../surveys/llm-infrastructure/2026-cale-3b-core.ja.md)

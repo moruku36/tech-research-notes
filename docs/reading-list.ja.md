@@ -9,6 +9,9 @@
 
 ## 2026-12-28追加
 
+- [MetaEDA-BenchでAIが作った半導体設計ツールを評価する](../surveys/coding-agents/2026-metaeda-bench.ja.md) — RV32IMの配線だけを任せる場合と、回路構成から選べる場合の結果を比べる。
+- [スキル・記憶・MCPを併用するエージェントの機密保持をどう評価するか](../surveys/agent-safety/2026-cross-carrier-composition.ja.md) — 部品単体の機能試験と、組み合わせた状態での情報共有範囲の検証を分ける。
+- [長期記憶から取り出した情報をツールで使う権限をどう確かめるか](../surveys/agent-safety/2026-atlas-scope-memory.ja.md) — ATLAS-Scopeが記憶の出所と現在の委任内容をツールの引数ごとに照合する仕組みを読む。
 - [ノートPCで動く公開モデルと最先端の差は平均11.2カ月、直近では16.2カ月](../surveys/llm-infrastructure/2026-epoch-laptop-eci-gap.ja.md) — Epoch AIの公開表から傾向線を再計算し、コード作成と検索なしの知識問題で差がどう変わるかを読む。
 - [Caleで同じ規模のモデルに異なる得意分野を持たせる](../surveys/llm-infrastructure/2026-cale-specialists.ja.md) — 数学と正規表現・SQLの実験から、残すニューロンの選び方と他分野への影響を読む。
 - [Caleの初期3B推論モデルを配布ファイルから確認する](../surveys/llm-infrastructure/2026-cale-3b-core.ja.md) — 指定コミットの重みの型と要素数を確認し、Apple M5での速度とコード課題の成績を区別する。
