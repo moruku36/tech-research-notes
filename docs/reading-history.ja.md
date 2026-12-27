@@ -7,6 +7,7 @@
 
 ## 2026-12-27
 
+- [AI時代のインフラエンジニアが担う設計判断と障害対応](../surveys/articles/2026-atmarkit-infrastructure-engineers-ai.ja.md)
 - [Azure SRE Agentの配置先と障害調査データの推論先を確認する](../surveys/cloud-resilience/2026-azure-sre-agent-inference.ja.md)
 - [Multivac-RSIでエージェントの実行手順とモデルの重みを別々に改善する](../surveys/coding-agents/2026-multivac-rsi.ja.md)
 

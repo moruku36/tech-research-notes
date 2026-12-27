@@ -9,6 +9,7 @@
 
 ## Added 2026-12-27
 
+- [Infrastructure engineering with AI from design review to incident response](../surveys/articles/2026-atmarkit-infrastructure-engineers-ai.md) — Examine Cisco’s design choice, a survey on reviewing generated infrastructure code and an outage that cut off monitoring.
 - [Where Azure SRE Agent sends incident context for inference](../surveys/cloud-resilience/2026-azure-sre-agent-inference.md) — Check Anthropic EU settings, European routing for OpenAI Direct and the scope of the token surcharge.
 - [Comparing harness edits and weight updates in Multivac-RSI](../surveys/coding-agents/2026-multivac-rsi.md) — Read four chemistry cases and 30 desktop tasks alongside the search budgets for each approach.
 

@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-27
+
+- [Infrastructure engineering with AI from design review to incident response](2026-atmarkit-infrastructure-engineers-ai.md) — Examine Cisco’s design choice, a survey on reviewing generated infrastructure code and an outage that cut off monitoring.
+
 ## Added 2026-12-24
 
 - [How Google Cloud Japan FDEs hand over evaluations and contribute product fixes](2026-google-cloud-japan-fde.md) — A six-month field account and a multi-turn test of cache reuse through an AI gateway.
