@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-27
 
+- [What to remove from personal Copilot setups and what to check as a team](2026-makabe-copilot-harness.md) — Toru Makabe describes trimming personal plugins and sharing issue reproduction and test coverage checks.
 - [Comparing harness edits and weight updates in Multivac-RSI](2026-multivac-rsi.md) — Read four chemistry cases and 30 desktop tasks alongside the search budgets for each approach.
 
 ## Added 2026-12-26

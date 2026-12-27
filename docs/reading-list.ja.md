@@ -9,6 +9,7 @@
 
 ## 2026-12-27追加
 
+- [GitHub Copilotの個人設定を減らし、チームの検証をどこに置くか](../surveys/coding-agents/2026-makabe-copilot-harness.ja.md) — 真壁徹氏が個人用プラグインを整理し、Issueの再現確認やPRのテスト点検を共有した理由を読む。
 - [AI時代のインフラエンジニアが担う設計判断と障害対応](../surveys/articles/2026-atmarkit-infrastructure-engineers-ai.ja.md) — Ciscoの構成見直し、AI生成コードのレビューに関する調査、監視経路が途絶えた障害を読む。
 - [Azure SRE Agentの配置先と障害調査データの推論先を確認する](../surveys/cloud-resilience/2026-azure-sre-agent-inference.ja.md) — AnthropicのEU処理を指定する方法、OpenAI Directの欧州経路、課金対象を整理する。
 - [Multivac-RSIでエージェントの実行手順とモデルの重みを別々に改善する](../surveys/coding-agents/2026-multivac-rsi.ja.md) — 化学の予測4例とデスクトップ操作30課題で、変更対象と探索予算の違いを読む。
