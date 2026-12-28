@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-29
+
+- [Does a coding agent’s agreement make a review correct?](2026-microsoft-review-loops.md) — Microsoft tests responses to unnecessary edits and compares reviewers on identical revisions.
+
 ## Added 2026-12-28
 
 - [How MetaEDA-Bench evaluates chip design tools written by agents](2026-metaeda-bench.md) — Compare routing a fixed RV32IM implementation with choosing the circuit and layout together.

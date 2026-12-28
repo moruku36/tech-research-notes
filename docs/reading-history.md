@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-29
 
+- [Does a coding agent’s agreement make a review correct?](../surveys/coding-agents/2026-microsoft-review-loops.md)
 - [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.md)
 
 ## 2026-12-28

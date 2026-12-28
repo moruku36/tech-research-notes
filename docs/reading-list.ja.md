@@ -9,6 +9,7 @@
 
 ## 2026-12-29追加
 
+- [コーディングエージェントが同意したら、レビューは正しかったのか](../surveys/coding-agents/2026-microsoft-review-loops.ja.md) — Microsoftの実験で、不要な修正への応答と同一リビジョンでのレビュー品質を分けて読む。
 - [Amazon Bedrock Managed Agents for OpenAIで請求書の照合と支払い権限を分ける](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.ja.md) — Codexの実行ループ、顧客側のツール、セッションへのアクセスとデータ保持を確認する。
 
 ## 2026-12-28追加
