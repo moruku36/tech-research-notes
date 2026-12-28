@@ -9,6 +9,7 @@
 
 ## 2026-12-28追加
 
+- [トレンドマイクロとSakana AIの対談から考える防御情報の共有と変更の承認](../surveys/security-governance/2026-trend-micro-sakana-supply-chain.ja.md) — 各社で共有できる対策と、設備への適用を現場で判断する理由を分けて読む。
 - [MetaEDA-BenchでAIが作った半導体設計ツールを評価する](../surveys/coding-agents/2026-metaeda-bench.ja.md) — RV32IMの配線だけを任せる場合と、回路構成から選べる場合の結果を比べる。
 - [スキル・記憶・MCPを併用するエージェントの機密保持をどう評価するか](../surveys/agent-safety/2026-cross-carrier-composition.ja.md) — 部品単体の機能試験と、組み合わせた状態での情報共有範囲の検証を分ける。
 - [長期記憶から取り出した情報をツールで使う権限をどう確かめるか](../surveys/agent-safety/2026-atlas-scope-memory.ja.md) — ATLAS-Scopeが記憶の出所と現在の委任内容をツールの引数ごとに照合する仕組みを読む。

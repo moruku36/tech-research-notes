@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-28
+
+- [Sharing defensive guidance and approving changes across a supply chain](2026-trend-micro-sakana-supply-chain.md) — Separate the proposal discussed by Trend Micro and Sakana AI from the approval process outlined with Hitachi.
+
 ## Added 2026-12-25
 
 - [Sharing IaC while separating identity and state for AWS European Sovereign Cloud](2026-aws-eusc-partition-aware-iac.md) — Resolve ARNs and endpoints, account for feature differences, isolate deployment roles and copy images by digest.
