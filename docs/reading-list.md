@@ -9,6 +9,7 @@
 
 ## Added 2026-12-29
 
+- [Does a coding agent’s agreement make a review correct?](../surveys/coding-agents/2026-microsoft-review-loops.md) — Microsoft tests responses to unnecessary edits and compares reviewers on identical revisions.
 - [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.md) — Trace the Codex loop, customer tools, session access and retention through an invoice correction.
 
 ## Added 2026-12-28
