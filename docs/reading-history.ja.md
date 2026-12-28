@@ -7,6 +7,7 @@
 
 ## 2026-12-28
 
+- [upuraのKaggle入門でLLMの回答順による偏りと予測確率を検証する](../surveys/articles/2026-upuractice-kaggle-llm.ja.md)
 - [トレンドマイクロとSakana AIの対談から考える防御情報の共有と変更の承認](../surveys/security-governance/2026-trend-micro-sakana-supply-chain.ja.md)
 - [MetaEDA-BenchでAIが作った半導体設計ツールを評価する](../surveys/coding-agents/2026-metaeda-bench.ja.md)
 - [スキル・記憶・MCPを併用するエージェントの機密保持をどう評価するか](../surveys/agent-safety/2026-cross-carrier-composition.ja.md)

@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-28
+
+- [Testing answer order and probability estimates in upura’s Kaggle LLM labs](2026-upuractice-kaggle-llm.md) — Use Gemma 3 predictions to distinguish accuracy from log loss and keep validation sets comparable.
+
 ## Added 2026-12-27
 
 - [Infrastructure engineering with AI from design review to incident response](2026-atmarkit-infrastructure-engineers-ai.md) — Examine Cisco’s design choice, a survey on reviewing generated infrastructure code and an outage that cut off monitoring.

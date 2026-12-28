@@ -9,6 +9,7 @@
 
 ## Added 2026-12-28
 
+- [Testing answer order and probability estimates in upura’s Kaggle LLM labs](../surveys/articles/2026-upuractice-kaggle-llm.md) — Use Gemma 3 predictions to distinguish accuracy from log loss and keep validation sets comparable.
 - [Sharing defensive guidance and approving changes across a supply chain](../surveys/security-governance/2026-trend-micro-sakana-supply-chain.md) — Separate the proposal discussed by Trend Micro and Sakana AI from the approval process outlined with Hitachi.
 - [How MetaEDA-Bench evaluates chip design tools written by agents](../surveys/coding-agents/2026-metaeda-bench.md) — Compare routing a fixed RV32IM implementation with choosing the circuit and layout together.
 - [Evaluating confidentiality across skills, memory and MCP tools](../surveys/agent-safety/2026-cross-carrier-composition.md) — Separate component task completion from confidentiality checks on the deployed combination.
