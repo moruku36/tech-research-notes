@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-29
+
+- [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](2026-bedrock-managed-agents-openai.md) — Trace the Codex loop, customer tools, session access and retention through an invoice correction.
+
 ## Added 2026-12-28
 
 - [Laptop-sized open models trail by 11.2 months on average and 16.2 months at the end of 2026](2026-epoch-laptop-eci-gap.md) — Refit Epoch AI’s published trends and examine how coding and offline recall differ.

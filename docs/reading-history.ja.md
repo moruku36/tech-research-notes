@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-29
+
+- [Amazon Bedrock Managed Agents for OpenAIで請求書の照合と支払い権限を分ける](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.ja.md)
+
 ## 2026-12-28
 
 - [upuraのKaggle入門でLLMの回答順による偏りと予測確率を検証する](../surveys/articles/2026-upuractice-kaggle-llm.ja.md)

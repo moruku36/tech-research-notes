@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-29
+
+- [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.md)
+
 ## 2026-12-28
 
 - [Testing answer order and probability estimates in upura’s Kaggle LLM labs](../surveys/articles/2026-upuractice-kaggle-llm.md)
