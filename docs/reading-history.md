@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-28
 
+- [Sharing defensive guidance and approving changes across a supply chain](../surveys/security-governance/2026-trend-micro-sakana-supply-chain.md)
 - [How MetaEDA-Bench evaluates chip design tools written by agents](../surveys/coding-agents/2026-metaeda-bench.md)
 - [Evaluating confidentiality across skills, memory and MCP tools](../surveys/agent-safety/2026-cross-carrier-composition.md)
 - [How ATLAS-Scope checks permission to use remembered tool arguments](../surveys/agent-safety/2026-atlas-scope-memory.md)
