@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-29
+
+- [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.md) — Trace the Codex loop, customer tools, session access and retention through an invoice correction.
+
 ## Added 2026-12-28
 
 - [Testing answer order and probability estimates in upura’s Kaggle LLM labs](../surveys/articles/2026-upuractice-kaggle-llm.md) — Use Gemma 3 predictions to distinguish accuracy from log loss and keep validation sets comparable.

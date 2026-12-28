@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-29追加
+
+- [Amazon Bedrock Managed Agents for OpenAIで請求書の照合と支払い権限を分ける](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.ja.md) — Codexの実行ループ、顧客側のツール、セッションへのアクセスとデータ保持を確認する。
+
 ## 2026-12-28追加
 
 - [upuraのKaggle入門でLLMの回答順による偏りと予測確率を検証する](../surveys/articles/2026-upuractice-kaggle-llm.ja.md) — Gemma 3の回答順を入れ替えた実験から、正答率とLog Lossの違い、検証データの使い分けを学ぶ。
