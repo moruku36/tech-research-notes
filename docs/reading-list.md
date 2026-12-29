@@ -9,6 +9,7 @@
 
 ## Added 2026-12-29
 
+- [Who can read the record when Claude joins a meeting?](../surveys/human-ai-collaboration/2026-claude-meetings.md) — Distinguish the Google Meet chat from the Claude meeting page and follow what happens to guest contributions.
 - [Does a coding agent’s agreement make a review correct?](../surveys/coding-agents/2026-microsoft-review-loops.md) — Microsoft tests responses to unnecessary edits and compares reviewers on identical revisions.
 - [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.md) — Trace the Codex loop, customer tools, session access and retention through an invoice correction.
 

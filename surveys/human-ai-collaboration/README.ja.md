@@ -4,6 +4,10 @@
 
 AIの同僚への期待、待ち時間・注意の扱い、AI利用による業務活動と学習機会の変化。
 
+## 2026-12-29追加
+
+- [Claude Meetingsで会議中に作業を進めるときの記録と共有範囲](2026-claude-meetings.ja.md) — Google MeetのチャットとClaudeの会議ページを分け、外部ゲストの発言がどこに残るかを確認する。
+
 ## 2026-12-20追加
 
 - [Skydive・OpenSky・Freefallで見る画面操作の待ち時間](2026-skydive-opensky-freefall-latency.ja.md) — Zennの実装比較と公式測定。画面の先読み、完了判定と次の計画の並行処理、操作の保留。
