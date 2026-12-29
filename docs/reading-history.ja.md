@@ -7,6 +7,7 @@
 
 ## 2026-12-29
 
+- [AIと雇用の「バブル」仮説で賃金の取り分と雇われる人の割合を読み分ける](../surveys/articles/2026-ai-labor-bubble.ja.md)
 - [Claude Meetingsで会議中に作業を進めるときの記録と共有範囲](../surveys/human-ai-collaboration/2026-claude-meetings.ja.md)
 - [コーディングエージェントが同意したら、レビューは正しかったのか](../surveys/coding-agents/2026-microsoft-review-loops.ja.md)
 - [Amazon Bedrock Managed Agents for OpenAIで請求書の照合と支払い権限を分ける](../surveys/llm-infrastructure/2026-bedrock-managed-agents-openai.ja.md)
