@@ -9,6 +9,8 @@
 
 ## Added 2026-12-30
 
+- [Measuring optimization after a working CUDA port in C2A-Kernel-Bench](../surveys/coding-agents/2026-c2a-kernel-bench.md) — Track the first correct kernel, the fastest valid checkpoint and the final workspace separately.
+- [How unattended coding agents reach models through AgentCore](../surveys/security-governance/2026-aws-agentcore-m2m.md) — Track client disablement, token expiry and model availability separately.
 - [Running Codex on local Kubernetes and reviewing commit history before a push](../surveys/coding-agents/2026-k8s-codex-local.md) — A Mac setup separates network access, AWS permissions, and changes that require human review.
 
 ## Added 2026-12-29

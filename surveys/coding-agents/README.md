@@ -7,6 +7,7 @@ Benchmarks and industrial studies of AI coding assistants, automated repair, and
 
 ## Added 2026-12-30
 
+- [Measuring optimization after a working CUDA port in C2A-Kernel-Bench](2026-c2a-kernel-bench.md) — Track the first correct kernel, the fastest valid checkpoint and the final workspace separately.
 - [Running Codex on local Kubernetes and reviewing commit history before a push](2026-k8s-codex-local.md) — A Mac setup separates network access, AWS permissions, and changes that require human review.
 
 ## Added 2026-12-29

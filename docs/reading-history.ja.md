@@ -7,6 +7,8 @@
 
 ## 2026-12-30
 
+- [C2A-Kernel-BenchでCUDA移植後の高速化を測る](../surveys/coding-agents/2026-c2a-kernel-bench.ja.md)
+- [無人のコーディングエージェントにAgentCore経由でモデルを使わせる](../surveys/security-governance/2026-aws-agentcore-m2m.ja.md)
 - [ローカルのCodexをKubernetesで動かし、Gitの変更履歴で承認を判断する](../surveys/coding-agents/2026-k8s-codex-local.ja.md)
 
 ## 2026-12-29

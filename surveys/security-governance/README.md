@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-30
+
+- [How unattended coding agents reach models through AgentCore](2026-aws-agentcore-m2m.md) — Track client disablement, token expiry and model availability separately.
+
 ## Added 2026-12-28
 
 - [Sharing defensive guidance and approving changes across a supply chain](2026-trend-micro-sakana-supply-chain.md) — Separate the proposal discussed by Trend Micro and Sakana AI from the approval process outlined with Hitachi.
