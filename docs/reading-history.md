@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-30
+
+- [Running Codex on local Kubernetes and reviewing commit history before a push](../surveys/coding-agents/2026-k8s-codex-local.md)
+
 ## 2026-12-29
 
 - [Why wage income and employee shares peak at different stages of automation](../surveys/articles/2026-ai-labor-bubble.md)
