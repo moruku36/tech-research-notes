@@ -5,6 +5,10 @@
 Benchmarks and industrial studies of AI coding assistants, automated repair, and automated review.
 
 
+## Added 2026-12-30
+
+- [Running Codex on local Kubernetes and reviewing commit history before a push](2026-k8s-codex-local.md) — A Mac setup separates network access, AWS permissions, and changes that require human review.
+
 ## Added 2026-12-29
 
 - [Does a coding agent’s agreement make a review correct?](2026-microsoft-review-loops.md) — Microsoft tests responses to unnecessary edits and compares reviewers on identical revisions.

@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-30追加
+
+- [ローカルのCodexをKubernetesで動かし、Gitの変更履歴で承認を判断する](../surveys/coding-agents/2026-k8s-codex-local.ja.md) — Mac上の構築例。Pod間の通信、AWSの権限、push前に人が確認する変更を分けて読む。
+
 ## 2026-12-29追加
 
 - [AIと雇用の「バブル」仮説で賃金の取り分と雇われる人の割合を読み分ける](../surveys/articles/2026-ai-labor-bubble.ja.md) — 自動化で賃金労働がいったん増える仕組みと、人口と就業者でピークがずれる理由を表3から読む。

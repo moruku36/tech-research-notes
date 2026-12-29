@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-30
+
+- [Running Codex on local Kubernetes and reviewing commit history before a push](../surveys/coding-agents/2026-k8s-codex-local.md) — A Mac setup separates network access, AWS permissions, and changes that require human review.
+
 ## Added 2026-12-29
 
 - [Why wage income and employee shares peak at different stages of automation](../surveys/articles/2026-ai-labor-bubble.md) — Read the labor bubble hypothesis through the changing shares of employees and proprietors in Table 3.
