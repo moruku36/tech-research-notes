@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2026-12-29
+
+- [Who can read the record when Claude joins a meeting?](2026-claude-meetings.md) — Distinguish the Google Meet chat from the Claude meeting page and follow what happens to guest contributions.
+
 ## Added 2026-12-20
 
 - [Where Skydive, OpenSky, and Freefall reduce desktop action latency](2026-skydive-opensky-freefall-latency.md) — Zenn analysis and primary sources. Screen capture during speech, overlapping plans with completion checks, and holding actions.
