@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2026-12-30
+
+- [How GitHub separates zone replication from query forwarding in internal DNS](2026-github-dns-excelsior.md) — Trace how Excelsior serves local records and what must happen before a new zone becomes reachable.
+
 ## Added 2026-12-27
 
 - [Where Azure SRE Agent sends incident context for inference](2026-azure-sre-agent-inference.md) — Check Anthropic EU settings, European routing for OpenAI Direct and the scope of the token surcharge.

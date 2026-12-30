@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-30
 
+- [How GitHub separates zone replication from query forwarding in internal DNS](../surveys/cloud-resilience/2026-github-dns-excelsior.md)
 - [How pstack changed test order and fault detection in Claude Code](../surveys/coding-agents/2026-lai-pstack.md)
 - [Measuring optimization after a working CUDA port in C2A-Kernel-Bench](../surveys/coding-agents/2026-c2a-kernel-bench.md)
 - [How unattended coding agents reach models through AgentCore](../surveys/security-governance/2026-aws-agentcore-m2m.md)
