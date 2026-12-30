@@ -7,6 +7,10 @@
 
 
 
+## 2026-12-31追加
+
+- [Grokの学習にClaudeの出力を使ったとの報道とマスク氏の反論](../surveys/security-governance/2026-grok-claude-report.ja.md) — コード例の収集目標、実際の学習利用、アクセス停止を決めた主体を分けて確認する。
+
 ## 2026-12-30追加
 
 - [GitHubの社内DNSでゾーンの複製と問い合わせの転送を分ける](../surveys/cloud-resilience/2026-github-dns-excelsior.ja.md) — Excelsiorが各ホストで応答を続ける仕組みと、新しいゾーンが利用可能になるまでの確認点を整理する。

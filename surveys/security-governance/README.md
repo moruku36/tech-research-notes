@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2026-12-31
+
+- [Reports about Claude outputs in Grok training and Musk’s response](2026-grok-claude-report.md) — Separate the collection target, actual training use and responsibility for suspending access.
+
 ## Added 2026-12-30
 
 - [How unattended coding agents reach models through AgentCore](2026-aws-agentcore-m2m.md) — Track client disablement, token expiry and model availability separately.

@@ -5,6 +5,10 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2026-12-31
+
+- [Grokの学習にClaudeの出力を使ったとの報道とマスク氏の反論](../surveys/security-governance/2026-grok-claude-report.ja.md)
+
 ## 2026-12-30
 
 - [GitHubの社内DNSでゾーンの複製と問い合わせの転送を分ける](../surveys/cloud-resilience/2026-github-dns-excelsior.ja.md)

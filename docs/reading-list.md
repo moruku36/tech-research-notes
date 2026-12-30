@@ -7,6 +7,10 @@
 
 
 
+## Added 2026-12-31
+
+- [Reports about Claude outputs in Grok training and Musk’s response](../surveys/security-governance/2026-grok-claude-report.md) — Separate the collection target, actual training use and responsibility for suspending access.
+
 ## Added 2026-12-30
 
 - [How GitHub separates zone replication from query forwarding in internal DNS](../surveys/cloud-resilience/2026-github-dns-excelsior.md) — Trace how Excelsior serves local records and what must happen before a new zone becomes reachable.
