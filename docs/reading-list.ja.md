@@ -9,6 +9,7 @@
 
 ## 2026-12-30追加
 
+- [pstackでClaude Codeのテスト順序とバグ検出力はどう変わったか](../surveys/coding-agents/2026-lai-pstack.ja.md) — 5課題でのテストファーストの実行回数と、1課題でのミューテーションテストの検出数を分けて読む。
 - [C2A-Kernel-BenchでCUDA移植後の高速化を測る](../surveys/coding-agents/2026-c2a-kernel-bench.ja.md) — 最初に正しく動いた版、最速の合格版、作業終了時の版を区別する。
 - [無人のコーディングエージェントにAgentCore経由でモデルを使わせる](../surveys/security-governance/2026-aws-agentcore-m2m.ja.md) — OAuthクライアントの停止、発行済みトークンの期限、Gatewayから呼べるモデルを分けて管理する。
 - [ローカルのCodexをKubernetesで動かし、Gitの変更履歴で承認を判断する](../surveys/coding-agents/2026-k8s-codex-local.ja.md) — Mac上の構築例。Pod間の通信、AWSの権限、push前に人が確認する変更を分けて読む。
