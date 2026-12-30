@@ -7,6 +7,7 @@
 
 ## 2026-12-30
 
+- [pstackでClaude Codeのテスト順序とバグ検出力はどう変わったか](../surveys/coding-agents/2026-lai-pstack.ja.md)
 - [C2A-Kernel-BenchでCUDA移植後の高速化を測る](../surveys/coding-agents/2026-c2a-kernel-bench.ja.md)
 - [無人のコーディングエージェントにAgentCore経由でモデルを使わせる](../surveys/security-governance/2026-aws-agentcore-m2m.ja.md)
 - [ローカルのCodexをKubernetesで動かし、Gitの変更履歴で承認を判断する](../surveys/coding-agents/2026-k8s-codex-local.ja.md)
