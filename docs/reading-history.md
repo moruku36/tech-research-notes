@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2026-12-31
+
+- [Reports about Claude outputs in Grok training and Musk’s response](../surveys/security-governance/2026-grok-claude-report.md)
+
 ## 2026-12-30
 
 - [How GitHub separates zone replication from query forwarding in internal DNS](../surveys/cloud-resilience/2026-github-dns-excelsior.md)
