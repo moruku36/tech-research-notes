@@ -9,6 +9,7 @@
 
 ## 2026-12-30追加
 
+- [GitHubの社内DNSでゾーンの複製と問い合わせの転送を分ける](../surveys/cloud-resilience/2026-github-dns-excelsior.ja.md) — Excelsiorが各ホストで応答を続ける仕組みと、新しいゾーンが利用可能になるまでの確認点を整理する。
 - [pstackでClaude Codeのテスト順序とバグ検出力はどう変わったか](../surveys/coding-agents/2026-lai-pstack.ja.md) — 5課題でのテストファーストの実行回数と、1課題でのミューテーションテストの検出数を分けて読む。
 - [C2A-Kernel-BenchでCUDA移植後の高速化を測る](../surveys/coding-agents/2026-c2a-kernel-bench.ja.md) — 最初に正しく動いた版、最速の合格版、作業終了時の版を区別する。
 - [無人のコーディングエージェントにAgentCore経由でモデルを使わせる](../surveys/security-governance/2026-aws-agentcore-m2m.ja.md) — OAuthクライアントの停止、発行済みトークンの期限、Gatewayから呼べるモデルを分けて管理する。

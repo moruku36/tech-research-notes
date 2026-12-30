@@ -4,6 +4,10 @@
 
 障害注入、復旧判定、実験の安全・協調を扱う論文。
 
+## 2026-12-30追加
+
+- [GitHubの社内DNSでゾーンの複製と問い合わせの転送を分ける](2026-github-dns-excelsior.ja.md) — Excelsiorが各ホストで応答を続ける仕組みと、新しいゾーンが利用可能になるまでの確認点を整理する。
+
 ## 2026-12-27追加
 
 - [Azure SRE Agentの配置先と障害調査データの推論先を確認する](2026-azure-sre-agent-inference.ja.md) — AnthropicのEU処理を指定する方法、OpenAI Directの欧州経路、課金対象を整理する。
