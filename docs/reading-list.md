@@ -9,6 +9,7 @@
 
 ## Added 2026-12-31
 
+- [Physical AI in 2027 through task completion and recovery](../surveys/articles/2026-npaka-physical-ai-2027.md) — Connect npaka’s ten technology picks with real robot evaluation and the evidence for recursive self-improvement.
 - [How Hitachi FDEs use prototypes to decide what an AI agent’s ontology should capture](../surveys/articles/2026-hitachi-fde-ontology.md) — A dish search and a seasonal fish guide call for different ways of representing katsuo.
 - [How Cast chooses which agents share an inference replica](../surveys/llm-infrastructure/2026-cast-serving.md) — Use time between calls and interference between input processing and generation to evaluate agent placement.
 - [Reports about Claude outputs in Grok training and Musk’s response](../surveys/security-governance/2026-grok-claude-report.md) — Separate the collection target, actual training use and responsibility for suspending access.
