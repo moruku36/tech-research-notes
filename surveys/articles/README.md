@@ -5,6 +5,10 @@
 This index includes vendor reports, conference recaps, company articles, and research papers. Papers and preprints are labeled separately.
 
 
+## Added 2026-12-31
+
+- [How Hitachi FDEs use prototypes to decide what an AI agent’s ontology should capture](2026-hitachi-fde-ontology.md) — A dish search and a seasonal fish guide call for different ways of representing katsuo.
+
 ## Added 2026-12-29
 
 - [Why wage income and employee shares peak at different stages of automation](2026-ai-labor-bubble.md) — Read the labor bubble hypothesis through the changing shares of employees and proprietors in Table 3.
