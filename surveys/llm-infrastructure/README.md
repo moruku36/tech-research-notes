@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2026-12-31
+
+- [How Cast chooses which agents share an inference replica](2026-cast-serving.md) — Use time between calls and interference between input processing and generation to evaluate agent placement.
+
 ## Added 2026-12-29
 
 - [Separating invoice checks from payment authority in Bedrock Managed Agents for OpenAI](2026-bedrock-managed-agents-openai.md) — Trace the Codex loop, customer tools, session access and retention through an invoice correction.

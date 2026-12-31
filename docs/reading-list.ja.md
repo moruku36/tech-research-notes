@@ -9,6 +9,7 @@
 
 ## 2026-12-31追加
 
+- [Castはどのエージェントを同じ推論サーバーに載せるか](../surveys/llm-infrastructure/2026-cast-serving.ja.md) — 再利用までの時間と入力処理が生成を遅らせる影響から、エージェントの配置を考える。
 - [Grokの学習にClaudeの出力を使ったとの報道とマスク氏の反論](../surveys/security-governance/2026-grok-claude-report.ja.md) — コード例の収集目標、実際の学習利用、アクセス停止を決めた主体を分けて確認する。
 
 ## 2026-12-30追加
