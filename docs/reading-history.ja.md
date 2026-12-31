@@ -7,6 +7,7 @@
 
 ## 2026-12-31
 
+- [フィジカルAIの2027年展望を、作業の完遂と失敗からの復帰で読む](../surveys/articles/2026-npaka-physical-ai-2027.ja.md)
 - [日立のFDEが試作から見極める、AIエージェントに必要なオントロジー](../surveys/articles/2026-hitachi-fde-ontology.ja.md)
 - [Castはどのエージェントを同じ推論サーバーに載せるか](../surveys/llm-infrastructure/2026-cast-serving.ja.md)
 - [Grokの学習にClaudeの出力を使ったとの報道とマスク氏の反論](../surveys/security-governance/2026-grok-claude-report.ja.md)

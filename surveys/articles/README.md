@@ -7,6 +7,7 @@ This index includes vendor reports, conference recaps, company articles, and res
 
 ## Added 2026-12-31
 
+- [Physical AI in 2027 through task completion and recovery](2026-npaka-physical-ai-2027.md) — Connect npaka’s ten technology picks with real robot evaluation and the evidence for recursive self-improvement.
 - [How Hitachi FDEs use prototypes to decide what an AI agent’s ontology should capture](2026-hitachi-fde-ontology.md) — A dish search and a seasonal fish guide call for different ways of representing katsuo.
 
 ## Added 2026-12-29
