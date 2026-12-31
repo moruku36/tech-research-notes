@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2026-12-31
 
+- [How Hitachi FDEs use prototypes to decide what an AI agent’s ontology should capture](../surveys/articles/2026-hitachi-fde-ontology.md)
 - [How Cast chooses which agents share an inference replica](../surveys/llm-infrastructure/2026-cast-serving.md)
 - [Reports about Claude outputs in Grok training and Musk’s response](../surveys/security-governance/2026-grok-claude-report.md)
 

@@ -9,6 +9,7 @@
 
 ## Added 2026-12-31
 
+- [How Hitachi FDEs use prototypes to decide what an AI agent’s ontology should capture](../surveys/articles/2026-hitachi-fde-ontology.md) — A dish search and a seasonal fish guide call for different ways of representing katsuo.
 - [How Cast chooses which agents share an inference replica](../surveys/llm-infrastructure/2026-cast-serving.md) — Use time between calls and interference between input processing and generation to evaluate agent placement.
 - [Reports about Claude outputs in Grok training and Musk’s response](../surveys/security-governance/2026-grok-claude-report.md) — Separate the collection target, actual training use and responsibility for suspending access.
 
