@@ -5,6 +5,10 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2027-01-02
+
+- [How Sakana Marlin distinguishes zero stuck jobs from a stopped detector](../surveys/llm-infrastructure/2026-marlin-observability.md)
+
 ## 2027-01-01
 
 - [Choosing a ticket for SRE Kaigi 2027](../surveys/cloud-resilience/2027-sre-kaigi-tickets.md)

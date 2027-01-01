@@ -7,6 +7,10 @@
 
 
 
+## Added 2027-01-02
+
+- [How Sakana Marlin distinguishes zero stuck jobs from a stopped detector](../surveys/llm-infrastructure/2026-marlin-observability.md) — Monitor the detector, check completion without storing content and preserve a fallback during gateway migration.
+
 ## Added 2027-01-01
 
 - [Choosing a ticket for SRE Kaigi 2027](../surveys/cloud-resilience/2027-sre-kaigi-tickets.md) — The February 20 event in Nakano offers a free hall-only stream and separate childcare registration.

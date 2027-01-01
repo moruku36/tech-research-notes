@@ -7,6 +7,10 @@
 
 
 
+## 2027-01-02追加
+
+- [Sakana Marlinの長時間ジョブで「異常ゼロ」と「監視停止」を見分ける](../surveys/llm-infrastructure/2026-marlin-observability.ja.md) — 検知器の健全性、本文を保存しない完了判定、AI Gateway移行時の切り戻しを整理する。
+
 ## 2027-01-01追加
 
 - [SRE Kaigi 2027の参加区分と配信対象を確認する](../surveys/cloud-resilience/2027-sre-kaigi-tickets.ja.md) — 2月20日の中野開催。無料配信はホール限定で、託児には別の申込期限がある。
