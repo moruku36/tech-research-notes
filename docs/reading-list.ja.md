@@ -9,6 +9,7 @@
 
 ## 2027-01-02追加
 
+- [エージェント集団で誤った採用例が前例になるとき](../surveys/agent-safety/2026-swarm-reward-hacking.ja.md) — 集団の大きさと各エージェントが見る履歴の量を分け、検査を通った誤答の再利用を考える。
 - [Sakana Marlinの長時間ジョブで「異常ゼロ」と「監視停止」を見分ける](../surveys/llm-infrastructure/2026-marlin-observability.ja.md) — 検知器の健全性、本文を保存しない完了判定、AI Gateway移行時の切り戻しを整理する。
 
 ## 2027-01-01追加
