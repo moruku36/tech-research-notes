@@ -4,6 +4,10 @@
 
 Papers on fault injection, recovery decisions, safety and experiment coordination.
 
+## Added 2027-01-01
+
+- [Choosing a ticket for SRE Kaigi 2027](2027-sre-kaigi-tickets.md) — The February 20 event in Nakano offers a free hall-only stream and separate childcare registration.
+
 ## Added 2026-12-30
 
 - [How GitHub separates zone replication from query forwarding in internal DNS](2026-github-dns-excelsior.md) — Trace how Excelsior serves local records and what must happen before a new zone becomes reachable.
