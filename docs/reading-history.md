@@ -5,6 +5,12 @@
 Newest first. Earlier entries use dates recorded as additions in the reading list; these do not establish the user's actual reading dates. Undated entries are omitted.
 
 
+## 2027-01-01
+
+- [Choosing a ticket for SRE Kaigi 2027](../surveys/cloud-resilience/2027-sre-kaigi-tickets.md)
+- [How CoPack shares unified memory between local agent sandboxes and KV cache](../surveys/llm-infrastructure/2026-copack-elastic-memory.md)
+- [Do agents agree when they share decision rules?](../surveys/security-governance/2026-shared-decision-ontology.md)
+
 ## 2026-12-31
 
 - [Physical AI in 2027 through task completion and recovery](../surveys/articles/2026-npaka-physical-ai-2027.md)

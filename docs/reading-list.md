@@ -7,6 +7,12 @@
 
 
 
+## Added 2027-01-01
+
+- [Choosing a ticket for SRE Kaigi 2027](../surveys/cloud-resilience/2027-sre-kaigi-tickets.md) — The February 20 event in Nakano offers a free hall-only stream and separate childcare registration.
+- [How CoPack shares unified memory between local agent sandboxes and KV cache](../surveys/llm-infrastructure/2026-copack-elastic-memory.md) — A DGX Spark experiment shows why fewer logical disk reads may still mean longer jobs.
+- [Do agents agree when they share decision rules?](../surveys/security-governance/2026-shared-decision-ontology.md) — Jira priorities and approval evidence show when agents converge and how errors survive.
+
 ## Added 2026-12-31
 
 - [Physical AI in 2027 through task completion and recovery](../surveys/articles/2026-npaka-physical-ai-2027.md) — Connect npaka’s ten technology picks with real robot evaluation and the evidence for recursive self-improvement.

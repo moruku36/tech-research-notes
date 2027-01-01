@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2027-01-01
+
+- [How CoPack shares unified memory between local agent sandboxes and KV cache](2026-copack-elastic-memory.md) — A DGX Spark experiment shows why fewer logical disk reads may still mean longer jobs.
+
 ## Added 2026-12-31
 
 - [How Cast chooses which agents share an inference replica](2026-cast-serving.md) — Use time between calls and interference between input processing and generation to evaluate agent placement.

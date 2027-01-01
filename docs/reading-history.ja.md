@@ -5,6 +5,12 @@
 新しい日付順。過去分は既存の読書一覧に記された追加日を使用し、本人の読了日を保証するものではありません。日付が特定できない資料は省いています。
 
 
+## 2027-01-01
+
+- [SRE Kaigi 2027の参加区分と配信対象を確認する](../surveys/cloud-resilience/2027-sre-kaigi-tickets.ja.md)
+- [CoPackでローカルエージェントの作業メモリとKVキャッシュを融通する](../surveys/llm-infrastructure/2026-copack-elastic-memory.ja.md)
+- [エージェントを替えても同じ判断になるか。共通ルールと証拠の読み取りを分ける](../surveys/security-governance/2026-shared-decision-ontology.ja.md)
+
 ## 2026-12-31
 
 - [フィジカルAIの2027年展望を、作業の完遂と失敗からの復帰で読む](../surveys/articles/2026-npaka-physical-ai-2027.ja.md)

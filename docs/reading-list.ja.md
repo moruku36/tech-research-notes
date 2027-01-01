@@ -7,6 +7,12 @@
 
 
 
+## 2027-01-01追加
+
+- [SRE Kaigi 2027の参加区分と配信対象を確認する](../surveys/cloud-resilience/2027-sre-kaigi-tickets.ja.md) — 2月20日の中野開催。無料配信はホール限定で、託児には別の申込期限がある。
+- [CoPackでローカルエージェントの作業メモリとKVキャッシュを融通する](../surveys/llm-infrastructure/2026-copack-elastic-memory.ja.md) — DGX Sparkの実験から、ディスク読み出しの削減が処理時間の短縮に直結しない理由を読む。
+- [エージェントを替えても同じ判断になるか。共通ルールと証拠の読み取りを分ける](../surveys/security-governance/2026-shared-decision-ontology.ja.md) — Jiraの優先度と承認業務から、判断がそろう条件と誤った入力が残る理由を読む。
+
 ## 2026-12-31追加
 
 - [フィジカルAIの2027年展望を、作業の完遂と失敗からの復帰で読む](../surveys/articles/2026-npaka-physical-ai-2027.ja.md) — npaka氏が挙げた10技術を、実機での成功判定と再帰的自己改善の検証に結び付ける。

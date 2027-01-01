@@ -4,6 +4,10 @@
 
 Organizational security questions around GenAI, cryptographic migration, and multi-cloud control consistency.
 
+## Added 2027-01-01
+
+- [Do agents agree when they share decision rules?](2026-shared-decision-ontology.md) — Jira priorities and approval evidence show when agents converge and how errors survive.
+
 ## Added 2026-12-31
 
 - [Reports about Claude outputs in Grok training and Musk’s response](2026-grok-claude-report.md) — Separate the collection target, actual training use and responsibility for suspending access.
