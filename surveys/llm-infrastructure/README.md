@@ -5,6 +5,10 @@
 Hardware choices, scheduling, KV cache control, and long-term memory retrieval.
 
 
+## Added 2027-01-02
+
+- [How Sakana Marlin distinguishes zero stuck jobs from a stopped detector](2026-marlin-observability.md) — Monitor the detector, check completion without storing content and preserve a fallback during gateway migration.
+
 ## Added 2027-01-01
 
 - [How CoPack shares unified memory between local agent sandboxes and KV cache](2026-copack-elastic-memory.md) — A DGX Spark experiment shows why fewer logical disk reads may still mean longer jobs.
