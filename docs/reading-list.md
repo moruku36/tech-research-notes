@@ -9,6 +9,7 @@
 
 ## Added 2027-01-02
 
+- [When flawed accepted work becomes precedent in an agent swarm](../surveys/agent-safety/2026-swarm-reward-hacking.md) — Separate swarm size from the number of prior submissions each agent sees.
 - [How Sakana Marlin distinguishes zero stuck jobs from a stopped detector](../surveys/llm-infrastructure/2026-marlin-observability.md) — Monitor the detector, check completion without storing content and preserve a fallback during gateway migration.
 
 ## Added 2027-01-01

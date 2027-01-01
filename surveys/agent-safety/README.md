@@ -4,6 +4,10 @@
 
 Whether AI agents act outside their authorization, and how they can be attacked in real workflows.
 
+## Added 2027-01-02
+
+- [When flawed accepted work becomes precedent in an agent swarm](2026-swarm-reward-hacking.md) — Separate swarm size from the number of prior submissions each agent sees.
+
 ## Added 2026-12-28
 
 - [Evaluating confidentiality across skills, memory and MCP tools](2026-cross-carrier-composition.md) — Separate component task completion from confidentiality checks on the deployed combination.

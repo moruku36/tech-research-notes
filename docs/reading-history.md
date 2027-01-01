@@ -7,6 +7,7 @@ Newest first. Earlier entries use dates recorded as additions in the reading lis
 
 ## 2027-01-02
 
+- [When flawed accepted work becomes precedent in an agent swarm](../surveys/agent-safety/2026-swarm-reward-hacking.md)
 - [How Sakana Marlin distinguishes zero stuck jobs from a stopped detector](../surveys/llm-infrastructure/2026-marlin-observability.md)
 
 ## 2027-01-01
