@@ -4,6 +4,10 @@
 
 What people expect from AI co-workers, how tools treat waiting time and attention, and how AI use changes work activity and learning opportunities.
 
+## Added 2027-01-02
+
+- [Where researchers use Claude across the research process](2026-nber-claude-scientific-discovery.md) — Separate observed use in 207,049 sessions from expectations of 528 scientists and modeled gains in research output.
+
 ## Added 2026-12-29
 
 - [Who can read the record when Claude joins a meeting?](2026-claude-meetings.md) — Distinguish the Google Meet chat from the Claude meeting page and follow what happens to guest contributions.

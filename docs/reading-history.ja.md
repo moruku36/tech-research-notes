@@ -7,6 +7,7 @@
 
 ## 2027-01-02
 
+- [研究者はClaudeをどこで使うか。研究工程ごとの利用と時間配分](../surveys/human-ai-collaboration/2026-nber-claude-scientific-discovery.ja.md)
 - [エージェント集団で誤った採用例が前例になるとき](../surveys/agent-safety/2026-swarm-reward-hacking.ja.md)
 - [Sakana Marlinの長時間ジョブで「異常ゼロ」と「監視停止」を見分ける](../surveys/llm-infrastructure/2026-marlin-observability.ja.md)
 

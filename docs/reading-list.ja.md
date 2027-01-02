@@ -9,6 +9,7 @@
 
 ## 2027-01-02追加
 
+- [研究者はClaudeをどこで使うか。研究工程ごとの利用と時間配分](../surveys/human-ai-collaboration/2026-nber-claude-scientific-discovery.ja.md) — 約20.7万セッションの利用記録、528人の予想、研究を速める効果の試算を区別する。
 - [エージェント集団で誤った採用例が前例になるとき](../surveys/agent-safety/2026-swarm-reward-hacking.ja.md) — 集団の大きさと各エージェントが見る履歴の量を分け、検査を通った誤答の再利用を考える。
 - [Sakana Marlinの長時間ジョブで「異常ゼロ」と「監視停止」を見分ける](../surveys/llm-infrastructure/2026-marlin-observability.ja.md) — 検知器の健全性、本文を保存しない完了判定、AI Gateway移行時の切り戻しを整理する。
 
